@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-19T08:08:03.697999+00:00",
-  "method": "initial_web_review",
-  "records": 1084,
-  "previous": 1083,
-  "web_reviewed": 13,
-  "note": "Initial historical normalization and selected official-source corrections; not an exhaustive research run."
+  "updated_at": "2026-12-19T08:15:15.324500+00:00",
+  "method": "teamrunbo + initial_web_review",
+  "records": 1300,
+  "previous": 1084,
+  "live_source_rows": 986,
+  "web_reviewed": 16,
+  "net_new": 216,
+  "note": "Live source import with historical preservation and selected direct-source review."
 }

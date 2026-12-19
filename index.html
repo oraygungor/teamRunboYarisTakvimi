@@ -38,8 +38,8 @@ const shortMonth=new Intl.DateTimeFormat("tr-TR",{month:"short",year:"numeric",t
 const today=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Istanbul",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
 const CANCELED=new Set(["cancelled","postponed","cancelled_or_postponed"]);
 const statuses={confirmed:"Web doğrulandı",listed:"Takvimde listeli",tentative:"Tarih belirsiz",cancelled:"İptal",postponed:"Ertelendi",cancelled_or_postponed:"İptal / ertelendi"};
-const typeLabels={"Yol":"Yol koşusu","Patika":"Patika / ultra","Bisiklet":"Bisiklet","Yüzme":"Yüzme","Oryantiring":"Oryantiring","Triatlon":"Triatlon","Diğer":"Diğer"};
-const typeClass={Yol:"road",Patika:"trail",Bisiklet:"cycle",Yüzme:"water",Triatlon:"water"};
+const typeLabels={"Yol":"Yol koşusu","Patika":"Patika / ultra","Bisiklet":"Bisiklet","Yüzme":"Yüzme","Oryantiring":"Oryantiring","Triatlon":"Triatlon","HYROX":"HYROX / fitness","Diğer":"Diğer"};
+const typeClass={Yol:"road",Patika:"trail",Bisiklet:"cycle",Yüzme:"water",Triatlon:"water",HYROX:"cycle"};
 let races=[],meta={},view="list",calMonth=today.slice(0,7),ready=false;
 const dstr=(y,m,d)=>{const a=new Date(Date.UTC(+y,+m-1,+d));return a.getUTCFullYear()===+y&&a.getUTCMonth()===+m-1&&a.getUTCDate()===+d?a.toISOString().slice(0,10):null};
 function parseDate(raw){const s=String(raw||"").replace(/\s/g,"").replace(/[–—]/g,"-").replace(/TBC\.?$/i,"");let m=s.match(/^(\d{1,2})(?:\.(\d{1,2})(?:\.(\d{4}))?)?-(\d{1,2})\.(\d{1,2})\.(\d{4})$/);if(m){let [_,d1,m1,y1,d2,m2,y2]=m;m1=m1||m2;y1=y1||String(+y2-(+m1>+m2?1:0));const a=dstr(y1,m1,d1),b=dstr(y2,m2,d2);return a&&b&&a<=b?[a,b]:[null,null]}m=s.match(/^(\d{1,2})\.(\d{1,2})\.(\d{4})$/);if(m){const a=dstr(m[3],m[2],m[1]);return[a,a]}m=s.match(/^(\d{4})-(\d{2})-(\d{2})$/);if(m){const a=dstr(m[1],m[2],m[3]);return[a,a]}return[null,null]}

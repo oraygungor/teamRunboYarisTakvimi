@@ -66,3 +66,22 @@ class Research(unittest.TestCase):
             self.assertIsNone(validate({**candidate,"sources":["https://invented.example"]},urls,date(2027,1,1),date(2027,1,31),{}))
             self.assertIsNone(validate({**candidate,"start_date":"2027-02-31"},urls,date(2027,1,1),date(2027,1,31),{}))
         with self.assertRaises(ValueError): unpack({"output":[]})
+
+class EditionIdentity(unittest.TestCase):
+    def test_move_same_edition(self):
+        old=normalize(dict(id=9,name="Example",date="26.12.2026",location="Erzurum",link="https://example.com"))
+        new=dict(old,date="16.01.2027",location="Erzurum, Palandöken")
+        got=merge([old],[new])
+        self.assertEqual(len(got),1)
+        self.assertEqual(got[0]["id"],9)
+        self.assertEqual(got[0]["start_date"],"2027-01-16")
+    def test_two_editions_preserved(self):
+        old=normalize(dict(id=9,name="Example",date="01.01.2027",location="Erzurum",link="https://example.com"))
+        new=dict(old,date="01.02.2027",id=10)
+        self.assertEqual(len(merge([old],[old,new])),2)
+    def test_web_source_priority(self):
+        old=normalize(dict(id=9,name="UTMB MCC",date="22-24.08.2027 TBC",location="Fransa",link="https://example.com/mcc",source_kind="web",status="tentative"))
+        new=dict(old,date="22.08.2027",location="İsviçre",source_kind="teamrunbo",status="listed")
+        got=merge([old],[new])
+        self.assertEqual(len(got),1)
+        self.assertEqual(got[0]["status"],"tentative")

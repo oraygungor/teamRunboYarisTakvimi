@@ -16,7 +16,7 @@ import unicodedata
 URL = "https://teamrunbo.com/yaristakvimimiz/"
 FILE = Path("races.json")
 META = Path("calendar-meta.json")
-TYPES = {"Yol": "🛣️", "Patika": "🌳", "Bisiklet": "🚴", "Yüzme": "🏊", "Oryantiring": "🧭", "Triatlon": "🏊", "Diğer": "🏁"}
+TYPES = {"Yol": "🛣️", "Patika": "🌳", "Bisiklet": "🚴", "Yüzme": "🏊", "Oryantiring": "🧭", "Triatlon": "🏊", "HYROX": "🏋️", "Diğer": "🏁"}
 TODAY = lambda: datetime.now(ZoneInfo("Europe/Istanbul")).date().isoformat()
 def clean(value):
     return " ".join(str(value or "").split())
@@ -77,6 +77,7 @@ def status_for(raw, notes="", struck=False):
 
 def type_for(icon, name=""):
     s = norm(icon + " " + name)
+    if "hyrox" in s: return "HYROX"
     if "triatlon" in s or "triathlon" in s or "ironman" in s or "aquathlon" in s: return "Triatlon"
     if any(x in icon for x in ("🌳", "🌋", "⛰", "🎢", "🌲")) or "patika" in s or "trail" in s: return "Patika"
     if "🛣" in icon or "yol" in norm(icon): return "Yol"
@@ -95,7 +96,7 @@ def normalize(r):
     r["status"] = r.get("status") or status_for(r["date"], r["notes"])
     if not a and r["status"] in ("listed", "confirmed"): r["status"] = "tentative"
     r["type"] = r.get("type") if r.get("type") in TYPES else type_for(r["icon"], r["name"])
-    if r["type"] == "Diğer":
+    if r["type"] == "Diğer" or "hyrox" in norm(r["name"]):
         r["type"] = type_for(r["icon"], r["name"])
     tags = [t for t in (r.get("tags") or []) if isinstance(t, str) and t != "TR"]
     notes = r["notes"]
@@ -124,8 +125,9 @@ def load():
 def merge(old, incoming, researched=False):
     """Update same identity; keep historical/missing rows and preserve AI-verified fields."""
     result = {identity(r): r for r in old}
+    incoming = [normalize(r) for r in incoming]
+    incoming_keys = {identity(r) for r in incoming}
     for r in incoming:
-        r = normalize(r)
         key = identity(r)
         matches = [k for k, v in result.items() if researched and r.get("existing_id") is not None
                    and str(v["id"]) == str(r["existing_id"])]
@@ -134,15 +136,28 @@ def merge(old, incoming, researched=False):
             # ID is only a hint: the model must preserve the identity name of supplied records.
             if norm(existing["name"]) != norm(r["name"]):
                 matches = []
-        # A source may change date or city spelling. Avoid adding a stale duplicate
-        # of an independently researched event when the name/location/year agree.
+        # Match the same edition conservatively when the source changes the spelling,
+        # date or location. Do not merge two editions explicitly present in one import.
         if not matches and key not in result and r.get("start_date"):
-            near = [k for k, v in result.items() if norm(v["name"]) == norm(r["name"])
-                    and v.get("start_date", "") and v["start_date"][:4] == r["start_date"][:4]
-                    and norm(v["location"]) == norm(r["location"])
-                    and (v.get("source_kind") == "web" or researched)
-                    and (v.get("link") == r.get("link") or v["start_date"] == r["start_date"]
-                         or r["start_date"] in v.get("previous_start_dates", []))]
+            near = []
+            for k, v in result.items():
+                if k in incoming_keys and k != key: continue
+                vn = {norm(x).replace(" ", "") for x in [v["name"], *v.get("aliases", [])]}
+                rn = {norm(x).replace(" ", "") for x in [r["name"], *r.get("aliases", [])]}
+                same_name = bool(vn & rn)
+                same_link = bool(v.get("link")) and v["link"].rstrip("/") == r.get("link","").rstrip("/")
+                left, right = norm(v["location"]), norm(r["location"])
+                same_place = bool(left and right) and (left in right or right in left)
+                prior = v.get("start_date")
+                if not prior:
+                    year = re.search(r"20\d{2}", v["date"])
+                    if same_name and same_link and year and year.group() == r["start_date"][:4]:
+                        near.append(k)
+                    continue
+                gap = abs((date.fromisoformat(prior) - date.fromisoformat(r["start_date"])).days)
+                if same_name and ((same_link and gap <= 60) or (same_place and gap == 0)
+                   or (r["start_date"] in v.get("previous_start_dates", []) and gap <= 120)):
+                    near.append(k)
             if len(near) == 1: matches = near
         previous_key = matches[0] if matches else key
         prev = result.get(previous_key)
@@ -157,6 +172,8 @@ def merge(old, incoming, researched=False):
             if previous_dates: r["previous_start_dates"] = list(dict.fromkeys(previous_dates))
             r["sources"] = list(dict.fromkeys(r["sources"] + prev["sources"]))
             r["tags"] = list(dict.fromkeys(r["tags"] + prev["tags"]))
+            aliases = list(dict.fromkeys([*prev.get("aliases", []), *r.get("aliases", []), prev["name"], r["name"]]))
+            if len(aliases) > 1: r["aliases"] = aliases
             if r.get("country") == "Diğer" and prev.get("country"): r["country"] = prev["country"]
             if not r["distance"]: r["distance"] = prev["distance"]
             if not r["notes"]: r["notes"] = prev["notes"]
