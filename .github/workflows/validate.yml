@@ -1,0 +1,30 @@
+name: Takvim Doğrulama
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scraper.py'
+      - 'research.py'
+      - 'tests/**'
+      - '.github/workflows/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Birim testleri
+        run: python -m unittest discover -s tests -v
+      - name: Canlı kaynak testi (yayın yok)
+        run: |
+          python scraper.py
+          python -m json.tool races.json >/dev/null
+          git diff --stat
