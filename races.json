@@ -2444,6 +2444,26 @@
     "source_kind": "teamrunbo"
   },
   {
+    "id": 389,
+    "type": "Yol",
+    "icon": "🛣",
+    "name": "Chios Sakız Adası Yarı Maratonu",
+    "date": "31.08.2025",
+    "location": "Yunanistan, Sakız Adası",
+    "distance": "1.5K çocuk koşusu, 5K, 10.5K, 21.1K",
+    "link": "https://www.chiosrunning.gr/imimarathonios-hiou/",
+    "tags": [],
+    "notes": "RR2015♥√",
+    "start_date": "2025-08-31",
+    "end_date": "2025-08-31",
+    "status": "listed",
+    "country": "Diğer",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo"
+  },
+  {
     "id": 386,
     "type": "Yol",
     "icon": "🛣",
@@ -2460,26 +2480,6 @@
     "end_date": "2025-08-31",
     "status": "listed",
     "country": "Türkiye",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo"
-  },
-  {
-    "id": 389,
-    "type": "Yol",
-    "icon": "🛣",
-    "name": "Chios Sakız Adası Yarı Maratonu",
-    "date": "31.08.2025",
-    "location": "Yunanistan, Sakız Adası",
-    "distance": "1.5K çocuk koşusu, 5K, 10.5K, 21.1K",
-    "link": "https://www.chiosrunning.gr/imimarathonios-hiou/",
-    "tags": [],
-    "notes": "RR2015♥√",
-    "start_date": "2025-08-31",
-    "end_date": "2025-08-31",
-    "status": "listed",
-    "country": "Diğer",
     "sources": [
       "https://teamrunbo.com/yaristakvimimiz/"
     ],
@@ -10637,14 +10637,14 @@
     "source_kind": "teamrunbo"
   },
   {
-    "id": 768,
+    "id": 767,
     "type": "Patika",
     "icon": "🌳",
-    "name": "Ultra-Trail Great Wall by UTMB",
+    "name": "Ultra – Trail Snowdonia by UTMB",
     "date": "15-17.05.2026",
-    "location": "Çin",
-    "distance": "10K, 20K, 50K, 100K",
-    "link": "https://dajingmen.utmb.world/",
+    "location": "İngiltere",
+    "distance": "25K, 56K, 104K, 100M",
+    "link": "https://snowdonia.utmb.world/",
     "tags": [
       "UTMB"
     ],
@@ -10659,14 +10659,14 @@
     "source_kind": "teamrunbo"
   },
   {
-    "id": 767,
+    "id": 768,
     "type": "Patika",
     "icon": "🌳",
-    "name": "Ultra – Trail Snowdonia by UTMB",
+    "name": "Ultra-Trail Great Wall by UTMB",
     "date": "15-17.05.2026",
-    "location": "İngiltere",
-    "distance": "25K, 56K, 104K, 100M",
-    "link": "https://snowdonia.utmb.world/",
+    "location": "Çin",
+    "distance": "10K, 20K, 50K, 100K",
+    "link": "https://dajingmen.utmb.world/",
     "tags": [
       "UTMB"
     ],
@@ -13093,29 +13093,6 @@
     "source_kind": "teamrunbo"
   },
   {
-    "id": 878,
-    "type": "Patika",
-    "icon": "🌳",
-    "name": "Safrun Ultra Trail",
-    "date": "04-05.07.2026",
-    "location": "Karabük",
-    "distance": "6K, 12.5K, 20.5K, 47K",
-    "link": "https://apphurra.com/etkinlik/safrun-ultra-trail",
-    "tags": [
-      "TR",
-      "YENİ"
-    ],
-    "notes": "🇹🇷 (YENİ 🎈)",
-    "start_date": "2026-07-04",
-    "end_date": "2026-07-05",
-    "status": "listed",
-    "country": "Türkiye",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo"
-  },
-  {
     "name": "Safrun Ultra – Trail Run",
     "date": "04-05.07.2026",
     "location": "Karabük, Safranbolu",
@@ -13137,6 +13114,29 @@
     "end_date": "2026-07-05",
     "country": "Türkiye",
     "id": "race-9ccd28a5bab5104f"
+  },
+  {
+    "id": 878,
+    "type": "Patika",
+    "icon": "🌳",
+    "name": "Safrun Ultra Trail",
+    "date": "04-05.07.2026",
+    "location": "Karabük",
+    "distance": "6K, 12.5K, 20.5K, 47K",
+    "link": "https://apphurra.com/etkinlik/safrun-ultra-trail",
+    "tags": [
+      "TR",
+      "YENİ"
+    ],
+    "notes": "🇹🇷 (YENİ 🎈)",
+    "start_date": "2026-07-04",
+    "end_date": "2026-07-05",
+    "status": "listed",
+    "country": "Türkiye",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo"
   },
   {
     "id": 880,
@@ -18625,28 +18625,6 @@
     "id": 42
   },
   {
-    "id": 41,
-    "type": "Patika",
-    "icon": "🌳",
-    "name": "Ömer Besim Kros Koşusu",
-    "date": "15.11.2026",
-    "location": "İstanbul",
-    "distance": "1500m, 4500m, 6000m, 7500m",
-    "link": "https://taf.org.tr/10-omer-besim-kosalay-kros-musabakasi-ve-kros-turkiye-sampiyonasi-statusu/",
-    "tags": [
-      "TR"
-    ],
-    "notes": "🇹🇷",
-    "start_date": "2026-11-15",
-    "end_date": "2026-11-15",
-    "status": "listed",
-    "country": "Türkiye",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo"
-  },
-  {
     "id": 43,
     "type": "Yol",
     "icon": "🛣",
@@ -18660,6 +18638,28 @@
       "YENİ"
     ],
     "notes": "🇹🇷 (YENİ 🎈)",
+    "start_date": "2026-11-15",
+    "end_date": "2026-11-15",
+    "status": "listed",
+    "country": "Türkiye",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo"
+  },
+  {
+    "id": 41,
+    "type": "Patika",
+    "icon": "🌳",
+    "name": "Ömer Besim Kros Koşusu",
+    "date": "15.11.2026",
+    "location": "İstanbul",
+    "distance": "1500m, 4500m, 6000m, 7500m",
+    "link": "https://taf.org.tr/10-omer-besim-kosalay-kros-musabakasi-ve-kros-turkiye-sampiyonasi-statusu/",
+    "tags": [
+      "TR"
+    ],
+    "notes": "🇹🇷",
     "start_date": "2026-11-15",
     "end_date": "2026-11-15",
     "status": "listed",
@@ -19579,19 +19579,21 @@
     "date": "17-20.12.2026",
     "location": "Muğla, Datça",
     "distance": "Ayhan Esen ile 4 gün etaplı koşu kampı, yoga, yürüyüş, yüzme, seminerler",
-    "link": "https://www.instagram.com/runrechargecamp/",
+    "link": "https://www.ayhanesen.com.tr/run-recharge-camp",
     "tags": [
       "TR"
     ],
     "notes": "🇹🇷",
     "start_date": "2026-12-17",
     "end_date": "2026-12-20",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Türkiye",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.ayhanesen.com.tr/run-recharge-camp"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "TOŞ 2. Kademe Yarışları",
@@ -19605,15 +19607,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.oryantiring.org.tr/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2026-12-18",
     "end_date": "2026-12-20",
     "country": "Türkiye",
-    "id": 77
+    "id": 77,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Dark Run İstanbul",
@@ -19643,7 +19647,7 @@
     "name": "Night Run – Aydos",
     "date": "19.12.2026",
     "location": "İstanbul",
-    "distance": "4K, 8K",
+    "distance": "3,5K, 6,5K",
     "notes": "🇹🇷 (YENİ 🎈)",
     "icon": "🌳",
     "type": "Patika",
@@ -19652,15 +19656,17 @@
       "TR",
       "YENİ"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://runnight.org/aydos"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2026-12-19",
     "end_date": "2026-12-19",
     "country": "Türkiye",
-    "id": "race-36aff7736c5eddcd"
+    "id": "race-36aff7736c5eddcd",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Dust Night Run II – Kapalıçarşı",
@@ -19674,11 +19680,12 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://runawayzone.com/etkinlik-detay/92-dust-night-run-ii?list=%2Fetkinlikler&listState=f7c9a8d3860cdc0f43c8ac2f619f5419"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2026-12-20",
     "end_date": "2026-12-20",
     "country": "Türkiye",
@@ -19686,7 +19693,8 @@
     "aliases": [
       "Dust Night Run – Kapalıçarşı",
       "Dust Night Run II – Kapalıçarşı"
-    ]
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Adana En Uzun Gece Koşusu",
@@ -19696,19 +19704,21 @@
     "notes": "🇹🇷",
     "icon": "🛣",
     "type": "Yol",
-    "link": "https://www.hermesentry.com/r/21-aralik-gece-kosusu",
+    "link": "https://hermesentry.com/r/21-aralik-gece-kosusu",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://hermesentry.com/r/21-aralik-gece-kosusu"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2026-12-21",
     "end_date": "2026-12-21",
     "country": "Türkiye",
-    "id": "race-feaffcd90baeea25"
+    "id": "race-feaffcd90baeea25",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Ankara En Uzun Gece Koşusu",
@@ -19718,20 +19728,22 @@
     "notes": "🇹🇷 (YENİ 🎈)",
     "icon": "🛣",
     "type": "Yol",
-    "link": "https://www.gundonumu.com/aralik/",
+    "link": "https://www.hermesentry.com/en/r/1-ankara-en-uzun-gece-kosusu/",
     "tags": [
       "TR",
       "YENİ"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.hermesentry.com/en/r/1-ankara-en-uzun-gece-kosusu/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2026-12-21",
     "end_date": "2026-12-21",
     "country": "Türkiye",
-    "id": "race-686f08f8e1c69132"
+    "id": "race-686f08f8e1c69132",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "İzmir En Uzun Gece Eğlence Koşusu",
@@ -19745,15 +19757,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.maratonizmir.org/tr/yarisma?id=90"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2026-12-21",
     "end_date": "2026-12-21",
     "country": "Türkiye",
-    "id": "race-d79c980b9d74494e"
+    "id": "race-d79c980b9d74494e",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Şehit Asteğmen Kubilay Yol Koşusu",
@@ -19790,15 +19804,17 @@
       "TR",
       "UTMB"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "http://www.antalyaultra.org/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2026-12-26",
     "end_date": "2026-12-27",
     "country": "Türkiye",
-    "id": 81
+    "id": 81,
+    "verified_at": "2026-12-19"
   },
   {
     "id": 82,
@@ -19815,12 +19831,14 @@
     "notes": "🇹🇷 √",
     "start_date": "2026-12-27",
     "end_date": "2026-12-27",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Türkiye",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://kosu.taf.org.tr/yarisma_detay.php?id=104"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Gazi Atatürk Dağ Koşusu",
@@ -19871,22 +19889,24 @@
     "type": "Patika",
     "icon": "🌳",
     "name": "Yılbaşı Koşu Kampı",
-    "date": "31.12-03.01.2027",
+    "date": "31.12.2026-03.01.2027",
     "location": "Antalya, Adrasan",
     "distance": "4 günde 55K koşu kampı",
-    "link": "https://www.hermesentry.com/r/yilbasi-kosu-kampi",
+    "link": "https://www.hermesentry.com/en/r/yilbasi-kosu-kampi/",
     "tags": [
       "TR"
     ],
     "notes": "🇹🇷",
     "start_date": "2026-12-31",
     "end_date": "2027-01-03",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Türkiye",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.hermesentry.com/en/r/yilbasi-kosu-kampi/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Osmaniye Karacaoğlanoğlu Koşusu",
@@ -19916,7 +19936,7 @@
     "type": "Patika",
     "icon": "🌳",
     "name": "Vietnam Highlands Trail by UTMB",
-    "date": "08-10.01.2027",
+    "date": "07-10.01.2027",
     "location": "Vietnam",
     "distance": "10K, 20K, 50K, 100K",
     "link": "https://vietnamhighlands.utmb.world/",
@@ -19924,14 +19944,67 @@
       "UTMB"
     ],
     "notes": "*UTMBWS*",
-    "start_date": "2027-01-08",
+    "start_date": "2027-01-07",
     "end_date": "2027-01-10",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://vietnamhighlands.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "previous_start_dates": [
+      "2027-01-08"
+    ],
+    "verified_at": "2026-12-19"
+  },
+  {
+    "id": "race-kayakla-oryantiring-ts-ordu-2027",
+    "name": "Kayakla Oryantiring Türkiye Şampiyonası",
+    "type": "Oryantiring",
+    "icon": "🧭",
+    "date": "08-10.01.2027",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-10",
+    "location": "Ordu, Kabadüz",
+    "distance": "",
+    "link": "https://www.oryantiring.org.tr/",
+    "tags": [
+      "TR"
+    ],
+    "notes": "🇹🇷",
+    "status": "confirmed",
+    "country": "Türkiye",
+    "sources": [
+      "https://www.oryantiring.org.tr/"
+    ],
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
+  },
+  {
+    "id": 89,
+    "type": "Patika",
+    "icon": "🌳",
+    "name": "La Corsa della Bora",
+    "date": "09-10.01.2027",
+    "location": "İtalya, Trieste",
+    "distance": "5,5K, 14,8K, 23K, 36K, 55K, 61K, 116K",
+    "link": "https://www.s1trail.com/en/",
+    "tags": [],
+    "notes": "",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-10",
+    "status": "confirmed",
+    "country": "Diğer",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.s1trail.com/en/"
+    ],
+    "source_kind": "web",
+    "previous_start_dates": [
+      "2027-01-10"
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Adana Kurtuluş Yarı Maratonu",
@@ -19941,39 +20014,21 @@
     "notes": "🇹🇷",
     "icon": "🛣",
     "type": "Yol",
-    "link": "https://www.hermesentry.com/r/17uluslararasi-adana-kurtulus-yari-maratonu",
+    "link": "https://adanakurtulusmaratonu.adana.bel.tr/",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://adanakurtulusmaratonu.adana.bel.tr/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-01-10",
     "end_date": "2027-01-10",
     "country": "Türkiye",
-    "id": 88
-  },
-  {
-    "id": 89,
-    "type": "Patika",
-    "icon": "🌳",
-    "name": "La Corsa della Bora",
-    "date": "10.01.2027",
-    "location": "İtalya, Trieste",
-    "distance": "21K, 34K, 57K, 84K, 105K",
-    "link": "https://www.s1trail.com/en/",
-    "tags": [],
-    "notes": "",
-    "start_date": "2027-01-10",
-    "end_date": "2027-01-10",
-    "status": "listed",
-    "country": "Diğer",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo"
+    "id": 88,
+    "verified_at": "2026-12-19"
   },
   {
     "id": 91,
@@ -19990,12 +20045,14 @@
     "notes": "🇹🇷",
     "start_date": "2027-01-16",
     "end_date": "2027-01-16",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Türkiye",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.kisyuzmemaratonu.org/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 90,
@@ -20085,12 +20142,15 @@
     "notes": "√",
     "start_date": "2027-01-17",
     "end_date": "2027-01-17",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.dubaimarathon.org/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19",
+    "registration_status": "open"
   },
   {
     "id": 93,
@@ -20105,12 +20165,14 @@
     "notes": "*WTM*",
     "start_date": "2027-01-21",
     "end_date": "2027-01-24",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://hk100ultra.com/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 95,
@@ -20127,12 +20189,35 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-01-22",
     "end_date": "2027-01-24",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://arcofattrition.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
+  },
+  {
+    "id": "race-hyrox-amsterdam-2027",
+    "name": "HYROX Amsterdam",
+    "type": "HYROX",
+    "icon": "🏋",
+    "date": "22-31.01.2027",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-31",
+    "location": "Hollanda, Amsterdam",
+    "distance": "",
+    "link": "https://hyrox.com/event/hyrox-amsterdam/",
+    "tags": [],
+    "notes": "22–24 ve 27–31 Ocak 2027; 25–26 Ocak yarış yok.",
+    "status": "confirmed",
+    "country": "Diğer",
+    "sources": [
+      "https://support.hyrox.com/?country=NL"
+    ],
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "MEDITERRANEAN CHAMPIONSHIPS IN ORIENTEERING",
@@ -20155,6 +20240,32 @@
     "end_date": "2027-01-24",
     "country": "Türkiye",
     "id": 94
+  },
+  {
+    "name": "Aliman Pehlivan Türkiye Masterler Salon Şampiyonası",
+    "date": "23-24.01.2027 TBC",
+    "location": "Bursa",
+    "distance": "",
+    "notes": "🇹🇷",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://taf.org.tr/",
+    "tags": [
+      "TR"
+    ],
+    "status": "tentative",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://taf.org.tr/wp-content/uploads/2026/11/2027-Taslak-Faaliyet-Takvimi.pdf#page=1"
+    ],
+    "source_kind": "web",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-24",
+    "country": "Türkiye",
+    "id": "race-b1879dbe0c779a02",
+    "previous_start_dates": [
+      "2027-01-30"
+    ]
   },
   {
     "name": "TOŞ 3. Kademe Yarışları",
@@ -20193,12 +20304,14 @@
     "notes": "🇹🇷",
     "start_date": "2027-01-24",
     "end_date": "2027-01-24",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Türkiye",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.teamkronos.com/ugur-mumcu-yol-kosusu"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 97,
@@ -20215,34 +20328,14 @@
     "notes": "🇹🇷 WRE (World Ranking Event)",
     "start_date": "2027-01-25",
     "end_date": "2027-01-31",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Türkiye",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://antalyaomeeting.com/"
     ],
-    "source_kind": "teamrunbo"
-  },
-  {
-    "name": "Aliman Pehlivan Türkiye Masterler Salon Şampiyonası",
-    "date": "30-31.01.2027",
-    "location": "Bursa",
-    "distance": "",
-    "notes": "🇹🇷",
-    "icon": "🛣",
-    "type": "Yol",
-    "link": "https://taf.org.tr/",
-    "tags": [
-      "TR"
-    ],
-    "status": "listed",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo",
-    "start_date": "2027-01-30",
-    "end_date": "2027-01-31",
-    "country": "Türkiye",
-    "id": "race-b1879dbe0c779a02"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Heliz Kaş Ultra Trail",
@@ -20290,12 +20383,14 @@
     "notes": "🇹🇷 (YENİ 🎈)",
     "start_date": "2027-01-31",
     "end_date": "2027-01-31",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Türkiye",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.hermesentry.com/r/hermos-canyon-run"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 99,
@@ -20310,12 +20405,35 @@
     "notes": "",
     "start_date": "2027-01-31",
     "end_date": "2027-01-31",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://aims-worldrunning.org/races/10410.html"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
+  },
+  {
+    "id": "race-hyrox-toulouse-2027",
+    "name": "HYROX Toulouse",
+    "type": "HYROX",
+    "icon": "🏋",
+    "date": "03-07.02.2027",
+    "start_date": "2027-02-03",
+    "end_date": "2027-02-07",
+    "location": "Fransa, Toulouse",
+    "distance": "",
+    "link": "https://support.hyrox.com/?country=FR",
+    "tags": [],
+    "notes": "",
+    "status": "confirmed",
+    "country": "Diğer",
+    "sources": [
+      "https://support.hyrox.com/?country=FR"
+    ],
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Badem Çiçeği Festivali",
@@ -20373,19 +20491,43 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://ituodays.com/races/langs/2027/tr/bulletin.pdf#page=7"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-02-06",
     "end_date": "2027-02-07",
     "country": "Türkiye",
-    "id": 142
+    "id": 142,
+    "verified_at": "2026-12-19"
+  },
+  {
+    "id": 102,
+    "type": "Yol",
+    "icon": "🛣",
+    "name": "Kilimanjaro Marathon",
+    "date": "07.02.2027",
+    "location": "Tanzanya",
+    "distance": "21K, 42K",
+    "link": "https://aims-worldrunning.org/races/656.html",
+    "tags": [],
+    "notes": "",
+    "start_date": "2027-02-07",
+    "end_date": "2027-02-07",
+    "status": "confirmed",
+    "country": "Diğer",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://aims-worldrunning.org/races/656.html"
+    ],
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "St Paul Ultra Trail",
-    "date": "06.02.2027",
+    "date": "07.02.2027",
     "location": "Antalya, Köprülü Kanyon",
     "distance": "14K, 22K, 51K",
     "notes": "🇹🇷 ITRA √",
@@ -20396,39 +20538,24 @@
       "TR",
       "ITRA"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.stpaultrailrun.com/"
     ],
-    "source_kind": "teamrunbo",
-    "start_date": "2027-02-06",
-    "end_date": "2027-02-06",
+    "source_kind": "web",
+    "start_date": "2027-02-07",
+    "end_date": "2027-02-07",
     "country": "Türkiye",
     "id": 100,
     "aliases": [
       "St Paultra Trail Run",
       "St Paul Ultra Trail"
-    ]
-  },
-  {
-    "id": 102,
-    "type": "Yol",
-    "icon": "🛣",
-    "name": "Kilimanjaro Marathon",
-    "date": "07.02.2027",
-    "location": "Tanzanya",
-    "distance": "21K, 42K",
-    "link": "https://www.kilimanjaromarathon.com/",
-    "tags": [],
-    "notes": "",
-    "start_date": "2027-02-07",
-    "end_date": "2027-02-07",
-    "status": "listed",
-    "country": "Diğer",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
     ],
-    "source_kind": "teamrunbo"
+    "previous_start_dates": [
+      "2027-02-06"
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Winter Run İstanbul V.",
@@ -20442,15 +20569,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://runawayzone.com/etkinlik-detay/87-winter-run-istanbul-v?list=%2Fetkinlikler&listState=f7c9a8d3860cdc0f43c8ac2f619f5419"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-02-07",
     "end_date": "2027-02-07",
     "country": "Türkiye",
-    "id": 101
+    "id": 101,
+    "verified_at": "2026-12-19"
   },
   {
     "id": 105,
@@ -20465,12 +20594,14 @@
     "notes": "*WTM*",
     "start_date": "2027-02-13",
     "end_date": "2027-02-14",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.aravaiparunning.com/blackcanyon/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Bodrun Ultra Maratonu",
@@ -20506,15 +20637,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.uci.org/competition-details/2027/ROA/80528"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-02-13",
     "end_date": "2027-02-13",
     "country": "Türkiye",
-    "id": "race-c901d9e8bd0c7c8b"
+    "id": "race-c901d9e8bd0c7c8b",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 104,
@@ -20531,32 +20664,14 @@
     "notes": "*UTMBWS* ♥",
     "start_date": "2027-02-13",
     "end_date": "2027-02-14",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://vietnamhighlands.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
-  },
-  {
-    "id": 103,
-    "type": "Patika",
-    "icon": "🌳",
-    "name": "The Barkley Marathons",
-    "date": "13.02.2027 TBC",
-    "location": "ABD, Tennessee",
-    "distance": "100M",
-    "link": "https://ultraracecalendar.com/events/2826/barkley-marathons/",
-    "tags": [],
-    "notes": "Yarış formatı gereği organizasyon tarihi belli değildir.",
-    "start_date": "2027-02-13",
-    "end_date": "2027-02-13",
-    "status": "tentative",
-    "country": "Diğer",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 106,
@@ -20571,12 +20686,14 @@
     "notes": "",
     "start_date": "2027-02-14",
     "end_date": "2027-02-14",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.mitjamarato.barcelona/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 107,
@@ -20591,12 +20708,14 @@
     "notes": "",
     "start_date": "2027-02-14",
     "end_date": "2027-02-14",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.romeoegiuliettarunhalfmarathon.it/en"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 108,
@@ -20611,34 +20730,14 @@
     "notes": "",
     "start_date": "2027-02-14",
     "end_date": "2027-02-14",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://splitmarathon.com/en/"
     ],
-    "source_kind": "teamrunbo"
-  },
-  {
-    "name": "Grand Prix Alanya",
-    "date": "20-21.02.2027",
-    "location": "Alanya",
-    "distance": "",
-    "notes": "🇹🇷",
-    "icon": "🚵‍♂️",
-    "type": "Bisiklet",
-    "link": "https://uci-competition.tech.uci.ch/competitions/78c91de6-a1d1-4de2-84df-568659af8bd4",
-    "tags": [
-      "TR"
-    ],
-    "status": "listed",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo",
-    "start_date": "2027-02-20",
-    "end_date": "2027-02-21",
-    "country": "Türkiye",
-    "id": "race-16ad1a7e901dc463"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Sparta City Ultra",
@@ -20650,15 +20749,44 @@
     "type": "Yol",
     "link": "https://spartanrunners.gr/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://spartanrunners.gr/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-02-20",
     "end_date": "2027-02-21",
     "country": "Diğer",
-    "id": "race-145e24aee1f670b8"
+    "id": "race-145e24aee1f670b8",
+    "verified_at": "2026-12-19"
+  },
+  {
+    "name": "Grand Prix Alanya",
+    "date": "21.02.2027",
+    "location": "Alanya",
+    "distance": "",
+    "notes": "🇹🇷",
+    "icon": "🚵‍♂️",
+    "type": "Bisiklet",
+    "link": "https://fr.uci.org/competition-details/2027/ROA/80970",
+    "tags": [
+      "TR"
+    ],
+    "status": "confirmed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://fr.uci.org/competition-details/2027/ROA/80970"
+    ],
+    "source_kind": "web",
+    "start_date": "2027-02-21",
+    "end_date": "2027-02-21",
+    "country": "Türkiye",
+    "id": "race-16ad1a7e901dc463",
+    "previous_start_dates": [
+      "2027-02-20"
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Napoli City Half Marathon",
@@ -20670,15 +20798,17 @@
     "type": "Yol",
     "link": "https://www.napolirunning.com/?lang=en",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.napolirunning.com/?lang=en"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-02-21",
     "end_date": "2027-02-21",
     "country": "Diğer",
-    "id": 110
+    "id": 110,
+    "verified_at": "2026-12-19"
   },
   {
     "id": 109,
@@ -20693,12 +20823,15 @@
     "notes": "",
     "start_date": "2027-02-21",
     "end_date": "2027-02-21",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.zurichmaratonsevilla.es/en"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19",
+    "registration_status": "closed"
   },
   {
     "id": 111,
@@ -20713,12 +20846,14 @@
     "notes": "*WTM*RR2019",
     "start_date": "2027-02-22",
     "end_date": "2027-02-28",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://transgrancanaria.net/en/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Grand Prix Pedalia",
@@ -20728,19 +20863,21 @@
     "notes": "🇹🇷",
     "icon": "🚵‍♂️",
     "type": "Bisiklet",
-    "link": "https://uci-competition.tech.uci.ch/competitions/e382ca81-408f-4d91-b942-4bc3004c0979",
+    "link": "https://fr.uci.org/competition-details/2027/ROA/80129",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://fr.uci.org/competition-details/2027/ROA/80129"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-02-27",
     "end_date": "2027-02-27",
     "country": "Türkiye",
-    "id": "race-31b761db6477a392"
+    "id": "race-31b761db6477a392",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Nif Ultra",
@@ -20756,15 +20893,17 @@
       "UTMB",
       "ITRA"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://nifultra.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-02-27",
     "end_date": "2027-02-27",
     "country": "Türkiye",
-    "id": 112
+    "id": 112,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Cuatro Refugios",
@@ -20774,17 +20913,19 @@
     "notes": "SKYRACE WS 🔴",
     "icon": "🎢",
     "type": "Patika",
-    "link": "https://www.carrera4refugios.com.ar/inicio",
+    "link": "https://www.skyrunnerworldseries.com/races/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.skyrunnerworldseries.com/races/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-02-28",
     "end_date": "2027-02-28",
     "country": "Diğer",
-    "id": "race-5eaaad6e64bd7b8e"
+    "id": "race-5eaaad6e64bd7b8e",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Didim Koşu Festivali",
@@ -20848,12 +20989,14 @@
     "notes": "RR2016",
     "start_date": "2027-02-28",
     "end_date": "2027-02-28",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://maltamarathon.com/malta-marathon/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 116,
@@ -20888,12 +21031,14 @@
     "notes": "",
     "start_date": "2027-02-28",
     "end_date": "2027-02-28",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.romaostia.it/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Tour of Antalya",
@@ -20903,19 +21048,21 @@
     "notes": "🇹🇷",
     "icon": "🚵‍♂️",
     "type": "Bisiklet",
-    "link": "https://www.tourofantalya.com/",
+    "link": "https://fr.uci.org/competition-details/2027/ROA/80524",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://fr.uci.org/competition-details/2027/ROA/80524"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-03-04",
     "end_date": "2027-03-07",
     "country": "Türkiye",
-    "id": "race-5b6a9a9e39d4a659"
+    "id": "race-5b6a9a9e39d4a659",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 117,
@@ -20932,12 +21079,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-03-05",
     "end_date": "2027-03-07",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://xtrail.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Acantilados del Norte Skyrace",
@@ -20949,15 +21098,17 @@
     "type": "Patika",
     "link": "https://acantiladosdelnorte.com/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.avaibooksports.com/inscripcion/acantilados-del-norte-skyrace-2027/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-03-06",
     "end_date": "2027-03-06",
     "country": "Diğer",
-    "id": "race-106aa27435554d24"
+    "id": "race-106aa27435554d24",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "ODTÜ Open",
@@ -21014,12 +21165,14 @@
     "notes": "",
     "start_date": "2027-03-07",
     "end_date": "2027-03-07",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.chiosrunning.gr/womens-run/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 121,
@@ -21034,12 +21187,14 @@
     "notes": "SuperHalfs",
     "start_date": "2027-03-07",
     "end_date": "2027-03-07",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://maratonaclubedeportugal.com/wp-content/uploads/01.REGULAMENTO_EDP_MEIA_MARATONA_DE_LISBOA_2027_EN.pdf#page=1"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 123,
@@ -21054,12 +21209,14 @@
     "notes": "",
     "start_date": "2027-03-07",
     "end_date": "2027-03-07",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.mccourtfoundation.org/event/los-angeles-marathon/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 120,
@@ -21074,12 +21231,14 @@
     "notes": "",
     "start_date": "2027-03-07",
     "end_date": "2027-03-07",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.hokasemimarathondeparis.com/en/the-course"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 122,
@@ -21094,12 +21253,14 @@
     "notes": "",
     "start_date": "2027-03-07",
     "end_date": "2027-03-07",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.bolognamarathon.run/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 119,
@@ -21114,12 +21275,14 @@
     "notes": "Abbott World Marathon Majors",
     "start_date": "2027-03-07",
     "end_date": "2027-03-07",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.marathon.tokyo/en/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Andes Mountain SkyRace",
@@ -21131,15 +21294,42 @@
     "type": "Patika",
     "link": "https://merrellandesmountainskyrace.cl/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://merrellandesmountainskyrace.cl/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-03-13",
     "end_date": "2027-03-13",
     "country": "Diğer",
-    "id": "race-a0cf84fce222e2ba"
+    "id": "race-a0cf84fce222e2ba",
+    "verified_at": "2026-12-19"
+  },
+  {
+    "id": 128,
+    "type": "Yol",
+    "icon": "🛣",
+    "name": "Mezza Maratona d’Italia – Memorial Enzo Ferrari",
+    "date": "13-14.03.2027",
+    "location": "İtalya, Modena",
+    "distance": "5K, 10K, 21K",
+    "link": "https://mezzamaratonaditalia.it/",
+    "tags": [],
+    "notes": "",
+    "start_date": "2027-03-13",
+    "end_date": "2027-03-14",
+    "status": "confirmed",
+    "country": "Diğer",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://mezzamaratonaditalia.it/"
+    ],
+    "source_kind": "web",
+    "previous_start_dates": [
+      "2027-03-14"
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Lidya Kral Yolu Koşusu",
@@ -21149,21 +21339,23 @@
     "notes": "🇹🇷 ITRA UTMB INDEX √",
     "icon": "🌳",
     "type": "Patika",
-    "link": "https://lidyakralyolutrail.com/",
+    "link": "https://www.hermesentry.com/en/r/lidya-kral-yolu-kosusu/33k-tmolos-kosusu/",
     "tags": [
       "TR",
       "UTMB",
       "ITRA"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.hermesentry.com/en/r/lidya-kral-yolu-kosusu/33k-tmolos-kosusu/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-03-14",
     "end_date": "2027-03-14",
     "country": "Türkiye",
-    "id": 125
+    "id": 125,
+    "verified_at": "2026-12-19"
   },
   {
     "id": 127,
@@ -21178,32 +21370,14 @@
     "notes": "",
     "start_date": "2027-03-14",
     "end_date": "2027-03-14",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.zurichmaratobarcelona.es/en/"
     ],
-    "source_kind": "teamrunbo"
-  },
-  {
-    "id": 128,
-    "type": "Yol",
-    "icon": "🛣",
-    "name": "Mezza Maratona d’Italia – Memorial Enzo Ferrari",
-    "date": "14.03.2027",
-    "location": "İtalya, Modena",
-    "distance": "5K, 10K, 21K",
-    "link": "https://mezzamaratonaditalia.it/",
-    "tags": [],
-    "notes": "",
-    "start_date": "2027-03-14",
-    "end_date": "2027-03-14",
-    "status": "listed",
-    "country": "Diğer",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Nobel Tıp Bayramı Koşusu",
@@ -21213,40 +21387,22 @@
     "notes": "🇹🇷 (YENİ 🎈)",
     "icon": "🛣",
     "type": "Yol",
-    "link": "https://runawayzone.com/etkinlik-detay/96-run-for-longevity-nobel-tip-bayrami-kosusu?list=%2Fetkinlikler&listState=9852d5fb624f65142f9872672502e653",
+    "link": "https://runawayzone.com/etkinlik-detay/96-run-for-longevity-nobel-tip-bayrami-kosusu?list=%2Fetkinlikler&listState=b029e8a0caa56e05c39416b43da4bb25",
     "tags": [
       "TR",
       "YENİ"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://runawayzone.com/etkinlik-detay/96-run-for-longevity-nobel-tip-bayrami-kosusu?list=%2Fetkinlikler&listState=b029e8a0caa56e05c39416b43da4bb25"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-03-14",
     "end_date": "2027-03-14",
     "country": "Türkiye",
-    "id": "race-de8204971c633f1d"
-  },
-  {
-    "id": 129,
-    "type": "Yol",
-    "icon": "🛣",
-    "name": "NYC Half",
-    "date": "14.03.2027",
-    "location": "ABD",
-    "distance": "21K",
-    "link": "https://events.nyrr.org/d4503a2fc09a2fc169d3",
-    "tags": [],
-    "notes": "",
-    "start_date": "2027-03-14",
-    "end_date": "2027-03-14",
-    "status": "listed",
-    "country": "Diğer",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo"
+    "id": "race-de8204971c633f1d",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 126,
@@ -21256,37 +21412,19 @@
     "date": "14.03.2027",
     "location": "İtalya, Roma",
     "distance": "42K",
-    "link": "https://www.runromethemarathon.com/en/home-en/",
+    "link": "https://www.runromethemarathon.com/wp-content/uploads/2026/12/RRTM27-regolamento-ENG.pdf#page=1",
     "tags": [],
     "notes": "",
     "start_date": "2027-03-14",
     "end_date": "2027-03-14",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.runromethemarathon.com/wp-content/uploads/2026/12/RRTM27-regolamento-ENG.pdf#page=1"
     ],
-    "source_kind": "teamrunbo"
-  },
-  {
-    "name": "Warsaw Half Marathon",
-    "date": "14.03.2027",
-    "location": "Polonya",
-    "distance": "5K, 21K",
-    "notes": "SuperHalfs EUROPA",
-    "icon": "🛣",
-    "type": "Yol",
-    "link": "https://polmaratonwarszawski.com/en/",
-    "tags": [],
-    "status": "listed",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo",
-    "start_date": "2027-03-14",
-    "end_date": "2027-03-14",
-    "country": "Diğer",
-    "id": "race-5c7b82fbd4223f18"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 130,
@@ -21303,12 +21441,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-03-18",
     "end_date": "2027-03-21",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://chianti.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "İznik Ultra Maratonu",
@@ -21349,12 +21489,14 @@
     "notes": "♥",
     "start_date": "2027-03-19",
     "end_date": "2027-03-21",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.sciacchetrail.com/?lang=en"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 132,
@@ -21364,17 +21506,19 @@
     "date": "20-21.03.2027",
     "location": "Fransa, Paris",
     "distance": "10K, 20K, 30K, 35K, 45K, 80K,120K",
-    "link": "https://in.njuko.com/salomon-ecotrail-paris-printemps-2027?currentPage=select-competition",
+    "link": "https://www.paris.fr/evenements/l-ecotrail-de-paris-127655",
     "tags": [],
     "notes": "",
     "start_date": "2027-03-20",
     "end_date": "2027-03-21",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.paris.fr/evenements/l-ecotrail-de-paris-127655"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 135,
@@ -21389,12 +21533,15 @@
     "notes": "",
     "start_date": "2027-03-21",
     "end_date": "2027-03-21",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://lavalettemarathon.com/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19",
+    "registration_deadline": "2027-03-10"
   },
   {
     "name": "NBL Tıp Koşusu",
@@ -21418,6 +21565,31 @@
     "end_date": "2027-03-21",
     "country": "Türkiye",
     "id": 133
+  },
+  {
+    "id": 129,
+    "type": "Yol",
+    "icon": "🛣",
+    "name": "NYC Half",
+    "date": "21.03.2027",
+    "location": "ABD",
+    "distance": "21K",
+    "link": "https://prod.nyrr.org/races-and-events/2027/2027-united-airlines-nyc-half",
+    "tags": [],
+    "notes": "",
+    "start_date": "2027-03-21",
+    "end_date": "2027-03-21",
+    "status": "confirmed",
+    "country": "Diğer",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://prod.nyrr.org/run/race-registration-launch-timeline"
+    ],
+    "source_kind": "web",
+    "previous_start_dates": [
+      "2027-03-14"
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "name": "One Run İzmir",
@@ -21451,15 +21623,17 @@
     "type": "Yol",
     "link": "https://en.seoul-marathon.com/74",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://en.seoul-marathon.com/83"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-03-21",
     "end_date": "2027-03-21",
     "country": "Diğer",
-    "id": "race-90190c9034534dad"
+    "id": "race-90190c9034534dad",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Stra Milano",
@@ -21471,15 +21645,17 @@
     "type": "Yol",
     "link": "https://www.stramilano.it/?lang=en",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.stramilano.it/?lang=en"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-03-21",
     "end_date": "2027-03-21",
     "country": "Diğer",
-    "id": "race-da3c2097e0a9ee65"
+    "id": "race-da3c2097e0a9ee65",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 134,
@@ -21513,21 +21689,23 @@
     "notes": "🇹🇷 ITRA UTMB INDEX ♥ √ RR2022 RR2021ENRR2019 vlog remake 2019",
     "icon": "🌳",
     "type": "Patika",
-    "link": "https://alanyaultratrail.com/",
+    "link": "https://alanyaultratrail.com/terms-and-conditions",
     "tags": [
       "TR",
       "UTMB",
       "ITRA"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://alanyaultratrail.com/terms-and-conditions"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-03-26",
     "end_date": "2027-03-27",
     "country": "Türkiye",
-    "id": 136
+    "id": 136,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Efes Ultra Maratonu",
@@ -21541,15 +21719,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.efesultra.org/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-03-26",
     "end_date": "2027-03-28",
     "country": "Türkiye",
-    "id": 137
+    "id": 137,
+    "verified_at": "2026-12-19"
   },
   {
     "id": 138,
@@ -21581,19 +21761,21 @@
     "notes": "🇹🇷",
     "icon": "🚵‍♂️",
     "type": "Bisiklet",
-    "link": "https://uci-competition.tech.uci.ch/competitions/65116301-6653-4912-b8c6-d708c1c7ece2",
+    "link": "https://fr.uci.org/competition-details/2027/ROA/80522",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://fr.uci.org/competition-details/2027/ROA/80522"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-03-27",
     "end_date": "2027-03-27",
     "country": "Türkiye",
-    "id": "race-994dd56ebefdb356"
+    "id": "race-994dd56ebefdb356",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 996,
@@ -21648,16 +21830,18 @@
     "notes": "",
     "start_date": "2027-03-28",
     "end_date": "2027-03-28",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.cursatomir.com/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Masterler Mesafeler Kupası",
-    "date": "28.03.2027",
+    "date": "28.03.2027 TBC",
     "location": "Eskişehir",
     "distance": "",
     "notes": "🇹🇷",
@@ -21667,11 +21851,12 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "tentative",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://taf.org.tr/wp-content/uploads/2026/11/2027-Taslak-Faaliyet-Takvimi.pdf#page=1"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-03-28",
     "end_date": "2027-03-28",
     "country": "Türkiye",
@@ -21701,6 +21886,27 @@
     "id": "race-1fa2647a9152ae2a"
   },
   {
+    "id": "race-hyrox-rotterdam-2027",
+    "name": "HYROX Rotterdam",
+    "type": "HYROX",
+    "icon": "🏋",
+    "date": "01-04.04.2027",
+    "start_date": "2027-04-01",
+    "end_date": "2027-04-04",
+    "location": "Hollanda, Rotterdam",
+    "distance": "",
+    "link": "https://support.hyrox.com/?country=NL",
+    "tags": [],
+    "notes": "",
+    "status": "confirmed",
+    "country": "Diğer",
+    "sources": [
+      "https://support.hyrox.com/?country=NL"
+    ],
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
+  },
+  {
     "id": 143,
     "type": "Patika",
     "icon": "🌳",
@@ -21715,12 +21921,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-04-01",
     "end_date": "2027-04-04",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://istria.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Marathon des Sables",
@@ -21732,15 +21940,17 @@
     "type": "Patika",
     "link": "https://marathondessables.com/fr/evenement/mds-legendary-2027",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://marathondessables.com/fr/evenement/mds-legendary-2027"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-02",
     "end_date": "2027-04-12",
     "country": "Diğer",
-    "id": 144
+    "id": 144,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Grand Prix Syedra Ancient City",
@@ -21750,19 +21960,21 @@
     "notes": "🇹🇷",
     "icon": "🚵‍♂️",
     "type": "Bisiklet",
-    "link": "https://uci-competition.tech.uci.ch/competitions/b1eada21-ab61-4aed-b898-9ae218612cbd",
+    "link": "https://www.uci.org/competition-details/2027/ROA/80523",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.uci.org/competition-details/2027/ROA/80523"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-03",
     "end_date": "2027-04-03",
     "country": "Türkiye",
-    "id": "race-b9ffe5678b08f37c"
+    "id": "race-b9ffe5678b08f37c",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 145,
@@ -21777,12 +21989,14 @@
     "notes": "SuperHalfs",
     "start_date": "2027-04-03",
     "end_date": "2027-04-03",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.runczech.com/en/events/generali-prague-half-marathon-2027-2"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 151,
@@ -21816,15 +22030,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://1920kosusu.com/tr/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-04",
     "end_date": "2027-04-04",
     "country": "Türkiye",
-    "id": "race-93726c0b2d4ff2cf"
+    "id": "race-93726c0b2d4ff2cf",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Aydos Ultra Trail Run",
@@ -21839,15 +22055,17 @@
       "TR",
       "YENİ"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.aydosultra.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-04",
     "end_date": "2027-04-04",
     "country": "Türkiye",
-    "id": "race-22f009fe56e3e899"
+    "id": "race-22f009fe56e3e899",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 150,
@@ -21862,12 +22080,14 @@
     "notes": "SuperHalfs",
     "start_date": "2027-04-04",
     "end_date": "2027-04-04",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.generali-berliner-halbmarathon.de/en/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Calamorro Skyrace",
@@ -21879,15 +22099,17 @@
     "type": "Patika",
     "link": "https://calamorro.com/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://calamorro.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-04",
     "end_date": "2027-04-04",
     "country": "Diğer",
-    "id": "race-06ed3bf8716ccebd"
+    "id": "race-06ed3bf8716ccebd",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 149,
@@ -21904,12 +22126,14 @@
     "notes": "🇹🇷",
     "start_date": "2027-04-04",
     "end_date": "2027-04-04",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Türkiye",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.maceraekibi.com/etkinlikler"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 148,
@@ -21931,7 +22155,8 @@
     "country": "Türkiye",
     "sources": [
       "https://www.kosu.taf.org.tr/",
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://kosu.taf.org.tr/yarisma_detay.php?id=191"
     ],
     "source_kind": "web",
     "verified_at": "2026-12-19"
@@ -21946,15 +22171,17 @@
     "type": "Yol",
     "link": "https://www.milanomarathon.it/en/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.milanomarathon.it/en/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-04",
     "end_date": "2027-04-04",
     "country": "Diğer",
-    "id": "race-93753ae0d83f7273"
+    "id": "race-93753ae0d83f7273",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Paris Marathon",
@@ -21966,15 +22193,17 @@
     "type": "Yol",
     "link": "https://www.asicsmarathondeparis.com/en",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.asicsmarathondeparis.com/en"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-04",
     "end_date": "2027-04-04",
     "country": "Diğer",
-    "id": "race-c5d1e2cd1bb7e30b"
+    "id": "race-c5d1e2cd1bb7e30b",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 146,
@@ -21983,7 +22212,7 @@
     "name": "Runtalya",
     "date": "04.04.2027",
     "location": "Antalya",
-    "distance": "5K, 10K, 21K, 42K, minik adımlar",
+    "distance": "5K, 10K, 10K Team, 21K, 42K, minik adımlar",
     "link": "https://tursetsports.com/races/runtalya",
     "tags": [
       "TR"
@@ -21995,7 +22224,8 @@
     "country": "Türkiye",
     "sources": [
       "https://www.tursetsports.com/races/runtalya-register",
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://tursetsports.com/races/runtalya"
     ],
     "source_kind": "web",
     "verified_at": "2026-12-19",
@@ -22012,15 +22242,17 @@
     "type": "Yol",
     "link": "https://www.mediadonosti.com/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.mediadonosti.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-04",
     "end_date": "2027-04-04",
     "country": "Diğer",
-    "id": "race-531860ee09f9f8cf"
+    "id": "race-531860ee09f9f8cf",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 147,
@@ -22038,12 +22270,39 @@
     "notes": "🇹🇷 (YENİ 🎈)",
     "start_date": "2027-04-04",
     "end_date": "2027-04-04",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Türkiye",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.silivriultratrail.com/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
+  },
+  {
+    "name": "Warsaw Half Marathon",
+    "date": "04.04.2027",
+    "location": "Polonya",
+    "distance": "5K, 21K",
+    "notes": "SuperHalfs EUROPA",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://polmaratonwarszawski.com/en/",
+    "tags": [],
+    "status": "confirmed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://polmaratonwarszawski.com/en/"
+    ],
+    "source_kind": "web",
+    "start_date": "2027-04-04",
+    "end_date": "2027-04-04",
+    "country": "Diğer",
+    "id": "race-5c7b82fbd4223f18",
+    "previous_start_dates": [
+      "2027-03-14"
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "id": 152,
@@ -22082,12 +22341,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-04-08",
     "end_date": "2027-04-11",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://desertrats.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "HYROX PARIS",
@@ -22099,15 +22360,17 @@
     "type": "HYROX",
     "link": "https://hyrox.com/event/hyrox-paris-grand-palais-s26-27/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://support.hyrox.com/?country=FR"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-08",
     "end_date": "2027-04-12",
     "country": "Diğer",
-    "id": "race-0d9515b354d4c4f6"
+    "id": "race-0d9515b354d4c4f6",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 153,
@@ -22124,12 +22387,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-04-08",
     "end_date": "2027-04-10",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://tenerife.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Tour of Mersin",
@@ -22139,19 +22404,21 @@
     "notes": "🇹🇷",
     "icon": "🚵‍♂️",
     "type": "Bisiklet",
-    "link": "https://mbbspor.org/tour-of-mersin",
+    "link": "https://www.uci.org/competition-details/2027/ROA/80526",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.uci.org/competition-details/2027/ROA/80526"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-08",
     "end_date": "2027-04-11",
     "country": "Türkiye",
-    "id": "race-ce0a4f3711fab5bc"
+    "id": "race-ce0a4f3711fab5bc",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 155,
@@ -22168,12 +22435,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-04-09",
     "end_date": "2027-04-11",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://hiroshima.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Pamukkale Ultra Trail",
@@ -22208,15 +22477,17 @@
     "type": "Yol",
     "link": "https://ibizamarathon.es/en/home/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://ibizamarathon.es/en/home/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-10",
     "end_date": "2027-04-10",
     "country": "Diğer",
-    "id": "race-340953bf563bcd1d"
+    "id": "race-340953bf563bcd1d",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Köyümdeki Koşu",
@@ -22230,15 +22501,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://apphurra.com/etkinlik/koyumdeki-kosu"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-10",
     "end_date": "2027-04-10",
     "country": "Türkiye",
-    "id": "race-e32c36d94f7c12cc"
+    "id": "race-e32c36d94f7c12cc",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Manavgat Backyard Ultra",
@@ -22253,15 +22526,17 @@
       "TR",
       "YENİ"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://manavgatbackyardultra.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-10",
     "end_date": "2027-04-10",
     "country": "Türkiye",
-    "id": 156
+    "id": 156,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Masterler Türkiye Oryantiring Şampiyonası",
@@ -22284,6 +22559,31 @@
     "end_date": "2027-04-11",
     "country": "Türkiye",
     "id": 157
+  },
+  {
+    "name": "Rotterdam Marathon",
+    "date": "10-11.04.2027",
+    "location": "Hollanda",
+    "distance": "1/4 marathon, 42K",
+    "notes": "",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://nnmarathonrotterdam.nl/en/",
+    "tags": [],
+    "status": "confirmed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://nnmarathonrotterdam.nl/en/"
+    ],
+    "source_kind": "web",
+    "start_date": "2027-04-10",
+    "end_date": "2027-04-11",
+    "country": "Diğer",
+    "id": "race-3bf4ddca6b5d6907",
+    "previous_start_dates": [
+      "2027-04-11"
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Sandras Adventure Race",
@@ -22318,7 +22618,7 @@
   },
   {
     "name": "Skyrace Trencacims Pauls",
-    "date": "10.04.2027",
+    "date": "10-11.04.2027",
     "location": "İspanya",
     "distance": "12K, 23K, 32K, 53K",
     "notes": "SKYRACE WS ⚪",
@@ -22326,39 +22626,17 @@
     "type": "Patika",
     "link": "https://www.trencacims.com/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.rockthesport.com/en/event/trencacims-pauls-2027"
     ],
-    "source_kind": "teamrunbo",
-    "start_date": "2027-04-10",
-    "end_date": "2027-04-10",
-    "country": "Diğer",
-    "id": "race-c32cca5047be1d81"
-  },
-  {
-    "name": "Spil Ultra Maratonu",
-    "date": "10-11.04.2027",
-    "location": "Manisa",
-    "distance": "6K,15K, 32K, 45K",
-    "notes": "🇹🇷 (YENİ 🎈) ITRA √",
-    "icon": "🌳",
-    "type": "Patika",
-    "link": "https://www.hermesentry.com/r/spil-ultra-maratonu",
-    "tags": [
-      "TR",
-      "ITRA",
-      "YENİ"
-    ],
-    "status": "listed",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-10",
     "end_date": "2027-04-11",
-    "country": "Türkiye",
-    "id": "race-e6b0b6fa09d4f7ad"
+    "country": "Diğer",
+    "id": "race-c32cca5047be1d81",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Bosphorun Quarter Marathon – Caddebostan",
@@ -22415,15 +22693,17 @@
     "type": "Yol",
     "link": "https://lakegarda42.com/en/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://lakegarda42.com/en/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-11",
     "end_date": "2027-04-11",
     "country": "Diğer",
-    "id": "race-7f29973f21d6d919"
+    "id": "race-7f29973f21d6d919",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Maraton İzmir ve Halk Koşusu",
@@ -22437,35 +22717,46 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://izmir.bel.tr/tr/Haberler/maraton-izmir-11-nisan-da-kosulacak/59987/156"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-11",
     "end_date": "2027-04-11",
     "country": "Türkiye",
-    "id": "race-8ed69b10d1c102e1"
+    "id": "race-8ed69b10d1c102e1",
+    "verified_at": "2026-12-19"
   },
   {
-    "name": "Rotterdam Marathon",
+    "name": "Spil Ultra Maratonu",
     "date": "11.04.2027",
-    "location": "Hollanda",
-    "distance": "1/4 marathon, 42K",
-    "notes": "",
-    "icon": "🛣",
-    "type": "Yol",
-    "link": "https://nnmarathonrotterdam.nl/en/",
-    "tags": [],
-    "status": "listed",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+    "location": "Manisa",
+    "distance": "6K,15K, 32K, 45K",
+    "notes": "🇹🇷 (YENİ 🎈) ITRA √",
+    "icon": "🌳",
+    "type": "Patika",
+    "link": "https://www.hermesentry.com/r/spil-ultra-maratonu/",
+    "tags": [
+      "TR",
+      "ITRA",
+      "YENİ"
     ],
-    "source_kind": "teamrunbo",
+    "status": "confirmed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.hermesentry.com/r/spil-ultra-maratonu/"
+    ],
+    "source_kind": "web",
     "start_date": "2027-04-11",
     "end_date": "2027-04-11",
-    "country": "Diğer",
-    "id": "race-3bf4ddca6b5d6907"
+    "country": "Türkiye",
+    "id": "race-e6b0b6fa09d4f7ad",
+    "previous_start_dates": [
+      "2027-04-10"
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Zurich Marathon",
@@ -22477,15 +22768,17 @@
     "type": "Yol",
     "link": "https://www.zuerichmarathon.ch/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.zuerichmarathon.ch/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-11",
     "end_date": "2027-04-11",
     "country": "Diğer",
-    "id": "race-bf1b68abd706bcf4"
+    "id": "race-bf1b68abd706bcf4",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 158,
@@ -22510,6 +22803,31 @@
     "source_kind": "teamrunbo"
   },
   {
+    "id": 162,
+    "type": "Yol",
+    "icon": "🛣",
+    "name": "Plovdiv Run -Marathon Weekend",
+    "date": "16-18.04.2027",
+    "location": "Bulgaristan",
+    "distance": "5K, 10K, 21K, 42K",
+    "link": "https://plovdiv.run/en",
+    "tags": [],
+    "notes": "",
+    "start_date": "2027-04-16",
+    "end_date": "2027-04-18",
+    "status": "confirmed",
+    "country": "Diğer",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://plovdiv.run/en"
+    ],
+    "source_kind": "web",
+    "previous_start_dates": [
+      "2027-04-17"
+    ],
+    "verified_at": "2026-12-19"
+  },
+  {
     "name": "Tuscany Crossing",
     "date": "16-17.04.2027",
     "location": "İtalya",
@@ -22519,15 +22837,17 @@
     "type": "Patika",
     "link": "https://en.tuscanycrossing.com/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://en.tuscanycrossing.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-16",
     "end_date": "2027-04-17",
     "country": "Diğer",
-    "id": "race-a8ff46ac109efded"
+    "id": "race-a8ff46ac109efded",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Adana Backyard Ultra",
@@ -22556,7 +22876,8 @@
       "2027-03-27"
     ],
     "verified_at": "2026-12-19",
-    "registration_url": "https://www.hermesentry.com/en/r/adana-backyard-ultra/"
+    "registration_url": "https://www.hermesentry.com/en/r/adana-backyard-ultra/",
+    "registration_status": "not_open"
   },
   {
     "name": "Belgrade Marathon – European Running Championships",
@@ -22568,15 +22889,17 @@
     "type": "Yol",
     "link": "https://bgdmarathon.org/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://bgdmarathon.org/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-17",
     "end_date": "2027-04-18",
     "country": "Diğer",
-    "id": 161
+    "id": 161,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Intersport Mezopotamya Trail Run",
@@ -22592,35 +22915,17 @@
       "UTMB",
       "ITRA"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://intersportmezopotamyatrail.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-17",
     "end_date": "2027-04-17",
     "country": "Türkiye",
-    "id": 160
-  },
-  {
-    "id": 162,
-    "type": "Yol",
-    "icon": "🛣",
-    "name": "Plovdiv Run -Marathon Weekend",
-    "date": "17-18.04.2027",
-    "location": "Bulgaristan",
-    "distance": "5K, 10K, 21K, 42K",
-    "link": "https://plovdiv.run/en",
-    "tags": [],
-    "notes": "",
-    "start_date": "2027-04-17",
-    "end_date": "2027-04-18",
-    "status": "listed",
-    "country": "Diğer",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo"
+    "id": 160,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Spil Trail Race",
@@ -22657,15 +22962,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://istanbulyarimaratonu.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-18",
     "end_date": "2027-04-18",
     "country": "Türkiye",
-    "id": "race-470b5506b97d9fe1"
+    "id": "race-470b5506b97d9fe1",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Manchester Marathon",
@@ -22677,15 +22984,17 @@
     "type": "Yol",
     "link": "https://www.manchestermarathon.co.uk/home/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.manchestermarathon.co.uk/home/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-18",
     "end_date": "2027-04-18",
     "country": "Diğer",
-    "id": "race-4dca36fbc2ac9678"
+    "id": "race-4dca36fbc2ac9678",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 163,
@@ -22707,7 +23016,8 @@
     "country": "Türkiye",
     "sources": [
       "https://www.kosu.taf.org.tr/",
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.kosu.taf.org.tr/mugla-zaman-kosusu-1-saat"
     ],
     "source_kind": "web",
     "verified_at": "2026-12-19"
@@ -22722,15 +23032,17 @@
     "type": "Yol",
     "link": "https://rhodesmarathon.gr/en/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://rhodesmarathon.gr/en/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-18",
     "end_date": "2027-04-18",
     "country": "Diğer",
-    "id": "race-295094f16b42bc47"
+    "id": "race-295094f16b42bc47",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Vienna City Marathon",
@@ -22742,15 +23054,17 @@
     "type": "Yol",
     "link": "https://www.vienna-marathon.com/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.vienna-marathon.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-18",
     "end_date": "2027-04-18",
     "country": "Diğer",
-    "id": "race-f797eed2a6959e53"
+    "id": "race-f797eed2a6959e53",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 164,
@@ -22765,12 +23079,14 @@
     "notes": "Abbott World Marathon Majors",
     "start_date": "2027-04-19",
     "end_date": "2027-04-19",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.baa.org/races/boston-marathon"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "The Canyons Endurance Runs by UTMB",
@@ -22784,15 +23100,17 @@
     "tags": [
       "UTMB"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://vietnamhighlands.utmb.world/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-22",
     "end_date": "2027-04-25",
     "country": "Diğer",
-    "id": 165
+    "id": 165,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Ultra Balaton",
@@ -22804,21 +23122,23 @@
     "type": "Yol",
     "link": "https://ultrabalaton.hu/nnultrabalaton/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://ultrabalaton.hu/nnultrabalaton/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-22",
     "end_date": "2027-04-25",
     "country": "Diğer",
-    "id": "race-993eb2c2049ac271"
+    "id": "race-993eb2c2049ac271",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Babadağ Ultra Trail",
     "date": "23-25.04.2027",
     "location": "Muğla, Fethiye",
-    "distance": "5K, 14K sky, 14K downhill, 16K, 26K, 30K, 54K",
+    "distance": "5K, 14K Sky, 14K Downhill, 16K, 30K, 54K, Çocuk Koşusu",
     "notes": "🇹🇷 ITRA √",
     "icon": "🌳",
     "type": "Patika",
@@ -22827,15 +23147,17 @@
       "TR",
       "ITRA"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://babadagultra.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-23",
     "end_date": "2027-04-25",
     "country": "Türkiye",
-    "id": 166
+    "id": 166,
+    "verified_at": "2026-12-19"
   },
   {
     "id": 168,
@@ -22852,12 +23174,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-04-23",
     "end_date": "2027-04-25",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://ventoux.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Marmaris Ultra Trail",
@@ -22904,6 +23228,31 @@
     "source_kind": "teamrunbo"
   },
   {
+    "name": "Night Challenge",
+    "date": "23.04.2027",
+    "location": "İzmir, Kemeraltı",
+    "distance": "5K",
+    "notes": "🇹🇷 (YENİ 🎈)",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://www.limitsensin.org/#parkurlar",
+    "tags": [
+      "TR",
+      "YENİ"
+    ],
+    "status": "confirmed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://apphurra.com/etkinlik/night-challenge-kemeralti"
+    ],
+    "source_kind": "web",
+    "start_date": "2027-04-23",
+    "end_date": "2027-04-23",
+    "country": "Türkiye",
+    "id": "race-77ea83c48d433bc3",
+    "verified_at": "2026-12-19"
+  },
+  {
     "name": "Evia Ultra Trail (EVUT)",
     "date": "24.04.2027",
     "location": "Yunanistan, Kymi Adası",
@@ -22913,15 +23262,17 @@
     "type": "Patika",
     "link": "https://dromeisevias.gr/en/evia-ultra-trail-en/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://dromeisevias.gr/en/evut-announ-en/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-24",
     "end_date": "2027-04-24",
     "country": "Diğer",
-    "id": "race-4ca0cb9d79d200e9"
+    "id": "race-4ca0cb9d79d200e9",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 171,
@@ -22953,17 +23304,19 @@
     "date": "24.04.2027",
     "location": "Belçika",
     "distance": "6.706K X katları",
-    "link": "",
+    "link": "https://www.backyardbelgium.com/",
     "tags": [],
     "notes": "♥",
     "start_date": "2027-04-24",
     "end_date": "2027-04-24",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.backyardbelgium.com/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 172,
@@ -22978,12 +23331,14 @@
     "notes": "Abbott World Marathon Majors",
     "start_date": "2027-04-24",
     "end_date": "2027-04-25",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.londonmarathonevents.co.uk/london-marathon"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 173,
@@ -22998,12 +23353,14 @@
     "notes": "*WTM* ♥",
     "start_date": "2027-04-24",
     "end_date": "2027-04-25",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.miutmadeira.com/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Big Sur Marathon",
@@ -23015,15 +23372,17 @@
     "type": "Yol",
     "link": "https://www.bigsurmarathon.org/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.bigsurmarathon.org/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-25",
     "end_date": "2027-04-25",
     "country": "Diğer",
-    "id": "race-5ff2b98086d8c0ef"
+    "id": "race-5ff2b98086d8c0ef",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Bilkent Yol Koşusu",
@@ -23037,15 +23396,18 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://r2r.com.tr/etkinlik/bilkent-yol-kosusu-7yhr"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-25",
     "end_date": "2027-04-25",
     "country": "Türkiye",
-    "id": "race-900bdf6b0cee44e0"
+    "id": "race-900bdf6b0cee44e0",
+    "verified_at": "2026-12-19",
+    "registration_deadline": "2027-04-22"
   },
   {
     "id": 175,
@@ -23082,12 +23444,14 @@
     "notes": "",
     "start_date": "2027-04-25",
     "end_date": "2027-04-25",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://haspa-marathon-hamburg.de/en/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "MarmaRun",
@@ -23101,15 +23465,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://runawayzone.com/etkinlik-detay/98-9-uluslararasi-marmarun-yol-kosusu-2027?list=%2Fetkinlikler&listState=b029e8a0caa56e05c39416b43da4bb25"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-25",
     "end_date": "2027-04-25",
     "country": "Türkiye",
-    "id": "race-156bd906e6047846"
+    "id": "race-156bd906e6047846",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Poseidon Athens Half Marathon",
@@ -23119,17 +23485,19 @@
     "notes": "",
     "icon": "🛣",
     "type": "Yol",
-    "link": "https://poseidon-athenshalfmarathon.com/en/",
+    "link": "https://www.athenshalfmarathon.com/en/info-2/faq-2.html",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.athenshalfmarathon.com/en/info-2/faq-2.html"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-25",
     "end_date": "2027-04-25",
     "country": "Diğer",
-    "id": "race-bc993f4608ea7cde"
+    "id": "race-bc993f4608ea7cde",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 176,
@@ -23166,15 +23534,18 @@
       "TR",
       "YENİ"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://r2r.com.tr/etkinlik/uluslararasi-yalikavak-yari-maratonu-cyls"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-04-25",
     "end_date": "2027-04-25",
     "country": "Türkiye",
-    "id": 174
+    "id": 174,
+    "verified_at": "2026-12-19",
+    "registration_deadline": "2027-04-18"
   },
   {
     "id": 178,
@@ -23191,12 +23562,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-04-29",
     "end_date": "2027-05-02",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://amazean.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 179,
@@ -23213,12 +23586,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-04-30",
     "end_date": "2027-05-02",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://ohmeudeus.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "24 hrs Sittard",
@@ -23292,15 +23667,17 @@
     "type": "Patika",
     "link": "https://www.skyrace-des-matheysins.com/en",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.skyrace-des-matheysins.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-01",
     "end_date": "2027-05-02",
     "country": "Diğer",
-    "id": "race-a1fb62859911f6f1"
+    "id": "race-a1fb62859911f6f1",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Cocodona 250",
@@ -23312,15 +23689,17 @@
     "type": "Patika",
     "link": "https://ultrasignup.com/register.aspx?did=115785",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://ultrasignup.com/register.aspx?did=115785"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-02",
     "end_date": "2027-05-07",
     "country": "Diğer",
-    "id": "race-3d3abf04774fe8e0"
+    "id": "race-3d3abf04774fe8e0",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Fast5 Bebek 10K",
@@ -23424,12 +23803,14 @@
     "notes": "",
     "start_date": "2027-05-02",
     "end_date": "2027-05-02",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.runczech.com/en/events/vodafone-prague-marathon-2027"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 182,
@@ -23459,19 +23840,21 @@
     "notes": "🇹🇷",
     "icon": "🛣",
     "type": "Yol",
-    "link": "https://r2r.com.tr/etkinlik/run-atakule-b6zq",
+    "link": "https://merbespor.com/event/run-atakule-2027/",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://merbespor.com/event/run-atakule-2027/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-02",
     "end_date": "2027-05-02",
     "country": "Türkiye",
-    "id": "race-8fd60b571b59baa5"
+    "id": "race-8fd60b571b59baa5",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "TAF Türkiye Dağ Koşusu ve Patika Şampiyonası 1. Etabı – Klasik Dağ Koşusu & Kısa Trail Yarışması",
@@ -23531,15 +23914,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://troyamaratonu.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-02",
     "end_date": "2027-05-02",
     "country": "Türkiye",
-    "id": 180
+    "id": 180,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Ueda Skyrace",
@@ -23551,15 +23936,17 @@
     "type": "Patika",
     "link": "https://www.uedavertical.com/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.uedavertical.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-03",
     "end_date": "2027-05-04",
     "country": "Diğer",
-    "id": "race-85e7bb7d3855cffa"
+    "id": "race-85e7bb7d3855cffa",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Innsbruck Alpine Trail",
@@ -23571,15 +23958,17 @@
     "type": "Patika",
     "link": "https://www.innsbruckalpine.at/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.innsbruckalpine.at/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-05",
     "end_date": "2027-05-08",
     "country": "Diğer",
-    "id": 183
+    "id": 183,
+    "verified_at": "2026-12-19"
   },
   {
     "id": 184,
@@ -23588,18 +23977,20 @@
     "name": "Utlac Trail, Lake Como Ultra Trail Races",
     "date": "05-09.05.2027",
     "location": "İtalya",
-    "distance": "15K, 30K, 60K,120K, 250K",
+    "distance": "13,5K, 32K, 62,5K, 122K, 259K",
     "link": "https://www.utlactrail.com/",
     "tags": [],
     "notes": "",
     "start_date": "2027-05-05",
     "end_date": "2027-05-09",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.utlactrail.com/en/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Skyrunning European Championships",
@@ -23611,37 +24002,42 @@
     "type": "Patika",
     "link": "https://www.skyrunning.com/2027-skyrunning-european-championships/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.skyrunning.com/2027-skyrunning-european-championships/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-06",
     "end_date": "2027-05-08",
     "country": "Diğer",
-    "id": "race-4e6f5269e3de97dd"
+    "id": "race-4e6f5269e3de97dd",
+    "verified_at": "2026-12-19"
   },
   {
-    "name": "Çeşme Yarı Maratonu",
-    "date": "08-09.05.2027",
-    "location": "İzmir, Çeşme",
-    "distance": "5K, 10K, 21K",
-    "notes": "🇹🇷 √",
+    "name": "Helsinki City Run",
+    "date": "07-08.05.2027",
+    "location": "Finlandiya, Helsinki",
+    "distance": "5K, 21K, 42K, Relay",
+    "notes": "",
     "icon": "🛣",
     "type": "Yol",
-    "link": "https://www.cesmeyarimaratonu.com/",
-    "tags": [
-      "TR"
-    ],
-    "status": "listed",
+    "link": "https://helsinkicityrun.fi/en/",
+    "tags": [],
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://helsinkicityrun.fi/en/"
     ],
-    "source_kind": "teamrunbo",
-    "start_date": "2027-05-08",
-    "end_date": "2027-05-09",
-    "country": "Türkiye",
-    "id": "race-5dd762fd418f5881"
+    "source_kind": "web",
+    "start_date": "2027-05-07",
+    "end_date": "2027-05-08",
+    "country": "Diğer",
+    "id": "race-00044d1fa8f20bc1",
+    "previous_start_dates": [
+      "2027-05-08"
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "id": 188,
@@ -23656,12 +24052,38 @@
     "notes": "",
     "start_date": "2027-05-08",
     "end_date": "2027-05-09",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://corfumountaintrail.com/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
+  },
+  {
+    "name": "Çeşme Yarı Maratonu",
+    "date": "08-09.05.2027",
+    "location": "İzmir, Çeşme",
+    "distance": "5K, 10K, 21K",
+    "notes": "🇹🇷 √",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://www.cesmeyarimaratonu.com/",
+    "tags": [
+      "TR"
+    ],
+    "status": "confirmed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://cesmeyarimaratonu.com/?lang=tr"
+    ],
+    "source_kind": "web",
+    "start_date": "2027-05-08",
+    "end_date": "2027-05-09",
+    "country": "Türkiye",
+    "id": "race-5dd762fd418f5881",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Frig Ultra Maratonu",
@@ -23675,15 +24097,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://gotix.com.tr/activities/48"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-08",
     "end_date": "2027-05-08",
     "country": "Türkiye",
-    "id": 186
+    "id": 186,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Giro d’Italia",
@@ -23695,35 +24119,17 @@
     "type": "Bisiklet",
     "link": "https://www.giroditalia.it/en/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.giroditalia.it/en/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-08",
     "end_date": "2027-05-30",
     "country": "Diğer",
-    "id": "race-752c91d5dfb196ea"
-  },
-  {
-    "name": "Helsinki City Run",
-    "date": "08.05.2027",
-    "location": "Finlandiya, Helsinki",
-    "distance": "5K, 21K, 42K, Relay",
-    "notes": "",
-    "icon": "🛣",
-    "type": "Yol",
-    "link": "https://helsinkicityrun.fi/en/",
-    "tags": [],
-    "status": "listed",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo",
-    "start_date": "2027-05-08",
-    "end_date": "2027-05-08",
-    "country": "Diğer",
-    "id": "race-00044d1fa8f20bc1"
+    "id": "race-752c91d5dfb196ea",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "IRONMAN 70.3 Mallorca",
@@ -23753,21 +24159,23 @@
     "notes": "🇹🇷 ITRA UTMB INDEX Dağyenice geri dönüyor.",
     "icon": "🌳",
     "type": "Patika",
-    "link": "http://www.nefesultra.com/",
+    "link": "https://nefesultra.com/",
     "tags": [
       "TR",
       "UTMB",
       "ITRA"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://nefesultra.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-08",
     "end_date": "2027-05-08",
     "country": "Türkiye",
-    "id": 185
+    "id": 185,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "ROC Challenge 50 Miles",
@@ -23779,15 +24187,17 @@
     "type": "Patika",
     "link": "https://new.rout.gr/el/roc-50-miles/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://new.rout.gr/rodopi-challenge-50-miles-2027/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-08",
     "end_date": "2027-05-08",
     "country": "Diğer",
-    "id": "race-ba57698257bc17d7"
+    "id": "race-ba57698257bc17d7",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Tahtalı Run to Sky",
@@ -23891,12 +24301,14 @@
     "notes": "",
     "start_date": "2027-05-09",
     "end_date": "2027-05-09",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.chiosrunning.gr/chios-hardstone-trail/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Copenhagen Marathon",
@@ -23908,15 +24320,17 @@
     "type": "Yol",
     "link": "https://copenhagenmarathon.dk/en/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://copenhagenmarathon.dk/en/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-09",
     "end_date": "2027-05-09",
     "country": "Diğer",
-    "id": "race-7d9ad3f2f5c5b47b"
+    "id": "race-7d9ad3f2f5c5b47b",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Giresun Yarı Maratonu",
@@ -23926,19 +24340,21 @@
     "notes": "🇹🇷",
     "icon": "🛣",
     "type": "Yol",
-    "link": "https://runkerasus.com/",
+    "link": "https://merbespor.com/event/giresunmaratonu-2027/",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://merbespor.com/event/giresunmaratonu-2027/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-09",
     "end_date": "2027-05-09",
     "country": "Türkiye",
-    "id": "race-5e68a07cd89ba4d1"
+    "id": "race-5e68a07cd89ba4d1",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Mesopotamia Marathon",
@@ -24020,12 +24436,14 @@
     "notes": "",
     "start_date": "2027-05-09",
     "end_date": "2027-05-09",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.wingsforlifeworldrun.com/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Zübeyde Hanım Koşusu",
@@ -24050,6 +24468,27 @@
     "id": "race-2f7553c389311cc0"
   },
   {
+    "id": "race-hyrox-lyon-2027",
+    "name": "HYROX Lyon",
+    "type": "HYROX",
+    "icon": "🏋",
+    "date": "12-16.05.2027",
+    "start_date": "2027-05-12",
+    "end_date": "2027-05-16",
+    "location": "Fransa, Lyon",
+    "distance": "",
+    "link": "https://support.hyrox.com/?country=FR",
+    "tags": [],
+    "notes": "",
+    "status": "confirmed",
+    "country": "Diğer",
+    "sources": [
+      "https://support.hyrox.com/?country=FR"
+    ],
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
+  },
+  {
     "id": 192,
     "type": "Patika",
     "icon": "🌳",
@@ -24064,12 +24503,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-05-13",
     "end_date": "2027-05-16",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://alsacegrandest.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 191,
@@ -24086,12 +24527,14 @@
     "notes": "*UTMBWSM*",
     "start_date": "2027-05-13",
     "end_date": "2027-05-16",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://vietnamhighlands.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 193,
@@ -24108,12 +24551,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-05-14",
     "end_date": "2027-05-16",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://eryri.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 194,
@@ -24130,12 +24575,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-05-14",
     "end_date": "2027-05-16",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://rothrock.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Great Wall Marathon",
@@ -24147,15 +24594,42 @@
     "type": "Yol",
     "link": "https://great-wall-marathon.com/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://great-wall-marathon.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-15",
     "end_date": "2027-05-15",
     "country": "Diğer",
-    "id": "race-b7a77f19201690ac"
+    "id": "race-b7a77f19201690ac",
+    "verified_at": "2026-12-19"
+  },
+  {
+    "name": "Riga Marathon",
+    "date": "15-16.05.2027",
+    "location": "Letonya",
+    "distance": "6K, 10K, 21K, 42K",
+    "notes": "SuperHalfs EUROPA",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://rimirigamarathon.com/en/",
+    "tags": [],
+    "status": "confirmed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://rimirigamarathon.com/en/"
+    ],
+    "source_kind": "web",
+    "start_date": "2027-05-15",
+    "end_date": "2027-05-16",
+    "country": "Diğer",
+    "id": "race-168508ede6783e2b",
+    "previous_start_dates": [
+      "2027-05-16"
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "name": "SkyRace Gorges du Tarn",
@@ -24167,15 +24641,17 @@
     "type": "Patika",
     "link": "https://www.lozeretrail.com/en-english/skyrace-gorges-du-tarn-en/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.lozeretrail.com/en-english/skyrace-gorges-du-tarn-en/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-15",
     "end_date": "2027-05-15",
     "country": "Diğer",
-    "id": "race-296d982e9b0dee3d"
+    "id": "race-296d982e9b0dee3d",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Marathon des Alpes",
@@ -24185,41 +24661,23 @@
     "notes": "",
     "icon": "🛣",
     "type": "Yol",
-    "link": "https://intenseproject.odoo.com/marathon-des-alpes",
+    "link": "https://www.lesarcs.com/en/events/all-events/marathon-des-alpes",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.lesarcs.com/en/events/all-events/marathon-des-alpes"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-16",
     "end_date": "2027-05-16",
     "country": "Diğer",
-    "id": "race-3943e239145b7069"
-  },
-  {
-    "name": "Riga Marathon",
-    "date": "16.05.2027",
-    "location": "Letonya",
-    "distance": "6K, 10K, 21K, 42K",
-    "notes": "SuperHalfs EUROPA",
-    "icon": "🛣",
-    "type": "Yol",
-    "link": "https://rimirigamarathon.com/en/",
-    "tags": [],
-    "status": "listed",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo",
-    "start_date": "2027-05-16",
-    "end_date": "2027-05-16",
-    "country": "Diğer",
-    "id": "race-168508ede6783e2b"
+    "id": "race-3943e239145b7069",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Varna Marathon",
-    "date": "16.05.2027",
+    "date": "16.05.2027 TBC",
     "location": "Bulgaristan",
     "distance": "10.5K, 21K, 42K",
     "notes": "",
@@ -24227,11 +24685,12 @@
     "type": "Yol",
     "link": "https://marathonvarna42km.com/",
     "tags": [],
-    "status": "listed",
+    "status": "tentative",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://marathonvarna42km.com/en/stranica/informaciya"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-16",
     "end_date": "2027-05-16",
     "country": "Diğer",
@@ -24242,20 +24701,22 @@
     "type": "Patika",
     "icon": "🌳",
     "name": "Ohrid Ultra Trail",
-    "date": "21-23.05.2027",
+    "date": "21-22.05.2027",
     "location": "Makedonya",
     "distance": "10K, 21K, 42K, 65K, 105K",
     "link": "https://ohridultratrail.com/",
     "tags": [],
     "notes": "",
     "start_date": "2027-05-21",
-    "end_date": "2027-05-23",
-    "status": "listed",
+    "end_date": "2027-05-22",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://ohridultratrail.com/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 196,
@@ -24270,12 +24731,14 @@
     "notes": "√",
     "start_date": "2027-05-21",
     "end_date": "2027-05-28",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://wmoc2027.jp/get_started/schedule/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 198,
@@ -24290,12 +24753,14 @@
     "notes": "Abbott World Marathon Majors",
     "start_date": "2027-05-22",
     "end_date": "2027-05-23",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://capetownmarathon.com/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 199,
@@ -24329,15 +24794,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://runcarettarun.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-22",
     "end_date": "2027-05-23",
     "country": "Türkiye",
-    "id": 197
+    "id": 197,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "10K Paris",
@@ -24349,15 +24816,17 @@
     "type": "Yol",
     "link": "https://www.adidas10kparis.fr/en/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.adidas10kparis.fr/en/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-23",
     "end_date": "2027-05-23",
     "country": "Diğer",
-    "id": "race-b59319faf50d722b"
+    "id": "race-b59319faf50d722b",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 200,
@@ -24374,12 +24843,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-05-27",
     "end_date": "2027-05-30",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://vietnamhighlands.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Maxi Race",
@@ -24391,15 +24862,17 @@
     "type": "Patika",
     "link": "https://www.maxi-race.org/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.maxi-race.org/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-28",
     "end_date": "2027-05-30",
     "country": "Diğer",
-    "id": 201
+    "id": 201,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Trans Balkan Race",
@@ -24411,15 +24884,17 @@
     "type": "Bisiklet",
     "link": "https://www.transbalkanrace.com/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.transbalkanrace.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-28",
     "end_date": "2027-06-06",
     "country": "Diğer",
-    "id": "race-c74ba231458bb828"
+    "id": "race-c74ba231458bb828",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Edinburgh Marathon Festival",
@@ -24431,15 +24906,17 @@
     "type": "Yol",
     "link": "https://www.edinburghmarathon.com/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.edinburghmarathon.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-29",
     "end_date": "2027-05-30",
     "country": "Diğer",
-    "id": "race-472bc939117bb705"
+    "id": "race-472bc939117bb705",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 202,
@@ -24449,19 +24926,21 @@
     "date": "29.05.2027",
     "location": "Kocaeli",
     "distance": "8K, 16K, 27K, 51K",
-    "link": "https://www.gebzeultratrail.com/",
+    "link": "https://merbespor.com/event/uluslararasi-6-gebze-ultra-trail-2027/",
     "tags": [
       "TR"
     ],
     "notes": "🇹🇷",
     "start_date": "2027-05-29",
     "end_date": "2027-05-29",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Türkiye",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://merbespor.com/event/uluslararasi-6-gebze-ultra-trail-2027/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Gelibolu Orta Mesafe Triatlonu ve Aquatlon Türkiye ve Balkan Şampiyonası",
@@ -24475,15 +24954,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://portal.triatlon.org.tr/tr/portal/list/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-29",
     "end_date": "2027-05-30",
     "country": "Türkiye",
-    "id": 203
+    "id": 203,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Grand Prix Kırıkkale",
@@ -24493,19 +24974,21 @@
     "notes": "🇹🇷",
     "icon": "🚵‍♂️",
     "type": "Bisiklet",
-    "link": "https://uci-competition.tech.uci.ch/competitions/82429dd7-1826-41ef-b4f6-3aea11994cb0",
+    "link": "https://www.uci.org/competition-details/2027/ROA/80990",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.uci.org/competition-details/2027/ROA/80990"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-29",
     "end_date": "2027-05-29",
     "country": "Türkiye",
-    "id": "race-421c8501c3ceca18"
+    "id": "race-421c8501c3ceca18",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Paros Way Run Swim Aquathlon",
@@ -24535,19 +25018,22 @@
     "notes": "🇹🇷",
     "icon": "🌳",
     "type": "Patika",
-    "link": "https://www.instagram.com/smyrnanighttrail/",
+    "link": "https://apphurra.com/etkinlik/smyrnan-night-trail",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://apphurra.com/etkinlik/smyrnan-night-trail"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-29",
     "end_date": "2027-05-29",
     "country": "Türkiye",
-    "id": "race-8b048b07c37a5268"
+    "id": "race-8b048b07c37a5268",
+    "verified_at": "2026-12-19",
+    "registration_deadline": "2027-05-23"
   },
   {
     "name": "Stockholm Marathon",
@@ -24559,15 +25045,17 @@
     "type": "Yol",
     "link": "https://www.stockholmmarathon.se/eng/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.stockholmmarathon.se/eng/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-29",
     "end_date": "2027-05-29",
     "country": "Diğer",
-    "id": "race-7af4d8cf76f8f30e"
+    "id": "race-7af4d8cf76f8f30e",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Transylvania 100",
@@ -24579,15 +25067,17 @@
     "type": "Patika",
     "link": "https://www.transylvania100k.com/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.transylvania100k.com/info"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-29",
     "end_date": "2027-05-29",
     "country": "Diğer",
-    "id": "race-ded9c748068daebe"
+    "id": "race-ded9c748068daebe",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Cadde 10K – 21K",
@@ -24601,15 +25091,19 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://cadde21k.kadikoy.bel.tr/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-30",
     "end_date": "2027-05-30",
     "country": "Türkiye",
-    "id": "race-4b9a888a02d9507c"
+    "id": "race-4b9a888a02d9507c",
+    "verified_at": "2026-12-19",
+    "registration_status": "not_open",
+    "registration_deadline": "2027-05-15"
   },
   {
     "name": "Edremit Yarı Maratonu",
@@ -24641,19 +25135,21 @@
     "notes": "🇹🇷",
     "icon": "🚵‍♂️",
     "type": "Bisiklet",
-    "link": "https://uci-competition.tech.uci.ch/competitions/d05c781d-361c-47b7-86ea-02dcfea6d7ba",
+    "link": "https://www.uci.org/competition-details/2027/ROA/81003",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.uci.org/competition-details/2027/ROA/81003"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-05-30",
     "end_date": "2027-05-30",
     "country": "Türkiye",
-    "id": "race-79f8e763505a3eb9"
+    "id": "race-79f8e763505a3eb9",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 204,
@@ -24707,19 +25203,48 @@
     "notes": "🇹🇷",
     "icon": "🚵‍♂️",
     "type": "Bisiklet",
-    "link": "https://uci-competition.tech.uci.ch/competitions/9ba9d568-77a5-431a-8058-02d913a2943e",
+    "link": "https://www.uci.org/competition-details/2027/ROA/80961",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.uci.org/competition-details/2027/ROA/80961"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-03",
     "end_date": "2027-06-06",
     "country": "Türkiye",
-    "id": "race-b33dc92c4b2f36ab"
+    "id": "race-b33dc92c4b2f36ab",
+    "verified_at": "2026-12-19"
+  },
+  {
+    "name": "Sandras Ultra Trail",
+    "date": "04-06.06.2027",
+    "location": "Denizli, Beyağaç",
+    "distance": "5K, 10K, 25K, 50K, 70K",
+    "notes": "🇹🇷",
+    "icon": "🌳",
+    "type": "Patika",
+    "link": "https://apphurra.com/etkinlik/sandras-ultra-trail",
+    "tags": [
+      "TR"
+    ],
+    "status": "confirmed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://apphurra.com/etkinlik/sandras-ultra-trail"
+    ],
+    "source_kind": "web",
+    "start_date": "2027-06-04",
+    "end_date": "2027-06-06",
+    "country": "Türkiye",
+    "id": 206,
+    "previous_start_dates": [
+      "2027-06-05"
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "id": 205,
@@ -24734,12 +25259,14 @@
     "notes": "*WTM*",
     "start_date": "2027-06-04",
     "end_date": "2027-06-06",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.swisscanyontrail.com/en/pages/ultra166km"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Uludağ Stage Race",
@@ -24766,26 +25293,28 @@
   },
   {
     "name": "Endurance Run",
-    "date": "05-06.06.2027",
+    "date": "05.06.2027",
     "location": "İzmir",
     "distance": "3H, 3H gece, 6H, 12H, 24H",
     "notes": "🇹🇷 (YENİ 🎈) Detaylar henüz açıklanmadı.",
     "icon": "🌳",
     "type": "Patika",
-    "link": "https://www.instagram.com/sasaliendurancerun",
+    "link": "https://www.passtiming.org/yarisma/endurance-run?lang=en",
     "tags": [
       "TR",
       "YENİ"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.passtiming.org/yarisma/endurance-run?lang=en"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-05",
-    "end_date": "2027-06-06",
+    "end_date": "2027-06-05",
     "country": "Türkiye",
-    "id": "race-2060f4b2c61f4d21"
+    "id": "race-2060f4b2c61f4d21",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Gökçeada Ultra Trail",
@@ -24799,15 +25328,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.gokceadaultra.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-05",
     "end_date": "2027-06-05",
     "country": "Türkiye",
-    "id": "race-95b78c40c76e0eca"
+    "id": "race-95b78c40c76e0eca",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 208,
@@ -24824,54 +25355,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-06-05",
     "end_date": "2027-06-05",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://mozart.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
-  },
-  {
-    "id": 209,
-    "type": "Patika",
-    "icon": "🎢",
-    "name": "Salomon Golden Trail Series – Zegama Aizkorri",
-    "date": "05-06.06.2027",
-    "location": "İspanya",
-    "distance": "VK, 42K",
-    "link": "https://www.zegama-aizkorri.com/en/",
-    "tags": [],
-    "notes": "♥",
-    "start_date": "2027-06-05",
-    "end_date": "2027-06-06",
-    "status": "listed",
-    "country": "Diğer",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo"
-  },
-  {
-    "name": "Sandras Ultra Trail",
-    "date": "05.06.2027",
-    "location": "Denizli, Beyağaç",
-    "distance": "5K, 10K, 25K, 50K, 70K",
-    "notes": "🇹🇷",
-    "icon": "🌳",
-    "type": "Patika",
-    "link": "https://sandrasultra.com/",
-    "tags": [
-      "TR"
-    ],
-    "status": "listed",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo",
-    "start_date": "2027-06-05",
-    "end_date": "2027-06-05",
-    "country": "Türkiye",
-    "id": 206
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 207,
@@ -24892,7 +25383,8 @@
     "country": "Türkiye",
     "sources": [
       "https://www.kosu.taf.org.tr/",
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://kosu.taf.org.tr/yarisma_detay.php?slug=5-ultra-sumela-61k&id=262"
     ],
     "source_kind": "web",
     "verified_at": "2026-12-19"
@@ -24905,17 +25397,19 @@
     "notes": "",
     "icon": "🏊‍♀️🚵‍♂️🛣",
     "type": "Triatlon",
-    "link": "https://www.ironman.com/races/im-hamburg",
+    "link": "https://www.triathlondeutschland.de/aktive/wettkaempfe/veranstaltungskalender/06-2027/ironman-hamburg",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.triathlondeutschland.de/aktive/wettkaempfe/veranstaltungskalender/06-2027/ironman-hamburg"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-06",
     "end_date": "2027-06-06",
     "country": "Diğer",
-    "id": "race-50fafb285f8b1e82"
+    "id": "race-50fafb285f8b1e82",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Le E’tape Marmaris",
@@ -24925,19 +25419,46 @@
     "notes": "🇹🇷",
     "icon": "🚵‍♂️",
     "type": "Bisiklet",
-    "link": "https://hadikaydol.com/event/letape-marmaris-by-tour-de-france-2027",
+    "link": "https://marmaris.letapeseries.com/",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://marmaris.letapeseries.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-06",
     "end_date": "2027-06-06",
     "country": "Türkiye",
-    "id": "race-a81282b5fd2e870e"
+    "id": "race-a81282b5fd2e870e",
+    "verified_at": "2026-12-19"
+  },
+  {
+    "id": 209,
+    "type": "Patika",
+    "icon": "🎢",
+    "name": "Salomon Golden Trail Series – Zegama Aizkorri",
+    "date": "06.06.2027",
+    "location": "İspanya",
+    "distance": "VK, 42K",
+    "link": "https://www.zegama-aizkorri.com/en/",
+    "tags": [],
+    "notes": "♥",
+    "start_date": "2027-06-06",
+    "end_date": "2027-06-06",
+    "status": "confirmed",
+    "country": "Diğer",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.zegama-aizkorri.com/en/news/368-date-2027"
+    ],
+    "source_kind": "web",
+    "previous_start_dates": [
+      "2027-06-05"
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Tihio Race Ultra Edition",
@@ -24949,15 +25470,17 @@
     "type": "Patika",
     "link": "https://tihiorace.gr/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://tihiorace.gr/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-09",
     "end_date": "2027-06-13",
     "country": "Diğer",
-    "id": "race-3612d621e33feb1b"
+    "id": "race-3612d621e33feb1b",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 210,
@@ -24996,12 +25519,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-06-10",
     "end_date": "2027-06-13",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://andorra.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Buka Tirilye Ultra",
@@ -25015,21 +25540,23 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://tirilyeultra.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-12",
     "end_date": "2027-06-12",
     "country": "Türkiye",
-    "id": 212
+    "id": 212,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Sapanca Ultra Marathon",
     "date": "12-13.06.2027",
     "location": "Sakarya, Sapanca Tepe",
-    "distance": "5K, 5K Takım, 14K, 22K, 40K, 55K",
+    "distance": "5K, 6K Takım, 14K, 22K, 40K, 55K",
     "notes": "🇹🇷 RR",
     "icon": "🌳",
     "type": "Patika",
@@ -25037,15 +25564,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.sapancaultra.org/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-12",
     "end_date": "2027-06-13",
     "country": "Türkiye",
-    "id": 213
+    "id": 213,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Ledro Sky",
@@ -25057,15 +25586,17 @@
     "type": "Patika",
     "link": "https://ledrosky.it/en",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://ledrosky.it/en"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-13",
     "end_date": "2027-06-13",
     "country": "Diğer",
-    "id": "race-7cc8a96e4e52010b"
+    "id": "race-7cc8a96e4e52010b",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "RedBull X Alps Challenger",
@@ -25138,19 +25669,21 @@
     "date": "17-20.06.2027",
     "location": "Almanya",
     "distance": "16K, 28.5K, 44K, 68K, 86K, 106K, 100M",
-    "link": "",
+    "link": "https://zugspitz.utmb.world/",
     "tags": [
       "UTMB"
     ],
     "notes": "*UTMBWS* ♥",
     "start_date": "2027-06-17",
     "end_date": "2027-06-20",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://vietnamhighlands.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Alpe Adria Ultra Trail",
@@ -25162,15 +25695,17 @@
     "type": "Patika",
     "link": "https://www.alpeadriaultra.com/en/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.alpeadriaultra.com/en/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-18",
     "end_date": "2027-06-20",
     "country": "Diğer",
-    "id": "race-055a1b3159209694"
+    "id": "race-055a1b3159209694",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 217,
@@ -25187,16 +25722,18 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-06-18",
     "end_date": "2027-06-20",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://vietnamhighlands.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Dead Cow Gully (Backyard Ultra)",
-    "date": "19.06.2027",
+    "date": "19.06.2027 TBC",
     "location": "Avustralya",
     "distance": "6.7K ve katları",
     "notes": "♥ Hosting Last Soul Ultra",
@@ -25204,11 +25741,11 @@
     "type": "Patika",
     "link": "http://www.deadcowgully.com.au/",
     "tags": [],
-    "status": "listed",
+    "status": "tentative",
     "sources": [
       "https://teamrunbo.com/yaristakvimimiz/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-19",
     "end_date": "2027-06-19",
     "country": "Diğer",
@@ -25246,15 +25783,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://marathondessables.com/fr/evenement/mds-120-cappadoce-2027"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-19",
     "end_date": "2027-06-26",
     "country": "Türkiye",
-    "id": "race-2c219d41e16f8d0e"
+    "id": "race-2c219d41e16f8d0e",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Trakya Ultra Maratonu",
@@ -25268,15 +25807,18 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://r2r.com.tr/etkinlik/trakya-ultra-maratonu-o535"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-19",
     "end_date": "2027-06-19",
     "country": "Türkiye",
-    "id": "race-a3b81395adc3d3cc"
+    "id": "race-a3b81395adc3d3cc",
+    "verified_at": "2026-12-19",
+    "registration_deadline": "2027-06-12"
   },
   {
     "id": 218,
@@ -25293,12 +25835,14 @@
     "notes": "*UTMBWS* ♥",
     "start_date": "2027-06-23",
     "end_date": "2027-06-27",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://lavaredo.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Marathon du Mont-Blanc",
@@ -25310,11 +25854,12 @@
     "type": "Patika",
     "link": "https://www.marathonmontblanc.fr/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.marathonmontblanc.fr/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-24",
     "end_date": "2027-06-27",
     "country": "Diğer",
@@ -25322,7 +25867,8 @@
     "aliases": [
       "Mont Blanc Maratonu",
       "Marathon du Mont-Blanc"
-    ]
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Kaiserkrone Skyrace",
@@ -25332,17 +25878,19 @@
     "notes": "SKYRACE WS ⚪",
     "icon": "🎢",
     "type": "Patika",
-    "link": "https://time2win.at/event/1129",
+    "link": "https://www.wilderkaiser.info/media/veranstaltungen/kaiserkrone-trail/2027/Information-Skyrace-2027-v1-EN.pdf#page=1",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.wilderkaiser.info/media/veranstaltungen/kaiserkrone-trail/2027/Information-Skyrace-2027-v1-EN.pdf#page=1"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-25",
     "end_date": "2027-06-25",
     "country": "Diğer",
-    "id": "race-21218092f1a631b7"
+    "id": "race-21218092f1a631b7",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 220,
@@ -25370,7 +25918,7 @@
     "name": "Amanos Ultra Trail",
     "date": "26.06.2027",
     "location": "Osmaniye",
-    "distance": "7K, 16K, 27K, 50K",
+    "distance": "7K, 17K, 27K, 50K",
     "notes": "🇹🇷",
     "icon": "🌳",
     "type": "Patika",
@@ -25378,15 +25926,18 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://amanosultratrail.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-26",
     "end_date": "2027-06-26",
     "country": "Türkiye",
-    "id": "race-29baf3710761c87b"
+    "id": "race-29baf3710761c87b",
+    "verified_at": "2026-12-19",
+    "registration_status": "not_open"
   },
   {
     "id": 221,
@@ -25403,12 +25954,14 @@
     "notes": "🇹🇷",
     "start_date": "2027-06-26",
     "end_date": "2027-06-26",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Türkiye",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.maceraekibi.com/etkinlikler"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 222,
@@ -25431,6 +25984,27 @@
     "source_kind": "teamrunbo"
   },
   {
+    "id": "race-western-states-2027",
+    "name": "Western States Endurance Run",
+    "type": "Patika",
+    "icon": "🌳",
+    "date": "26-27.06.2027",
+    "start_date": "2027-06-26",
+    "end_date": "2027-06-27",
+    "location": "ABD, California",
+    "distance": "100M",
+    "link": "https://www.wser.org/",
+    "tags": [],
+    "notes": "",
+    "status": "confirmed",
+    "country": "Diğer",
+    "sources": [
+      "https://www.wser.org/"
+    ],
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
+  },
+  {
     "name": "Bursa Masterler Dostluk Koşusu",
     "date": "27.06.2027",
     "location": "Bursa, Kazancı Köyü",
@@ -25442,15 +26016,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://apphurra.com/etkinlik/21nci-bursa-masterler-dostluk-kosusu"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-27",
     "end_date": "2027-06-27",
     "country": "Türkiye",
-    "id": "race-63e894b44ec0a758"
+    "id": "race-63e894b44ec0a758",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Hamburg Half Marathon",
@@ -25462,15 +26038,17 @@
     "type": "Yol",
     "link": "https://www.hamburg-halbmarathon.com/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.hamburg-halbmarathon.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-06-27",
     "end_date": "2027-06-27",
     "country": "Diğer",
-    "id": "race-7c96395c3ce63412"
+    "id": "race-7c96395c3ce63412",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "IRONMAN FRANKFURT",
@@ -25504,15 +26082,17 @@
     "tags": [
       "UTMB"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://stubai.utmb.world/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-07-02",
     "end_date": "2027-07-03",
     "country": "Diğer",
-    "id": "race-038ba0f3ea86733e"
+    "id": "race-038ba0f3ea86733e",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 223,
@@ -25527,12 +26107,14 @@
     "notes": "",
     "start_date": "2027-07-02",
     "end_date": "2027-07-25",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.letour.fr/en/parcours-general"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 224,
@@ -25541,7 +26123,7 @@
     "name": "Gece Maratonu",
     "date": "03.07.2027",
     "location": "İstanbul, Sarıyer",
-    "distance": "10K, 21K, 42K",
+    "distance": "5K, 10K, 21K, 21K Relay, 42K, 42K Relay",
     "link": "https://www.gecemaratonu.com/",
     "tags": [
       "TR"
@@ -25549,12 +26131,14 @@
     "notes": "🇹🇷",
     "start_date": "2027-07-03",
     "end_date": "2027-07-03",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Türkiye",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.gecemaratonu.com/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Grand Prix Palandöken ve Ejder 3200",
@@ -25585,7 +26169,7 @@
     "name": "Palandöken Run to Stars",
     "date": "03-04.07.2027",
     "location": "Erzurum, Palandöken",
-    "distance": "5KVK, 13K, 28K, 53K, Halk Yürüyüşü",
+    "distance": "5K VK, 13K, 28K, 54K, Halk Yürüyüşü",
     "link": "https://www.runtostars.com/events/",
     "tags": [
       "TR"
@@ -25593,12 +26177,14 @@
     "notes": "🇹🇷",
     "start_date": "2027-07-03",
     "end_date": "2027-07-04",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Türkiye",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.runtostars.com/events/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Ultra Trail Cordillera Blanca",
@@ -25632,15 +26218,17 @@
     "tags": [
       "UTMB"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://vietnamhighlands.utmb.world/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-07-07",
     "end_date": "2027-07-11",
     "country": "Diğer",
-    "id": 227
+    "id": 227,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Tour of Erzurum",
@@ -25650,19 +26238,21 @@
     "notes": "🇹🇷",
     "icon": "🚵‍♂️",
     "type": "Bisiklet",
-    "link": "https://uci-competition.tech.uci.ch/competitions/b240b0be-ddb4-46de-83dd-373ca0a71c3f",
+    "link": "https://fr.uci.org/competition-details/2027/ROA/80581",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://fr.uci.org/competition-details/2027/ROA/80581"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-07-08",
     "end_date": "2027-07-11",
     "country": "Türkiye",
-    "id": "race-13b2d3a6fea44c7c"
+    "id": "race-13b2d3a6fea44c7c",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 228,
@@ -25679,12 +26269,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-07-09",
     "end_date": "2027-07-11",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://vietnamhighlands.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Hasandağı Ultra Trail",
@@ -25723,12 +26315,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-07-14",
     "end_date": "2027-07-18",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://eiger.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 230,
@@ -25745,12 +26339,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-07-15",
     "end_date": "2027-07-18",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://mrww.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Uludağ Premium Ultra Trail",
@@ -25766,15 +26362,17 @@
       "UTMB",
       "ITRA"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://apphurra.com/etkinlik/uludag-premium-ultra-trail"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-07-16",
     "end_date": "2027-07-18",
     "country": "Türkiye",
-    "id": 231
+    "id": 231,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Grossglockner Ultra Trail",
@@ -25786,15 +26384,17 @@
     "type": "Patika",
     "link": "https://www.ultratrail.at/en",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.ultratrail.at/en"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-07-21",
     "end_date": "2027-07-25",
     "country": "Diğer",
-    "id": "race-8a63c714c8773928"
+    "id": "race-8a63c714c8773928",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 233,
@@ -25809,12 +26409,14 @@
     "notes": "♥",
     "start_date": "2027-07-22",
     "end_date": "2027-07-25",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.oetztal-trailrunning.at/die-running-events/gletscher-trailrun/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 232,
@@ -25831,12 +26433,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-07-22",
     "end_date": "2027-07-24",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://vietnamhighlands.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 234,
@@ -25853,12 +26457,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-07-23",
     "end_date": "2027-07-25",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://bucovina.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Masterler Türkiye Pist Şampiyonası",
@@ -25894,15 +26500,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://merbespor.com/event/bi-kosu-iznik-2027/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-07-25",
     "end_date": "2027-07-25",
     "country": "Türkiye",
-    "id": "race-f4df1bc16ade19a8"
+    "id": "race-f4df1bc16ade19a8",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Boğaziçi Kıtalararası Yüzme Yarışı – İki Kıta Bir Yarış",
@@ -25936,15 +26544,42 @@
     "type": "Yol",
     "link": "https://www.thesfmarathon.com/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.thesfmarathon.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-07-25",
     "end_date": "2027-07-25",
     "country": "Diğer",
-    "id": "race-8b5e2d6ac780b925"
+    "id": "race-8b5e2d6ac780b925",
+    "verified_at": "2026-12-19"
+  },
+  {
+    "name": "Beast of Big Creek",
+    "date": "30.07-01.08.2027",
+    "location": "ABD",
+    "distance": "10K, 24K",
+    "notes": "SKYRACE WS 🔴",
+    "icon": "🎢",
+    "type": "Patika",
+    "link": "https://beastofbigcreek.com/",
+    "tags": [],
+    "status": "confirmed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://beastofbigcreek.com/"
+    ],
+    "source_kind": "web",
+    "start_date": "2027-07-30",
+    "end_date": "2027-08-01",
+    "country": "Diğer",
+    "id": "race-6f04ac9ca49f7877",
+    "previous_start_dates": [
+      "2027-08-01"
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Salomon Golden Trail Series – Pitz Alpine Glacier Trail",
@@ -25956,35 +26591,17 @@
     "type": "Patika",
     "link": "https://www.pitztal.com/en/salomon-pitz-alpine-glacier-trail.html",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.pitztal.com/en/salomon-pitz-alpine-glacier-trail.html"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-07-30",
     "end_date": "2027-08-01",
     "country": "Diğer",
-    "id": "race-f2aaf8f2a0300d32"
-  },
-  {
-    "name": "Beast of Big Creek",
-    "date": "01.08.2027",
-    "location": "ABD",
-    "distance": "10K, 24K",
-    "notes": "SKYRACE WS 🔴",
-    "icon": "🎢",
-    "type": "Patika",
-    "link": "https://beastofbigcreek.com/",
-    "tags": [],
-    "status": "listed",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo",
-    "start_date": "2027-08-01",
-    "end_date": "2027-08-01",
-    "country": "Diğer",
-    "id": "race-6f04ac9ca49f7877"
+    "id": "race-f2aaf8f2a0300d32",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 235,
@@ -26001,12 +26618,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-08-05",
     "end_date": "2027-08-07",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://vietnamhighlands.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 237,
@@ -26023,12 +26642,14 @@
     "notes": "*UTMBWS*",
     "start_date": "2027-08-06",
     "end_date": "2027-08-08",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://gauja.utmb.world/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 236,
@@ -26038,17 +26659,19 @@
     "date": "06-08.08.2027",
     "location": "İsviçre",
     "distance": "VK, 50K, 100K, 100M",
-    "link": "https://www.swissalps100.com/",
+    "link": "https://www.swissalps100.com/info/schedule",
     "tags": [],
     "notes": "",
     "start_date": "2027-08-06",
     "end_date": "2027-08-08",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.swissalps100.com/info/schedule"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 238,
@@ -26063,12 +26686,14 @@
     "notes": "♥",
     "start_date": "2027-08-07",
     "end_date": "2027-08-07",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.sierre-zinal.com/en/homepage.html"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Tour of Kahramanmaraş",
@@ -26078,19 +26703,21 @@
     "notes": "🇹🇷",
     "icon": "🚵‍♂️",
     "type": "Bisiklet",
-    "link": "https://uci-competition.tech.uci.ch/competitions/b8661323-32c7-415d-8bb1-5e854f1d1ed1",
+    "link": "https://www.uci.org/competition-details/2027/ROA/80977",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.uci.org/competition-details/2027/ROA/80977"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-08-12",
     "end_date": "2027-08-15",
     "country": "Türkiye",
-    "id": "race-56c624f3d40b7365"
+    "id": "race-56c624f3d40b7365",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "İstanbul Boğaziçi Triatlonu ve Aquatlonu",
@@ -26104,15 +26731,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://portal.triatlon.org.tr/tr/portal/list/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-08-14",
     "end_date": "2027-08-15",
     "country": "Türkiye",
-    "id": "race-6e7db6604765d783"
+    "id": "race-6e7db6604765d783",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Persenk Ultra Marathon",
@@ -26142,19 +26771,21 @@
     "notes": "🇹🇷",
     "icon": "🚵‍♂️",
     "type": "Bisiklet",
-    "link": "https://uci-competition.tech.uci.ch/competitions/8494147a-5471-4a04-805c-c71c708766ba",
+    "link": "https://www.uci.org/competition-details/2027/ROA/80967",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.uci.org/competition-details/2027/ROA/80967"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-08-19",
     "end_date": "2027-08-22",
     "country": "Türkiye",
-    "id": "race-f02aedc5ea2e30e5"
+    "id": "race-f02aedc5ea2e30e5",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Matterhorn Ultraks Extreme",
@@ -26186,15 +26817,17 @@
     "type": "Yol",
     "link": "https://stockholmhalfmarathon.se/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://stockholmhalfmarathon.se/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-08-21",
     "end_date": "2027-08-21",
     "country": "Diğer",
-    "id": "race-fe74affedd72f320"
+    "id": "race-fe74affedd72f320",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Chios Sakız Adası Yarı Maratonu",
@@ -26206,15 +26839,17 @@
     "type": "Yol",
     "link": "https://www.chiosrunning.gr/imimarathonios-hiou/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.chiosrunning.gr/imimarathonios-hiou/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-08-22",
     "end_date": "2027-08-22",
     "country": "Diğer",
-    "id": 239
+    "id": 239,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "IRONMAN Copenhagen",
@@ -26355,7 +26990,8 @@
     "country": "Diğer",
     "sources": [
       "https://utmb.world/news/Schedule-Mont-Blanc",
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://montblanc.utmb.world/races/UTMB"
     ],
     "source_kind": "web",
     "verified_at": "2026-12-19",
@@ -26382,7 +27018,8 @@
     "country": "Diğer",
     "sources": [
       "https://utmb.world/news/Schedule-Mont-Blanc",
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://montblanc.utmb.world/fr/races/CCC"
     ],
     "source_kind": "web",
     "verified_at": "2026-12-19",
@@ -26398,39 +27035,43 @@
     "notes": "🇹🇷",
     "icon": "🚵‍♂️",
     "type": "Bisiklet",
-    "link": "https://uci-competition.tech.uci.ch/competitions/71766978-d192-4f04-99aa-8c612a98532d",
+    "link": "https://www.uci.org/competition-details/2027/ROA/80973",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.uci.org/competition-details/2027/ROA/80973"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-08-26",
     "end_date": "2027-08-29",
     "country": "Türkiye",
-    "id": "race-306b6c3fdb4a49bd"
+    "id": "race-306b6c3fdb4a49bd",
+    "verified_at": "2026-12-19"
   },
   {
-    "name": "IRONMAN World Championship – TN",
+    "name": "IRONMAN 70.3 World Championship – Chattanooga",
     "date": "28-29.08.2027",
     "location": "ABD, TN",
-    "distance": "",
+    "distance": "1,9K yüzme, 90K bisiklet, 21,1K koşu",
     "notes": "",
     "icon": "🏊‍♀️🚵‍♂️🛣",
     "type": "Triatlon",
-    "link": "https://www.ironman.com/races/im703-world-championship-2027",
+    "link": "https://www.visitchattanooga.com/media/news-releases/post/chattanooga-selected-as-host-for-the-2027-ironman-world-championship/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.visitchattanooga.com/media/news-releases/post/chattanooga-selected-as-host-for-the-2027-ironman-world-championship/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-08-28",
     "end_date": "2027-08-29",
     "country": "Diğer",
-    "id": "race-a8cb1d586e6fcb02"
+    "id": "race-a8cb1d586e6fcb02",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 244,
@@ -26451,7 +27092,8 @@
     "country": "Diğer",
     "sources": [
       "https://utmb.world/news/Schedule-Mont-Blanc",
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://montblanc.utmb.world/races/occ"
     ],
     "source_kind": "web",
     "verified_at": "2026-12-19",
@@ -26492,12 +27134,14 @@
     "notes": "Abbott World Marathon Majors",
     "start_date": "2027-08-29",
     "end_date": "2027-08-29",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.tcssydneymarathon.com/sign-up"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Çanakkale Boğazı Yüzme Yarışması",
@@ -26531,15 +27175,17 @@
     "type": "Patika",
     "link": "https://www.ultratourmonterosa.com/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.ultratourmonterosa.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-09-01",
     "end_date": "2027-09-04",
     "country": "Diğer",
-    "id": 249
+    "id": 249,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Tour of İstanbul",
@@ -26549,19 +27195,21 @@
     "notes": "🇹🇷",
     "icon": "🚵‍♂️",
     "type": "Bisiklet",
-    "link": "https://tourofistanbul.com.tr/",
+    "link": "https://www.uci.org/competition-details/2027/ROA/80963",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.uci.org/competition-details/2027/ROA/80963"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-09-02",
     "end_date": "2027-09-05",
     "country": "Türkiye",
-    "id": "race-c3f10bff5e4e7c57"
+    "id": "race-c3f10bff5e4e7c57",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Alps Divide bikepacking Ultra",
@@ -26617,15 +27265,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.teamkronos.com/ultimate-cunda"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-09-04",
     "end_date": "2027-09-04",
     "country": "Türkiye",
-    "id": "race-ecefb68de9ccea34"
+    "id": "race-ecefb68de9ccea34",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 251,
@@ -26681,15 +27331,17 @@
     "type": "Patika",
     "link": "https://www.pirinultra.com/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.pirinultra.com/schedule"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-09-09",
     "end_date": "2027-09-12",
     "country": "Diğer",
-    "id": "race-116b0846803e7e34"
+    "id": "race-116b0846803e7e34",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Wild Strubel by UTMB",
@@ -26703,15 +27355,17 @@
     "tags": [
       "UTMB"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://vietnamhighlands.utmb.world/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-09-09",
     "end_date": "2027-09-12",
     "country": "Diğer",
-    "id": "race-e6173f8336d18efe"
+    "id": "race-e6173f8336d18efe",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Kaçkar by UTMB",
@@ -26727,15 +27381,17 @@
       "UTMB",
       "ITRA"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://kackar.utmb.world/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-09-10",
     "end_date": "2027-09-12",
     "country": "Türkiye",
-    "id": 252
+    "id": 252,
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Tor des Geants",
@@ -26782,7 +27438,7 @@
   },
   {
     "name": "Julian Alps Trail Run by UTMB",
-    "date": "17-19.09.2027",
+    "date": "16-19.09.2027",
     "location": "Slovenya",
     "distance": "10K, 15K, 25K, 50K, 65K, 80K, 120K",
     "notes": "*UTMBWS*",
@@ -26792,15 +27448,20 @@
     "tags": [
       "UTMB"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://julianalps.utmb.world/"
     ],
-    "source_kind": "teamrunbo",
-    "start_date": "2027-09-17",
+    "source_kind": "web",
+    "start_date": "2027-09-16",
     "end_date": "2027-09-19",
     "country": "Diğer",
-    "id": "race-bf91b56bcd89889b"
+    "id": "race-bf91b56bcd89889b",
+    "previous_start_dates": [
+      "2027-09-17"
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Skyline Scotland by UTMB",
@@ -26814,15 +27475,17 @@
     "tags": [
       "UTMB"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://vietnamhighlands.utmb.world/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-09-17",
     "end_date": "2027-09-19",
     "country": "Diğer",
-    "id": "race-917eaeda377cd487"
+    "id": "race-917eaeda377cd487",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Grigne Skymarathon",
@@ -26834,15 +27497,17 @@
     "type": "Patika",
     "link": "https://www.skyrunnerworldseries.com/races/grigne-skymarathon/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.grigneskymarathon.com/en"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-09-18",
     "end_date": "2027-09-18",
     "country": "Diğer",
-    "id": "race-29855ef6400c591f"
+    "id": "race-29855ef6400c591f",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Transalpine Run",
@@ -26899,12 +27564,14 @@
     "notes": "SuperHalfs",
     "start_date": "2027-09-19",
     "end_date": "2027-09-19",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://cphhalf.dk/en/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Le E’tape Türkiye",
@@ -26980,15 +27647,17 @@
     "type": "Patika",
     "link": "https://vietnamtrailseries.com/mountain-marathon/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://vietnamtrailseries.com/mountain-marathon/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-09-23",
     "end_date": "2027-09-26",
     "country": "Diğer",
-    "id": "race-e4582b34102e13e1"
+    "id": "race-e4582b34102e13e1",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 255,
@@ -27006,60 +27675,18 @@
     "notes": "🇹🇷 (YENİ 🎈)",
     "start_date": "2027-09-24",
     "end_date": "2027-09-26",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Türkiye",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.maceraekibi.com/etkinlikler"
     ],
-    "source_kind": "teamrunbo"
-  },
-  {
-    "id": 256,
-    "type": "Yol",
-    "icon": "🛣",
-    "name": "Eker I Run",
-    "date": "25-26.09.2027",
-    "location": "Bursa",
-    "distance": "5K, 15K, 42K, 42K Relay, Minik Adımlar, 1K Köpeğinle Koş",
-    "link": "https://ekerkosu.com/",
-    "tags": [
-      "TR"
-    ],
-    "notes": "🇹🇷",
-    "start_date": "2027-09-25",
-    "end_date": "2027-09-26",
-    "status": "listed",
-    "country": "Türkiye",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo"
-  },
-  {
-    "id": 257,
-    "type": "Yol",
-    "icon": "🛣🏋",
-    "name": "Gökova Run Fest",
-    "date": "25-26.09.2027",
-    "location": "Muğla, Gökova",
-    "distance": "5K, 10K, 21K, Çiftler etabı, Balya Yarışı",
-    "link": "https://gotix.com.tr/activities/47",
-    "tags": [
-      "TR"
-    ],
-    "notes": "🇹🇷",
-    "start_date": "2027-09-25",
-    "end_date": "2027-09-26",
-    "status": "listed",
-    "country": "Türkiye",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Gorbeia Suzien",
-    "date": "25.09.2027",
+    "date": "25.09.2027 TBC",
     "location": "İspanya",
     "distance": "21K, 32K",
     "notes": "SKYRACE WS 🔴",
@@ -27067,11 +27694,11 @@
     "type": "Patika",
     "link": "https://www.gorbeiasuzien.eus/home/",
     "tags": [],
-    "status": "listed",
+    "status": "tentative",
     "sources": [
       "https://teamrunbo.com/yaristakvimimiz/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-09-25",
     "end_date": "2027-09-25",
     "country": "Diğer",
@@ -27087,15 +27714,17 @@
     "type": "Yol",
     "link": "https://www.spartathlon.gr/en/home/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.spartathlon.gr/en/home/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-09-25",
     "end_date": "2027-09-26",
     "country": "Diğer",
-    "id": "race-a71fc829808ddfb0"
+    "id": "race-a71fc829808ddfb0",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 258,
@@ -27110,12 +27739,14 @@
     "notes": "Abbott World Marathon Majors",
     "start_date": "2027-09-26",
     "end_date": "2027-09-26",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.bmw-berlin-marathon.com/en/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Büyükada Yarı Maratonu",
@@ -27129,15 +27760,72 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://buyukadayarimaratonu.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-09-26",
     "end_date": "2027-09-26",
     "country": "Türkiye",
-    "id": "race-c0bbc5c94f408d5b"
+    "id": "race-c0bbc5c94f408d5b",
+    "verified_at": "2026-12-19"
+  },
+  {
+    "id": 256,
+    "type": "Yol",
+    "icon": "🛣",
+    "name": "Eker I Run",
+    "date": "26.09.2027",
+    "location": "Bursa",
+    "distance": "5K, 15K, 42K, 42K Relay, Minik Adımlar, 1K Köpeğinle Koş",
+    "link": "https://ekerkosu.com/",
+    "tags": [
+      "TR"
+    ],
+    "notes": "🇹🇷",
+    "start_date": "2027-09-26",
+    "end_date": "2027-09-26",
+    "status": "confirmed",
+    "country": "Türkiye",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://ekerkosu.com/"
+    ],
+    "source_kind": "web",
+    "previous_start_dates": [
+      "2027-09-25"
+    ],
+    "verified_at": "2026-12-19",
+    "registration_status": "open"
+  },
+  {
+    "id": 257,
+    "type": "Yol",
+    "icon": "🛣🏋",
+    "name": "Gökova Run Fest",
+    "date": "26.09.2027",
+    "location": "Muğla, Gökova",
+    "distance": "5K, 10K, 21K, Çiftler etabı, Balya Yarışı",
+    "link": "https://gotix.com.tr/activities/47",
+    "tags": [
+      "TR"
+    ],
+    "notes": "🇹🇷",
+    "start_date": "2027-09-26",
+    "end_date": "2027-09-26",
+    "status": "confirmed",
+    "country": "Türkiye",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://gotix.com.tr/activities/47"
+    ],
+    "source_kind": "web",
+    "previous_start_dates": [
+      "2027-09-25"
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Ultra Pirineu",
@@ -27147,24 +27835,26 @@
     "notes": "",
     "icon": "🌳",
     "type": "Patika",
-    "link": "https://ultrapirineu.com/en/",
+    "link": "https://ultrapirineu.com/en/registration/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://ultrapirineu.com/en/registration/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-10-01",
     "end_date": "2027-10-03",
     "country": "Diğer",
-    "id": "race-a6b70e1cdb2d9919"
+    "id": "race-a6b70e1cdb2d9919",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 259,
     "type": "Patika",
     "icon": "🌳",
     "name": "Beypazarı Ultra Trail",
-    "date": "02.10.2027",
+    "date": "02.10.2027 TBC",
     "location": "Ankara, Beypazarı",
     "distance": "8K,19K, 39K, 52K (YENİ PARKUR)",
     "link": "https://www.beypazariultra.org/",
@@ -27174,12 +27864,12 @@
     "notes": "🇹🇷",
     "start_date": "2027-10-02",
     "end_date": "2027-10-02",
-    "status": "listed",
+    "status": "tentative",
     "country": "Türkiye",
     "sources": [
       "https://teamrunbo.com/yaristakvimimiz/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web"
   },
   {
     "id": 260,
@@ -27211,17 +27901,19 @@
     "date": "03.10.2027",
     "location": "İngiltere, Galler",
     "distance": "21K",
-    "link": "https://www.cardiffhalfmarathon.co.uk/",
+    "link": "https://www.cardiffhalfmarathon.co.uk/event-info/faqs/",
     "tags": [],
     "notes": "SuperHalfs",
     "start_date": "2027-10-03",
     "end_date": "2027-10-03",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.cardiffhalfmarathon.co.uk/event-info/faqs/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 261,
@@ -27238,12 +27930,14 @@
     "notes": "🇹🇷",
     "start_date": "2027-10-03",
     "end_date": "2027-10-03",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Türkiye",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://turkishgp.tosfed.org.tr/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 263,
@@ -27258,12 +27952,14 @@
     "notes": "WMTRC World Mountain and Trail Championships",
     "start_date": "2027-10-06",
     "end_date": "2027-10-10",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://iau-ultramarathon.org/26-WMTRC%202027_Quota%20athletes%20and%20Courses_EN.pdf"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "IRONMAN World Championship – Kona",
@@ -27341,12 +28037,14 @@
     "notes": "Abbott World Marathon Majors",
     "start_date": "2027-10-10",
     "end_date": "2027-10-10",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.chicagomarathon.com/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Baie du Mont-Saint-Michel by UTMB",
@@ -27360,19 +28058,21 @@
     "tags": [
       "UTMB"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://montsaintmichel.utmb.world//"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-10-14",
     "end_date": "2027-10-17",
     "country": "Diğer",
-    "id": "race-41a1dfafa8ac7af8"
+    "id": "race-41a1dfafa8ac7af8",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Cappadocia Magic Trails",
-    "date": "14-17.10.2027",
+    "date": "15-17.10.2027",
     "location": "Nevşehir, Ürgüp",
     "distance": "14K, 38K, 63K,119K, Relay",
     "notes": "🇹🇷 ITRA UTMB INDEX ♥ √ Cappadocia Ultra Trail isim değiştirdi. RR2025* RR2021 RR2019EN VLOG",
@@ -27384,15 +28084,20 @@
       "UTMB",
       "ITRA"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://cappadociamagictrails.com/tr"
     ],
-    "source_kind": "teamrunbo",
-    "start_date": "2027-10-14",
+    "source_kind": "web",
+    "start_date": "2027-10-15",
     "end_date": "2027-10-17",
     "country": "Türkiye",
-    "id": "race-b1dc369033f7125f"
+    "id": "race-b1dc369033f7125f",
+    "previous_start_dates": [
+      "2027-10-14"
+    ],
+    "verified_at": "2026-12-19"
   },
   {
     "name": "ROUT Classic 100 Miles",
@@ -27404,15 +28109,17 @@
     "type": "Patika",
     "link": "https://new.rout.gr/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://new.rout.gr/rout-classic-100-miles-2027/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-10-15",
     "end_date": "2027-10-17",
     "country": "Diğer",
-    "id": "race-69dbdc32c4451017"
+    "id": "race-69dbdc32c4451017",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 266,
@@ -27552,15 +28259,17 @@
     "type": "Yol",
     "link": "https://irishlifedublinmarathon.ie/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://irishlifedublinmarathon.ie/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-10-24",
     "end_date": "2027-10-24",
     "country": "Diğer",
-    "id": "race-ec5357360269dfd8"
+    "id": "race-ec5357360269dfd8",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Lykos Yarı Maratonu ve Cumhuriyet Halk Koşusu",
@@ -27574,15 +28283,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://lykosyarimaratonu.com/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-10-24",
     "end_date": "2027-10-24",
     "country": "Türkiye",
-    "id": "race-eeb2927286749b13"
+    "id": "race-eeb2927286749b13",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Sinop SEV Yarı Maratonu",
@@ -27596,15 +28307,17 @@
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://kosu.taf.org.tr/sinop-egitim-vakfi-sinop-yari-maratonu-21k-2027"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-10-24",
     "end_date": "2027-10-24",
     "country": "Türkiye",
-    "id": "race-45eb3aafd6064a41"
+    "id": "race-45eb3aafd6064a41",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 267,
@@ -27619,12 +28332,14 @@
     "notes": "SuperHalfs",
     "start_date": "2027-10-24",
     "end_date": "2027-10-24",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.valenciaciudaddelrunning.com/en/half/half-marathon/"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Venice Marathon",
@@ -27636,15 +28351,17 @@
     "type": "Yol",
     "link": "https://www.venicemarathon.it/en",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://venicemarathon.it/images/2027/atleti/Regolamento%20VM42K%20-%202027.pdf#page=1"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-10-24",
     "end_date": "2027-10-24",
     "country": "Diğer",
-    "id": "race-b1c4a1c3023a4860"
+    "id": "race-b1c4a1c3023a4860",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "TCS Amsterdam Marathon",
@@ -27656,15 +28373,17 @@
     "type": "Yol",
     "link": "https://www.tcsamsterdammarathon.eu/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.tcsamsterdammarathon.eu/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-10-30",
     "end_date": "2027-10-31",
     "country": "Diğer",
-    "id": "race-f4c4f0d4fedaf5ca"
+    "id": "race-f4c4f0d4fedaf5ca",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Frankfurt Marathon",
@@ -27676,15 +28395,17 @@
     "type": "Yol",
     "link": "https://www.frankfurt-marathon.com/en/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.frankfurt-marathon.com/en/yourrun/marathon/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-10-31",
     "end_date": "2027-10-31",
     "country": "Diğer",
-    "id": "race-2afe18b1eb95467b"
+    "id": "race-2afe18b1eb95467b",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Athens Marathon",
@@ -27736,37 +28457,41 @@
     "type": "Yol",
     "link": "https://www.torinocitymarathon.it/en-gb",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.fidal.it/calendario/VIII%5E-Torino-City-Marathon/COD15937"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-11-07",
     "end_date": "2027-11-07",
     "country": "Diğer",
-    "id": "race-74dbe442e6cf80d0"
+    "id": "race-74dbe442e6cf80d0",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Antalya Canyon Ultra",
     "date": "12-14.11.2027",
     "location": "Antalya",
-    "distance": "7K, 13K, 22K, 36K, 48K, 77K",
+    "distance": "7K, 13K, 22K, 36K, 45K, 77K",
     "notes": "🇹🇷",
     "icon": "🌳",
     "type": "Patika",
-    "link": "https://www.antalyacanyontrail.com/tr/",
+    "link": "https://antalyacanyonultra.com/en/",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://antalyacanyonultra.com/en/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-11-12",
     "end_date": "2027-11-14",
     "country": "Türkiye",
-    "id": "race-0f7f319562b1b7f3"
+    "id": "race-0f7f319562b1b7f3",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Latmos Ultra Maratonu",
@@ -27800,15 +28525,18 @@
     "type": "Patika",
     "link": "https://store.sfrunco.com/pages/the-north-face-trail-championships",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://store.sfrunco.com/pages/the-north-face-trail-championships"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-11-19",
     "end_date": "2027-11-21",
     "country": "Diğer",
-    "id": "race-01dd850b447d6b63"
+    "id": "race-01dd850b447d6b63",
+    "verified_at": "2026-12-19",
+    "registration_status": "not_open"
   },
   {
     "name": "Çatalkaya Ultra Trail",
@@ -27848,12 +28576,14 @@
     "notes": "🇹🇷 (YENİ 🎈)",
     "start_date": "2027-11-26",
     "end_date": "2027-11-28",
-    "status": "listed",
+    "status": "confirmed",
     "country": "Türkiye",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.maceraekibi.com/etkinlikler"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Firenze Marathon",
@@ -27865,35 +28595,39 @@
     "type": "Yol",
     "link": "https://www.firenzemarathon.it/en/home-en/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.fidal.it/calendario/XLIII%5E-Estra-Firenze-Marathon/COD16027"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-11-28",
     "end_date": "2027-11-28",
     "country": "Diğer",
-    "id": "race-9d8735153ecf2f98"
+    "id": "race-9d8735153ecf2f98",
+    "verified_at": "2026-12-19"
   },
   {
     "id": 270,
     "type": "Yol",
     "icon": "🛣",
-    "name": "Shangai Marathon",
-    "date": "05.12.2027 TBC",
+    "name": "Shanghai Marathon",
+    "date": "05.12.2027",
     "location": "Çin",
     "distance": "42K",
-    "link": "https://static.shang-ma.com/web/index.html",
+    "link": "https://english.shanghai.gov.cn/en-ShanghaiWeeklyBulletin/20261216/2b441c15df6048698d07f62abd54a39c.html",
     "tags": [],
     "notes": "Abbott World Marathon Majors",
     "start_date": "2027-12-05",
     "end_date": "2027-12-05",
-    "status": "tentative",
+    "status": "confirmed",
     "country": "Diğer",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://english.shanghai.gov.cn/en-ShanghaiWeeklyBulletin/20261216/2b441c15df6048698d07f62abd54a39c.html"
     ],
-    "source_kind": "teamrunbo"
+    "source_kind": "web",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Valencia Marathon",
@@ -27905,15 +28639,17 @@
     "type": "Yol",
     "link": "https://www.valenciaciudaddelrunning.com/en/marathon/maraton/",
     "tags": [],
-    "status": "listed",
+    "status": "confirmed",
     "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
+      "https://teamrunbo.com/yaristakvimimiz/",
+      "https://www.valenciaciudaddelrunning.com/en/marathon/maraton/"
     ],
-    "source_kind": "teamrunbo",
+    "source_kind": "web",
     "start_date": "2027-12-05",
     "end_date": "2027-12-05",
     "country": "Diğer",
-    "id": "race-c16e6f89a8997d4d"
+    "id": "race-c16e6f89a8997d4d",
+    "verified_at": "2026-12-19"
   },
   {
     "name": "Şehit Asteğmen Kubilay Yol Koşusu",
@@ -27981,29 +28717,6 @@
       "https://teamrunbo.com/yaristakvimimiz/"
     ],
     "source_kind": "teamrunbo"
-  },
-  {
-    "name": "Night Challenge",
-    "date": "04.2027 TBC",
-    "location": "İzmir, Kemeraltı",
-    "distance": "5K",
-    "notes": "🇹🇷 (YENİ 🎈)",
-    "icon": "🛣",
-    "type": "Yol",
-    "link": "https://www.limitsensin.org/#parkurlar",
-    "tags": [
-      "TR",
-      "YENİ"
-    ],
-    "status": "tentative",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo",
-    "start_date": null,
-    "end_date": null,
-    "country": "Türkiye",
-    "id": "race-77ea83c48d433bc3"
   },
   {
     "id": 271,
@@ -28096,6 +28809,29 @@
     "end_date": null,
     "country": "Türkiye",
     "id": "race-ab09f9d922de3e4b"
+  },
+  {
+    "id": 103,
+    "type": "Patika",
+    "icon": "🌳",
+    "name": "The Barkley Marathons",
+    "date": "2027 TBC",
+    "location": "ABD, Tennessee",
+    "distance": "100M",
+    "link": "https://ultraracecalendar.com/events/2826/barkley-marathons/",
+    "tags": [],
+    "notes": "Yarış formatı gereği organizasyon tarihi belli değildir.",
+    "start_date": null,
+    "end_date": null,
+    "status": "tentative",
+    "country": "Diğer",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "web",
+    "previous_start_dates": [
+      "2027-02-13"
+    ]
   },
   {
     "id": 514,
