@@ -61,6 +61,16 @@ jobs:
         run: |
           python -m json.tool races.json >/dev/null
           git diff --stat
+      - name: JSON önizlemesini sakla
+        if: github.event_name == 'workflow_dispatch' && inputs.dry_run
+        uses: actions/upload-artifact@v6
+        with:
+          name: calendar-preview
+          path: |
+            races.json
+            calendar-meta.json
+          retention-days: 7
+          if-no-files-found: error
       - name: Güncellemeleri yayınla
         if: github.event_name == 'schedule' || !inputs.dry_run
         run: |

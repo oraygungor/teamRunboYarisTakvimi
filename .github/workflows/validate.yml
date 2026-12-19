@@ -28,3 +28,12 @@ jobs:
           python scraper.py
           python -m json.tool races.json >/dev/null
           git diff --stat
+      - name: JSON önizlemesini sakla
+        uses: actions/upload-artifact@v6
+        with:
+          name: calendar-preview
+          path: |
+            races.json
+            calendar-meta.json
+          retention-days: 7
+          if-no-files-found: error
