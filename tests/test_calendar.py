@@ -86,6 +86,86 @@ class EditionIdentity(unittest.TestCase):
         self.assertEqual(len(got),1)
         self.assertEqual(got[0]["status"],"tentative")
 
+class CuratedImportProtection(unittest.TestCase):
+    def record(self, **fields):
+        return normalize({"id": 9, "name": "Example Race", "date": "10.03.2027",
+            "location": "Ankara", "distance": "10K", "link": "https://example.com/old",
+            "notes": "TR", **fields})
+
+    def test_curated_fields_stay_unchanged(self):
+        old = self.record(source_kind="web", status="confirmed", verified_at="2026-12-19",
+            date="20.03.2027", distance="15K", link="https://example.com/new",
+            registration_url="https://example.com/register", registration_status="open",
+            registration_deadline="2027-03-01", previous_start_dates=["2027-03-10"],
+            notes="Verified organiser note", sources=["https://example.com/new"])
+        stale = self.record(notes="TR İPTAL", status="cancelled")
+        got = merge([old], [stale])
+        self.assertEqual(len(got), 1)
+        self.assertEqual({k:v for k,v in got[0].items() if k not in {"sources","source_identities"}},
+                         {k:v for k,v in old.items() if k not in {"sources","source_identities"}})
+        self.assertIn(URL, got[0]["sources"])
+
+    def test_renamed_and_rescheduled_edition_with_changed_url(self):
+        from scraper import identity
+        stale = self.record()
+        current = self.record(name="Example Championship", date="20.04.2027",
+            location="Bursa", link="https://new.example.org", source_kind="web",
+            status="confirmed", source_identities=[list(identity(stale))])
+        got = merge([current], [stale, current])
+        self.assertEqual(len(got), 1)
+        self.assertEqual(got[0]["name"], current["name"])
+        self.assertEqual(got[0]["date"], current["date"])
+
+    def test_cleared_date_stays_unknown(self):
+        stale = self.record()
+        curated = self.record(date="2027 TBC", status="tentative", source_kind="web",
+            previous_start_dates=["2027-03-10"], link="https://new.example.org")
+        got = merge([curated], [stale])
+        self.assertEqual(len(got), 1)
+        self.assertIsNone(got[0]["start_date"])
+        self.assertEqual(got[0]["status"], "tentative")
+
+    def test_research_remembers_former_tbc_identity(self):
+        stale = self.record(date="03.2027 TBC")
+        verified = self.record(date="20.03.2027", existing_id=9, status="confirmed",
+            link="https://new.example.org", source_kind="web")
+        got = merge([stale], [verified], researched=True)
+        for _ in range(3):
+            got = merge(got, [stale])
+            self.assertEqual(len(got), 1)
+            self.assertEqual(got[0]["start_date"], "2027-03-20")
+            self.assertEqual(got[0]["id"], 9)
+
+    def test_later_edition_and_new_race_are_added(self):
+        current = self.record(source_kind="web", status="confirmed")
+        future = self.record(id=10, date="10.03.2028")
+        other = self.record(id=11, name="Different Race", date="20.03.2027")
+        got = merge([current], [future, other])
+        self.assertEqual(len(got), 3)
+        self.assertEqual({x["id"] for x in got}, {9, 10, 11})
+
+    def test_unverified_source_can_still_update(self):
+        current = self.record()
+        later = self.record(date="11.03.2027", distance="21K")
+        got = merge([current], [later])
+        self.assertEqual(len(got), 1)
+        self.assertEqual(got[0]["distance"], "21K")
+
+    def test_manual_and_verified_marker_protected(self):
+        for fields in ({"source_kind":"manual"}, {"verified_at":"2026-12-19"}, {"status":"confirmed"}):
+            with self.subTest(fields=fields):
+                curated = self.record(distance="15K", **fields)
+                got = merge([curated],[self.record(distance="5K")])
+                self.assertEqual(got[0]["distance"], "15K")
+
+    def test_guard_rejects_lost_or_changed_record(self):
+        from scraper import assert_protected_unchanged
+        curated = self.record(source_kind="web", status="confirmed")
+        with self.assertRaises(ValueError):
+            assert_protected_unchanged([curated], [])
+        with self.assertRaises(ValueError):
+            assert_protected_unchanged([curated], [{**curated,"distance":"wrong"}])
+
 class APIErrorHandling(unittest.TestCase):
     def make_http_error(self, status, code, kind, retry_after=None):
         from io import BytesIO
@@ -138,3 +218,4 @@ class APIErrorHandling(unittest.TestCase):
             self.assertTrue(request.call_args.kwargs["probe"])
             load.assert_not_called()
             write.assert_not_called()
+

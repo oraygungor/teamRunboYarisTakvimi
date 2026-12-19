@@ -19956,7 +19956,14 @@
     "previous_start_dates": [
       "2027-01-08"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "vietnam highlands trail by utmb",
+        "2027-01-08",
+        "vietnam"
+      ]
+    ]
   },
   {
     "id": "race-kayakla-oryantiring-ts-ordu-2027",
@@ -20004,7 +20011,14 @@
     "previous_start_dates": [
       "2027-01-10"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "la corsa della bora",
+        "2027-01-10",
+        "italya trieste"
+      ]
+    ]
   },
   {
     "name": "Adana Kurtuluş Yarı Maratonu",
@@ -20265,6 +20279,13 @@
     "id": "race-b1879dbe0c779a02",
     "previous_start_dates": [
       "2027-01-30"
+    ],
+    "source_identities": [
+      [
+        "aliman pehlivan turkiye masterler salon sampiyonasi",
+        "2027-01-30",
+        "bursa"
+      ]
     ]
   },
   {
@@ -20555,7 +20576,14 @@
     "previous_start_dates": [
       "2027-02-06"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "st paul ultra trail",
+        "2027-02-06",
+        "antalya koprulu kanyon"
+      ]
+    ]
   },
   {
     "name": "Winter Run İstanbul V.",
@@ -20786,7 +20814,14 @@
     "previous_start_dates": [
       "2027-02-20"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "grand prix alanya",
+        "2027-02-20",
+        "alanya"
+      ]
+    ]
   },
   {
     "name": "Napoli City Half Marathon",
@@ -21329,7 +21364,14 @@
     "previous_start_dates": [
       "2027-03-14"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "mezza maratona ditalia memorial enzo ferrari",
+        "2027-03-14",
+        "italya modena"
+      ]
+    ]
   },
   {
     "name": "Lidya Kral Yolu Koşusu",
@@ -21589,7 +21631,14 @@
     "previous_start_dates": [
       "2027-03-14"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "nyc half",
+        "2027-03-14",
+        "abd"
+      ]
+    ]
   },
   {
     "name": "One Run İzmir",
@@ -22302,7 +22351,14 @@
     "previous_start_dates": [
       "2027-03-14"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "warsaw half marathon",
+        "2027-03-14",
+        "polonya"
+      ]
+    ]
   },
   {
     "id": 152,
@@ -22583,7 +22639,14 @@
     "previous_start_dates": [
       "2027-04-11"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "rotterdam marathon",
+        "2027-04-11",
+        "hollanda"
+      ]
+    ]
   },
   {
     "name": "Sandras Adventure Race",
@@ -22756,7 +22819,14 @@
     "previous_start_dates": [
       "2027-04-10"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "spil ultra maratonu",
+        "2027-04-10",
+        "manisa"
+      ]
+    ]
   },
   {
     "name": "Zurich Marathon",
@@ -22825,7 +22895,14 @@
     "previous_start_dates": [
       "2027-04-17"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "plovdiv run marathon weekend",
+        "2027-04-17",
+        "bulgaristan"
+      ]
+    ]
   },
   {
     "name": "Tuscany Crossing",
@@ -23250,7 +23327,14 @@
     "end_date": "2027-04-23",
     "country": "Türkiye",
     "id": "race-77ea83c48d433bc3",
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "night challenge",
+        "04 2027 tbc",
+        "izmir kemeralti"
+      ]
+    ]
   },
   {
     "name": "Evia Ultra Trail (EVUT)",
@@ -24037,7 +24121,14 @@
     "previous_start_dates": [
       "2027-05-08"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "helsinki city run",
+        "2027-05-08",
+        "finlandiya helsinki"
+      ]
+    ]
   },
   {
     "id": 188,
@@ -24629,7 +24720,14 @@
     "previous_start_dates": [
       "2027-05-16"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "riga marathon",
+        "2027-05-16",
+        "letonya"
+      ]
+    ]
   },
   {
     "name": "SkyRace Gorges du Tarn",
@@ -25244,7 +25342,14 @@
     "previous_start_dates": [
       "2027-06-05"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "sandras ultra trail",
+        "2027-06-05",
+        "denizli beyagac"
+      ]
+    ]
   },
   {
     "id": 205,
@@ -25458,7 +25563,14 @@
     "previous_start_dates": [
       "2027-06-05"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "salomon golden trail series zegama aizkorri",
+        "2027-06-05",
+        "ispanya"
+      ]
+    ]
   },
   {
     "name": "Tihio Race Ultra Edition",
@@ -26579,7 +26691,14 @@
     "previous_start_dates": [
       "2027-08-01"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "beast of big creek",
+        "2027-08-01",
+        "abd"
+      ]
+    ]
   },
   {
     "name": "Salomon Golden Trail Series – Pitz Alpine Glacier Trail",
@@ -27071,7 +27190,14 @@
     "end_date": "2027-08-29",
     "country": "Diğer",
     "id": "race-a8cb1d586e6fcb02",
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "ironman world championship tn",
+        "2027-08-28",
+        "abd tn"
+      ]
+    ]
   },
   {
     "id": 244,
@@ -27461,7 +27587,14 @@
     "previous_start_dates": [
       "2027-09-17"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "julian alps trail run by utmb",
+        "2027-09-17",
+        "slovenya"
+      ]
+    ]
   },
   {
     "name": "Skyline Scotland by UTMB",
@@ -27798,7 +27931,14 @@
       "2027-09-25"
     ],
     "verified_at": "2026-12-19",
-    "registration_status": "open"
+    "registration_status": "open",
+    "source_identities": [
+      [
+        "eker i run",
+        "2027-09-25",
+        "bursa"
+      ]
+    ]
   },
   {
     "id": 257,
@@ -27825,7 +27965,14 @@
     "previous_start_dates": [
       "2027-09-25"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "gokova run fest",
+        "2027-09-25",
+        "mugla gokova"
+      ]
+    ]
   },
   {
     "name": "Ultra Pirineu",
@@ -28097,7 +28244,14 @@
     "previous_start_dates": [
       "2027-10-14"
     ],
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "cappadocia magic trails",
+        "2027-10-14",
+        "nevsehir urgup"
+      ]
+    ]
   },
   {
     "name": "ROUT Classic 100 Miles",
@@ -28627,7 +28781,14 @@
       "https://english.shanghai.gov.cn/en-ShanghaiWeeklyBulletin/20261216/2b441c15df6048698d07f62abd54a39c.html"
     ],
     "source_kind": "web",
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "shangai marathon",
+        "2027-12-05",
+        "cin"
+      ]
+    ]
   },
   {
     "name": "Valencia Marathon",
@@ -28831,6 +28992,13 @@
     "source_kind": "web",
     "previous_start_dates": [
       "2027-02-13"
+    ],
+    "source_identities": [
+      [
+        "the barkley marathons",
+        "2027-02-13",
+        "abd tennessee"
+      ]
     ]
   },
   {

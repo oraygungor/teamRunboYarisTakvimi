@@ -13,6 +13,10 @@ HTTP 429 için logdaki code ve type alanlarına bakın: kredi/kota veya harcama 
 
 Her gün UTC 00:00'da eski ücretsiz kaynak olan Team RunBo taranır. Manuel `mode: scrape` ile de yalnız bu adım çalışır. İstek/tablo başarısız olursa job hata verir, eski veri kalır. Kaynağın tüm dünyadaki yarışları kapsaması garanti değildir; web araştırması da tüm yayınlanmış organizasyonları eksiksiz bulmayı garanti etmez. Yayımlanmamış tarihler tahmin edilmez.
 
+## Doğrulanan verilerin korunması
+
+Her Team RunBo taraması (zamanlanmış veya manuel) mevcut JSON ile birleştirilir. Web araştırması / manuel doğrulama ile işaretlenen kayıtların tarihi, durumu (TBC veya iptal dahil), parkurları, konumu, kayıt bağlantıları ve diğer alanları kaynak takviminden gelen eski değerlerle değiştirilmez. Yalnız kaynak bağlantıları ve eski eşleştirme kimlikleri eklenebilir. `source_identities`, düzeltmeden önceki ad/tarih/konum üçlülerini saklar; böylece eski satır bir sonraki taramada yeni yarış olarak eklenmez. Aynı yarışın farklı yıllardaki edisyonları ayrı tutulur. Yeni kayıtlar eklenir ve yalnız Team RunBo'dan gelen doğrulanmamış kayıtlar güncellenebilir. Doğrulanmış kayıtlar kaybolur veya değişirse işlem hata verir ve veriyi yayınlamaz. Yeni resmi araştırma veya bilinçli manuel düzenlemeler doğrulanan bilgileri güncelleyebilir; eski kaynaktaki olası tarih değişiklikleri otomatik olarak kesinleşmiş kabul edilmez.
+
 ## Veri yapısı
 
 Eski alanlar korunur; `start_date` ve `end_date` ISO 8601, `status` (listed, confirmed, tentative, cancelled, postponed, cancelled_or_postponed), kaynak bağlantıları `sources`, `source_kind`, ve varsa `verified_at` eklenir. Web doğrulaması, modelin kaynak sayfası üzerinden teyit ettiği ve URL kontrolünden geçen kayıt anlamına gelir; bağımsız manuel denetim değildir. Kayıt bilgileri zamana duyarlıdır. Geçmiş kayıtlar korunur. İptal / ertelenen yarışlar varsayılan olarak gizlenir. Kaynakla eşleştirilemeyen mevcut kayıtlar silinmez.
@@ -31,3 +35,4 @@ python scraper.py --normalize
 
 OpenAI: https://developers.openai.com/api/docs/models/gpt-6.2-sol
 Web search: https://developers.openai.com/api/docs/guides/tools-web-search
+

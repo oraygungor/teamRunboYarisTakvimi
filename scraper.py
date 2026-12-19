@@ -122,9 +122,39 @@ def load():
         raise ValueError("races.json boş veya geçersiz; mevcut dosya korunuyor")
     return [normalize(r) for r in data if clean(r.get("name")) and (clean(r.get("date")) or clean(r.get("location")))]
 
+def protected(r):
+    """Organiser/manual research outranks an unverified calendar import."""
+    return r.get("source_kind") in {"web", "manual"} or bool(r.get("verified_at")) or r.get("status") == "confirmed"
+
+def source_identities(r):
+    # These are normalized name/date/location triples, not an edition-wide name lock.
+    return {tuple(k) for k in r.get("source_identities", [])
+            if isinstance(k, (list, tuple)) and len(k) == 3 and all(isinstance(v, str) for v in k)}
+
+def remember_identities(r, *previous):
+    keys = source_identities(r)
+    for p in previous:
+        keys.update(source_identities(p))
+        keys.add(identity(p))
+    keys.discard(identity(r))
+    if keys:
+        r["source_identities"] = [list(k) for k in sorted(keys)]
+    else:
+        r.pop("source_identities", None)
+
+def assert_protected_unchanged(old, rows):
+    """Fail closed before publication if any curated record was overwritten/lost."""
+    by_id = {str(r["id"]): r for r in rows}
+    metadata = {"sources", "source_identities"}
+    for prev in old:
+        if not protected(prev): continue
+        row = by_id.get(str(prev["id"]))
+        if row is None or any(row.get(k) != prev.get(k) for k in (set(row) | set(prev)) - metadata):
+            raise ValueError(f"Web ile doğrulanan kayıt korunamadı: {prev['id']} / {prev['name']}. Yayın iptal edildi.")
+
 def merge(old, incoming, researched=False):
-    """Update same identity; keep historical/missing rows and preserve AI-verified fields."""
-    result = {identity(r): r for r in old}
+    """Preserve curated editions; remember their original Team RunBo identities."""
+    result = {identity(r): dict(r) for r in old}
     incoming = [normalize(r) for r in incoming]
     incoming_keys = {identity(r) for r in incoming}
     for r in incoming:
@@ -133,12 +163,20 @@ def merge(old, incoming, researched=False):
                    and str(v["id"]) == str(r["existing_id"])]
         if len(matches) == 1:
             existing = result[matches[0]]
-            # ID is only a hint: the model must preserve the identity name of supplied records.
             if norm(existing["name"]) != norm(r["name"]):
                 matches = []
+        # Historical source identity is stronger than today's date/link. This also
+        # covers a cleared date, spelling correction, and former TBC entry.
+        if not matches and key not in result:
+            aliases = [k for k,v in result.items() if key in source_identities(v)]
+            if len(aliases) == 1:
+                matches = aliases
+            elif aliases and not researched:
+                print(f"::warning::Belirsiz eski kaynak eşleşmesi, kayıt eklenmedi: {r['name']} {r['date']}")
+                continue
         # Match the same edition conservatively when the source changes the spelling,
         # date or location. Do not merge two editions explicitly present in one import.
-        if not matches and key not in result and r.get("start_date"):
+        if not matches and key not in result:
             near = []
             for k, v in result.items():
                 if k in incoming_keys and k != key: continue
@@ -148,24 +186,34 @@ def merge(old, incoming, researched=False):
                 same_link = bool(v.get("link")) and v["link"].rstrip("/") == r.get("link","").rstrip("/")
                 left, right = norm(v["location"]), norm(r["location"])
                 same_place = bool(left and right) and (left in right or right in left)
-                prior = v.get("start_date")
-                if not prior:
-                    year = re.search(r"20\d{2}", v["date"])
-                    if same_name and same_link and year and year.group() == r["start_date"][:4]:
+                prior, current = v.get("start_date"), r.get("start_date")
+                if not same_name: continue
+                if current and current in v.get("previous_start_dates", []) and (same_place or same_link):
+                    near.append(k)
+                    continue
+                if not prior or not current:
+                    # Only merge unknown-date editions if the same year is explicit,
+                    # and the name, place and/or site provide an edition hint.
+                    y1 = re.search(r"20\d{2}", v["date"])
+                    y2 = re.search(r"20\d{2}", r["date"])
+                    if y1 and y2 and y1.group() == y2.group() and (same_link or (protected(v) and same_place)):
                         near.append(k)
                     continue
-                gap = abs((date.fromisoformat(prior) - date.fromisoformat(r["start_date"])).days)
-                if same_name and ((same_link and gap <= 60) or (same_place and gap == 0)
-                   or (r["start_date"] in v.get("previous_start_dates", []) and gap <= 120)):
+                gap = abs((date.fromisoformat(prior) - date.fromisoformat(current)).days)
+                if (same_link and gap <= 60) or (same_place and gap == 0):
                     near.append(k)
             if len(near) == 1: matches = near
         previous_key = matches[0] if matches else key
         prev = result.get(previous_key)
-        if prev and not researched and prev.get("source_kind") == "web":
+        if prev and not researched and protected(prev):
+            # Keep ALL curated fields, including TBC/cancellation, custom fields,
+            # source priority, registration details and verification date.
             prev["sources"] = list(dict.fromkeys(prev["sources"] + r["sources"]))
+            remember_identities(prev, r)
             continue
         if prev:
             r["id"] = prev["id"]
+            remember_identities(r, prev)
             previous_dates = [*prev.get("previous_start_dates", []), *r.get("previous_start_dates", [])]
             if prev.get("start_date") and prev["start_date"] != r.get("start_date"):
                 previous_dates.append(prev["start_date"])
@@ -187,6 +235,8 @@ def merge(old, incoming, researched=False):
         if str(r["id"]) in ids:
             r["id"] = "race-" + hashlib.sha256("|".join(identity(r)).encode()).hexdigest()[:20]
         ids.add(str(r["id"]))
+    if not researched:
+        assert_protected_unchanged(old, rows)
     return rows
 
 class Tables(HTMLParser):
@@ -289,3 +339,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
