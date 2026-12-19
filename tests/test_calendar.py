@@ -85,3 +85,56 @@ class EditionIdentity(unittest.TestCase):
         got=merge([old],[new])
         self.assertEqual(len(got),1)
         self.assertEqual(got[0]["status"],"tentative")
+
+class APIErrorHandling(unittest.TestCase):
+    def make_http_error(self, status, code, kind, retry_after=None):
+        from io import BytesIO
+        from urllib.error import HTTPError
+        from email.message import Message
+        headers = Message()
+        if retry_after is not None: headers["Retry-After"] = str(retry_after)
+        body=json.dumps({"error":{"code":code,"type":kind,"message":"DO NOT LOG secret-test-value"}}).encode()
+        return HTTPError("https://api.openai.com/v1/responses",status,"test",headers,BytesIO(body))
+
+    def test_quota_fails_immediately_and_safe_message(self):
+        from research import request, APIRequestError
+        for code in ("credit_balance_exhausted","organization_spend_limit_exceeded","project_spend_limit_exceeded","api_key_spend_limit_exceeded","organization_usage_limit_exceeded","insufficient_quota"):
+            with self.subTest(code=code):
+                with patch("research.urlopen",side_effect=self.make_http_error(429,code,"insufficient_quota")) as call, patch("research.time.sleep") as sleep:
+                    with self.assertRaises(APIRequestError) as err:
+                        request("test","fake-key")
+                    self.assertIn(code,str(err.exception))
+                    self.assertNotIn("secret-test-value",str(err.exception))
+                    self.assertEqual(call.call_count,1)
+                    sleep.assert_not_called()
+
+    def test_rate_limit_retry_after(self):
+        from research import request, APIRequestError
+        errors=[self.make_http_error(429,"rate_limit_exceeded","rate_limit_error",30) for _ in range(3)]
+        with patch("research.urlopen",side_effect=errors) as call, patch("research.time.sleep") as sleep:
+            with self.assertRaises(APIRequestError):request("test","fake-key")
+            self.assertEqual(call.call_count,3)
+            self.assertEqual([x.args[0] for x in sleep.call_args_list],[30,30])
+
+    def test_unknown_429_fails_closed(self):
+        from research import request, APIRequestError
+        with patch("research.urlopen",side_effect=self.make_http_error(429,None,None)) as call, patch("research.time.sleep") as sleep:
+            with self.assertRaisesRegex(APIRequestError,"code=unknown"):request("test","fake-key")
+            self.assertEqual(call.call_count,1)
+            sleep.assert_not_called()
+
+    def test_failed_first_group_does_not_send_remaining(self):
+        from research import main, APIRequestError
+        with patch("research.sys.argv",["research.py","--months","13","--scope","all"]), patch.dict("research.os.environ",{"OPENAI_API_KEY":"fake-key"}), patch("research.load",return_value=[]), patch("research.scrape",return_value=[]), patch("research.job",side_effect=APIRequestError("HTTP 429 quota")) as job, patch("research.write") as write:
+            with self.assertRaisesRegex(SystemExit,"Kalan 25 grup atlandı"):main()
+            self.assertEqual(job.call_count,1)
+            write.assert_not_called()
+
+    def test_api_check_does_not_publish(self):
+        from research import main
+        with patch("research.sys.argv",["research.py","--api-check"]), patch.dict("research.os.environ",{"OPENAI_API_KEY":"fake-key"}), patch("research.request",return_value=([],{"openai.com"},1)) as request, patch("research.load") as load,patch("research.write") as write:
+            main()
+            self.assertEqual(request.call_count,1)
+            self.assertTrue(request.call_args.kwargs["probe"])
+            load.assert_not_called()
+            write.assert_not_called()

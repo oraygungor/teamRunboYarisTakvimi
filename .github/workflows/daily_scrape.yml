@@ -10,6 +10,7 @@ on:
         type: choice
         options:
           - research
+          - api_check
           - scrape
         default: research
       months:
@@ -50,6 +51,11 @@ jobs:
       - name: Team RunBo takvimini çek
         if: github.event_name == 'schedule' || inputs.mode == 'scrape'
         run: python scraper.py
+      - name: API ve web search bağlantı testi
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'api_check'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python research.py --api-check
       - name: GPT-6.2 Sol ile web araştırması
         if: github.event_name == 'workflow_dispatch' && inputs.mode == 'research'
         env:
@@ -58,11 +64,12 @@ jobs:
           SCOPE: ${{ inputs.scope }}
         run: python research.py --months "$MONTHS" --scope "$SCOPE"
       - name: JSON doğrulama ve değişiklik özeti
+        if: github.event_name == 'schedule' || inputs.mode != 'api_check'
         run: |
           python -m json.tool races.json >/dev/null
           git diff --stat
       - name: JSON önizlemesini sakla
-        if: github.event_name == 'workflow_dispatch' && inputs.dry_run
+        if: github.event_name == 'workflow_dispatch' && inputs.mode != 'api_check' && inputs.dry_run
         uses: actions/upload-artifact@v6
         with:
           name: calendar-preview
@@ -72,7 +79,7 @@ jobs:
           retention-days: 7
           if-no-files-found: error
       - name: Güncellemeleri yayınla
-        if: github.event_name == 'schedule' || !inputs.dry_run
+        if: github.event_name == 'schedule' || (inputs.mode != 'api_check' && !inputs.dry_run)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

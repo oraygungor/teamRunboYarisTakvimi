@@ -1,7 +1,7 @@
 """Manually research published race editions with GPT-6.2 Sol and hosted web search."""
 import argparse
-from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 import json
 import os
 import re
@@ -58,12 +58,58 @@ def unpack(response):
     if not isinstance(data, dict) or not isinstance(data.get("races"), list): raise ValueError("Yarış verisi JSON şemasına uymuyor")
     return data["races"], urls, len(calls)
 
-def request(prompt, api_key):
-    payload = {"model": MODEL, "instructions": SYSTEM, "input": prompt,
-               "tools": [{"type": "web_search"}], "tool_choice": "auto",
-               "include": ["web_search_call.action.sources"], "reasoning": {"effort": "medium"},
-               "max_output_tokens": 18000, "store": False}
+class APIRequestError(RuntimeError):
+    """Safe diagnostic: never includes the HTTP response message or API key."""
+
+
+# Billing/quota errors do not recover by retrying. Specific error.code takes
+# priority over the broader error.type, which can be insufficient_quota.
+QUOTA_CODES = {
+    "credit_balance_exhausted": "API kredi bakiyesi tükendi; Billing bölümünü kontrol edin.",
+    "organization_spend_limit_exceeded": "Organizasyon harcama limitine ulaşıldı.",
+    "project_spend_limit_exceeded": "Proje harcama limitine ulaşıldı.",
+    "api_key_spend_limit_exceeded": "API anahtarının harcama limitine ulaşıldı.",
+    "organization_usage_limit_exceeded": "Organizasyon kullanım limitine ulaşıldı.",
+    "insufficient_quota": "API kredisi veya kullanım kotası yetersiz; Billing ve Limits bölümlerini kontrol edin.",
+    "billing_hard_limit_reached": "API harcama limitine ulaşıldı.",
+}
+
+def error_token(value):
+    # The response's free-text message may contain secrets; only safe identifiers.
+    return value if isinstance(value, str) and re.fullmatch(r"[a-zA-Z0-9_.-]{1,80}", value) else "unknown"
+
+def api_error_fields(exc):
+    try:
+        body = json.loads(exc.read(65536))
+        error = body.get("error", {})
+        return error_token(error.get("code")), error_token(error.get("type"))
+    except (ValueError, TypeError, AttributeError, OSError):
+        return "unknown", "unknown"
+
+def retry_after_seconds(headers):
+    raw = headers.get("Retry-After") if headers else None
+    if not raw: return None
+    try:
+        return max(0.0, float(raw))
+    except (ValueError, TypeError):
+        try:
+            until = parsedate_to_datetime(raw)
+            if until.tzinfo is None: until = until.replace(tzinfo=timezone.utc)
+            return max(0.0, (until - datetime.now(timezone.utc)).total_seconds())
+        except (ValueError, TypeError, OverflowError):
+            return None
+
+def request(prompt, api_key, probe=False):
+    payload = {"model": MODEL, "instructions": (
+                   "This is a small connection test. Use web search, then return exactly the JSON object "
+                   '{"races": []}. Do not research a race calendar.' if probe else SYSTEM),
+               "input": prompt,
+               "tools": [{"type": "web_search"}], "tool_choice": "required" if probe else "auto",
+               "include": ["web_search_call.action.sources"],
+               "reasoning": {"effort": "low" if probe else "medium"},
+               "max_output_tokens": 2000 if probe else 18000, "store": False}
     for attempt in range(3):
+        wait = 10 * (2 ** attempt)
         try:
             req = Request("https://api.openai.com/v1/responses", data=json.dumps(payload).encode(),
                           headers={"Authorization": "Bearer " + api_key, "Content-Type": "application/json"}, method="POST")
@@ -72,11 +118,33 @@ def request(prompt, api_key):
             if data.get("status") != "completed": raise ValueError("Response tamamlanmadı: " + str(data.get("status")))
             return unpack(data)
         except HTTPError as exc:
-            if exc.code not in (408, 429, 500, 502, 503, 504) or attempt == 2:
-                raise RuntimeError(f"OpenAI API HTTP {exc.code}; secret, model erişimi ve kota ayarlarını kontrol edin.") from None
+            code, kind = api_error_fields(exc)
+            diagnostic = f"OpenAI API HTTP {exc.code} (code={code}, type={kind})"
+            if code in QUOTA_CODES or kind in QUOTA_CODES:
+                raise APIRequestError(f"{diagnostic}: {QUOTA_CODES.get(code) or QUOTA_CODES[kind]} Tekrar denenmedi.") from None
+            if exc.code == 401:
+                raise APIRequestError(f"{diagnostic}: OPENAI_API_KEY geçerli mi ve doğru projeye mi ait kontrol edin.") from None
+            if exc.code in (403, 404):
+                raise APIRequestError(f"{diagnostic}: projenin {MODEL} ve web search erişimini kontrol edin.") from None
+            retry_after = retry_after_seconds(exc.headers)
+            if exc.code == 429:
+                known_rate = code in ("rate_limit_exceeded", "slow_down") or kind in ("rate_limit_error", "requests", "tokens")
+                if not known_rate and retry_after is None:
+                    raise APIRequestError(f"{diagnostic}: 429 nedeni kesinleşmedi; Billing ve Limits bölümünü kontrol edin. Tekrar denenmedi.") from None
+                if attempt == 2:
+                    raise APIRequestError(f"{diagnostic}: istek/token hız limiti 3 denemede giderilemedi; Limits bölümünü kontrol edin.") from None
+                if retry_after is not None and retry_after > 120:
+                    raise APIRequestError(f"{diagnostic}: API {retry_after:.0f} sn bekleme istedi; daha sonra yeniden çalıştırın.") from None
+                wait = max(wait, retry_after or 0)
+                print(f"::warning::{diagnostic}: geçici hız limiti; {wait:.0f} sn bekleniyor ({attempt+1}/3).", flush=True)
+            elif exc.code not in (408, 500, 502, 503, 504) or attempt == 2:
+                raise APIRequestError(f"{diagnostic}: istek başarısız.") from None
+            else:
+                print(f"::warning::{diagnostic}: geçici API hatası; {wait:.0f} sn sonra tekrar.", flush=True)
         except (URLError, TimeoutError, ValueError) as exc:
-            if attempt == 2: raise RuntimeError(f"Araştırma yanıtı alınamadı: {type(exc).__name__}") from None
-        time.sleep(3 * (attempt+1))
+            if attempt == 2: raise APIRequestError(f"Araştırma yanıtı alınamadı: {type(exc).__name__}") from None
+            print(f"::warning::{type(exc).__name__}: {wait:.0f} sn sonra tekrar.", flush=True)
+        time.sleep(wait)
 
 def validate(candidate, urls, begin, end, existing):
     if not isinstance(candidate, dict): return None
@@ -127,10 +195,19 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--months", type=int, default=13)
     parser.add_argument("--scope", choices=["all","turkey","international"], default="all")
+    parser.add_argument("--api-check", action="store_true", help="Yalnız GPT ve web search erişimini küçük bir istekle test et; JSON değişmez.")
     args = parser.parse_args()
     if not 1 <= args.months <= 24: parser.error("months must be 1..24")
     key = os.getenv("OPENAI_API_KEY")
     if not key: sys.exit("OPENAI_API_KEY secret eksik. Settings → Secrets and variables → Actions kısmından ekleyin.")
+    if args.api_check:
+        print(f"API bağlantı testi: {MODEL} + web search (tek küçük istek; yayın yok).", flush=True)
+        try:
+            _, urls, calls = request("Use web search to find the official OpenAI web search documentation. Return the required JSON.", key, probe=True)
+        except APIRequestError as exc:
+            sys.exit(f"API testi başarısız: {exc}")
+        print(f"API testi başarılı: {MODEL}; {calls} web search çağrısı, {len(urls)} kaynak. races.json değişmedi.", flush=True)
+        return
     old = load()
     try:
         old = merge(old, scrape())
@@ -157,19 +234,19 @@ def main():
         unknown = [r for r in old if (r.get("country") == "Türkiye") == tr and not r.get("start_date")
                    and (not re.search(r"20\d{2}", r["date"]) or int(re.search(r"20\d{2}", r["date"]).group()) >= today.year)]
         if unknown: tasks.append((today, horizon, scope + " (undated existing editions; focus on the supplied events)", unknown))
-    rows, failures, rejected, calls = [], [], 0, 0
-    with ThreadPoolExecutor(max_workers=3) as pool:
-        futures = {pool.submit(job, *task, key): task for task in tasks}
-        for fut in as_completed(futures):
-            begin, _, scope, _ = futures[fut]
-            try:
-                accepted, reject, search_calls = fut.result()
-                rows.extend(accepted); rejected += reject; calls += search_calls
-            except Exception as e:
-                failures.append(f"{begin} ({scope}): {type(e).__name__}: {e}")
-                print(f"::error::{failures[-1]}", flush=True)
-    if failures:
-        sys.exit(f"{len(failures)}/{len(tasks)} araştırma grubu başarısız; yayın yapılmadı. Mevcut takvim korunuyor.")
+    rows, rejected, calls = [], 0, 0
+    # Serial execution is deliberate. The first actual batch doubles as the
+    # access test, and no further billable requests are made on fatal failures.
+    print(f"{len(tasks)} araştırma grubu; {MODEL}, sıralı çalışma (eşzamanlılık: 1).", flush=True)
+    for i, task in enumerate(tasks, 1):
+        begin, _, scope, _ = task
+        print(f"[{i}/{len(tasks)}] {begin} ({scope}) araştırılıyor...", flush=True)
+        try:
+            accepted, reject, search_calls = job(*task, key)
+            rows.extend(accepted); rejected += reject; calls += search_calls
+        except Exception as exc:
+            sys.exit(f"{i}. araştırma grubu başarısız: {type(exc).__name__}: {exc}\n"
+                     f"Kalan {len(tasks)-i} grup atlandı. Yayın yapılmadı; mevcut takvim korunuyor.")
     if not rows:
         sys.exit("Doğrulanabilir web sonucu bulunamadı; yayın yapılmadı.")
     result = merge(old, rows, researched=True)
