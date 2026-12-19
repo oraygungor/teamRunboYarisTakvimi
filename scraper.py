@@ -1,120 +1,274 @@
-import requests
-from bs4 import BeautifulSoup
+"""Loss-resistant Team RunBo importer and race normalization (stdlib only)."""
+from datetime import date, datetime, timezone
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit
+from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
+import argparse
+import hashlib
 import json
-import os
-from datetime import datetime
+import re
+import sys
+import time
+import unicodedata
 
-# Hedef URL
 URL = "https://teamrunbo.com/yaristakvimimiz/"
+FILE = Path("races.json")
+META = Path("calendar-meta.json")
+TYPES = {"Yol": "🛣️", "Patika": "🌳", "Bisiklet": "🚴", "Yüzme": "🏊", "Oryantiring": "🧭", "Triatlon": "🏊", "Diğer": "🏁"}
+TODAY = lambda: datetime.now(ZoneInfo("Europe/Istanbul")).date().isoformat()
+def clean(value):
+    return " ".join(str(value or "").split())
 
-def scrape_races():
-    print("Veriler çekiliyor...")
-    
-    # Siteye istek at (User-Agent ekleyerek tarayıcı gibi davranalım)
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
-    }
-    
+def norm(value):
+    value = clean(value).casefold().replace("ı", "i")
+    return re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode()).strip()
+
+def safe_url(value):
+    value = clean(value)
     try:
-        response = requests.get(URL, headers=headers)
-        response.raise_for_status()
-        response.encoding = 'utf-8' # Türkçe karakter sorunu olmaması için
-    except Exception as e:
-        print(f"Siteye erişilemedi: {e}")
-        return
+        u = urlsplit(value)
+        return value if u.scheme in ("https", "http") and u.hostname and not u.username and not u.password else ""
+    except ValueError:
+        return ""
 
-    soup = BeautifulSoup(response.text, "html.parser")
-    
-    # TablePress tablosunu bul
-    table = soup.find("table", {"id": "tablepress-1"})
-    
-    if not table:
-        print("Tablo bulunamadı!")
-        return
+def iso(y, m, d):
+    try:
+        return date(int(y), int(m), int(d)).isoformat()
+    except (ValueError, TypeError):
+        return None
 
-    races = []
-    
-    # Satırları gez (tbody içindeki tr'ler)
-    rows = table.find("tbody").find_all("tr")
-    
-    for row in rows:
-        cols = row.find_all("td")
-        
-        # Boş veya başlık satırıysa atla
-        if not cols or len(cols) < 6:
-            continue
-            
-        # Sadece "Ay" başlığı olan satırları atla (Örn: Ocak 2026)
-        # Genelde 1. sütununda bold tag içinde ay ismi olur
-        if "Ocak" in cols[0].text or "Şubat" in cols[0].text:
-             # Ancak bazen ay satırları veri içermez, kontrol edelim.
-             # Eğer 2. sütun boşsa büyük ihtimalle ay başlığıdır.
-             if not cols[1].text.strip():
-                 continue
-
-        # Verileri ayıkla
+def parse_dates(raw):
+    """Recognize exact dates/ranges, including cross-month and cross-year ranges.
+    A month-only date is NOT silently converted to a day."""
+    s = re.sub(r"\s+", "", clean(raw)).replace("–", "-").replace("—", "-")
+    s = re.sub(r"TBC\.?$", "", s, flags=re.I)
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", s):
         try:
-            # 1. Sütun: Tip / İkon
-            race_type_raw = cols[0].get_text(strip=True)
-            
-            # 2. Sütun: Yarış Adı ve Link
-            name_cell = cols[1]
-            race_name = name_cell.get_text(strip=True)
-            link_tag = name_cell.find("a")
-            race_link = link_tag["href"] if link_tag else "#"
-            
-            # 3. Sütun: Tarih
-            race_date = cols[2].get_text(strip=True)
-            
-            # 4. Sütun: Yer
-            race_location = cols[3].get_text(strip=True)
-            
-            # 5. Sütun: Mesafe
-            race_distance = cols[4].get_text(strip=True)
-            
-            # 6. Sütun: Notlar / Etiketler
-            notes_raw = cols[5].get_text(strip=True)
-            tags = []
-            if "TR" in notes_raw or "🇹🇷" in notes_raw: tags.append("TR")
-            if "UTMB" in notes_raw: tags.append("UTMB")
-            if "İPTAL" in notes_raw or "ERTELENDİ" in notes_raw: tags.append("İPTAL/ERTELEME")
-            if "YENİ" in notes_raw: tags.append("YENİ")
-            
-            # Kategoriyi ikon veya metinden tahmin et
-            category = "Diğer"
-            if "🌳" in race_type_raw or "Patika" in race_type_raw: category = "Patika"
-            elif "🛣" in race_type_raw or "Yol" in race_type_raw: category = "Yol"
-            elif "🏊" in race_type_raw: category = "Yüzme"
-            elif "🚵" in race_type_raw or "Bisiklet" in race_type_raw: category = "Bisiklet"
-            elif "🧭" in race_type_raw: category = "Oryantiring"
+            return date.fromisoformat(s).isoformat(), date.fromisoformat(s).isoformat()
+        except ValueError:
+            return None, None
+    match = re.fullmatch(r"(\d{1,2})(?:\.(\d{1,2})(?:\.(\d{4}))?)?-(\d{1,2})\.(\d{1,2})\.(\d{4})", s)
+    if match:
+        d1, m1, y1, d2, m2, y2 = match.groups()
+        m1 = m1 or m2
+        y1 = y1 or str(int(y2) - (int(m1) > int(m2)))
+        a, b = iso(y1, m1, d1), iso(y2, m2, d2)
+        return (a, b) if a and b and a <= b else (None, None)
+    match = re.fullmatch(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", s)
+    if match:
+        d, m, y = match.groups()
+        a = iso(y, m, d)
+        return a, a
+    return None, None
 
-            # Yarış nesnesini oluştur
-            race_data = {
-                "id": len(races) + 1,
-                "type": category,
-                "icon": race_type_raw, # Orijinal ikonu koru
-                "name": race_name,
-                "date": race_date,
-                "location": race_location,
-                "distance": race_distance,
-                "link": race_link,
-                "tags": tags,
-                "notes": notes_raw
-            }
-            
-            # Boş isimli satırları ekleme
-            if race_name:
-                races.append(race_data)
+def status_for(raw, notes="", struck=False):
+    s = norm(raw + " " + notes)
+    if "iptal" in s:
+        return "cancelled"
+    if re.search(r"\bertelen(?:di|en|mis)\b", s):
+        return "postponed"
+    if struck:
+        return "cancelled_or_postponed"
+    if "tbc" in norm(raw).split() or not parse_dates(raw)[0] or re.search(r"tarihi? (?:belli degil|konfirme degil)", s):
+        return "tentative"
+    return "listed"
 
-        except Exception as e:
-            print(f"Satır işlenirken hata: {e}")
+def type_for(icon, name=""):
+    s = norm(icon + " " + name)
+    if "triatlon" in s or "triathlon" in s or "ironman" in s or "aquathlon" in s: return "Triatlon"
+    if any(x in icon for x in ("🌳", "🌋", "⛰", "🎢", "🌲")) or "patika" in s or "trail" in s: return "Patika"
+    if "🛣" in icon or "yol" in norm(icon): return "Yol"
+    if "🏊" in icon or "yuzme" in norm(icon): return "Yüzme"
+    if any(x in icon for x in ("🚵", "🚴")) or "bisiklet" in norm(icon): return "Bisiklet"
+    if "🧭" in icon or "oryantiring" in norm(icon): return "Oryantiring"
+    return "Diğer"
+
+def normalize(r):
+    r = dict(r)
+    for k in ("name", "date", "location", "distance", "notes", "icon"):
+        r[k] = clean(r.get(k))
+    r["link"] = safe_url(r.get("link"))
+    a, b = parse_dates(r["date"])
+    r["start_date"], r["end_date"] = a, b
+    r["status"] = r.get("status") or status_for(r["date"], r["notes"])
+    if not a and r["status"] in ("listed", "confirmed"): r["status"] = "tentative"
+    r["type"] = r.get("type") if r.get("type") in TYPES else type_for(r["icon"], r["name"])
+    if r["type"] == "Diğer":
+        r["type"] = type_for(r["icon"], r["name"])
+    tags = [t for t in (r.get("tags") or []) if isinstance(t, str) and t != "TR"]
+    notes = r["notes"]
+    # Old scraper matched substrings like WMTRC as TR; only use an actual flag/token.
+    if r.get("country") == "Türkiye" or "🇹🇷" in notes or re.search(r"(?<!\w)TR(?!\w)", notes):
+        tags.insert(0, "TR")
+        r["country"] = "Türkiye"
+    else:
+        r["country"] = clean(r.get("country")) or "Diğer"
+    r["tags"] = list(dict.fromkeys(tags))
+    r["sources"] = list(dict.fromkeys(u for u in (safe_url(v) for v in r.get("sources", [URL])) if u))
+    r["source_kind"] = r.get("source_kind", "teamrunbo")
+    if not r.get("id"):
+        r["id"] = "race-" + hashlib.sha256("|".join(identity(r)).encode()).hexdigest()[:16]
+    return r
+
+def identity(r):
+    return norm(r["name"]), r.get("start_date") or norm(r["date"]), norm(r["location"])
+
+def load():
+    data = json.loads(FILE.read_text(encoding="utf-8"))
+    if not isinstance(data, list) or not data:
+        raise ValueError("races.json boş veya geçersiz; mevcut dosya korunuyor")
+    return [normalize(r) for r in data if clean(r.get("name")) and (clean(r.get("date")) or clean(r.get("location")))]
+
+def merge(old, incoming, researched=False):
+    """Update same identity; keep historical/missing rows and preserve AI-verified fields."""
+    result = {identity(r): r for r in old}
+    for r in incoming:
+        r = normalize(r)
+        key = identity(r)
+        matches = [k for k, v in result.items() if researched and r.get("existing_id") is not None
+                   and str(v["id"]) == str(r["existing_id"])]
+        if len(matches) == 1:
+            existing = result[matches[0]]
+            # ID is only a hint: the model must preserve the identity name of supplied records.
+            if norm(existing["name"]) != norm(r["name"]):
+                matches = []
+        # A source may change date or city spelling. Avoid adding a stale duplicate
+        # of an independently researched event when the name/location/year agree.
+        if not matches and key not in result and r.get("start_date"):
+            near = [k for k, v in result.items() if norm(v["name"]) == norm(r["name"])
+                    and v.get("start_date", "") and v["start_date"][:4] == r["start_date"][:4]
+                    and norm(v["location"]) == norm(r["location"])
+                    and (v.get("source_kind") == "web" or researched)
+                    and (v.get("link") == r.get("link") or v["start_date"] == r["start_date"]
+                         or r["start_date"] in v.get("previous_start_dates", []))]
+            if len(near) == 1: matches = near
+        previous_key = matches[0] if matches else key
+        prev = result.get(previous_key)
+        if prev and not researched and prev.get("source_kind") == "web":
+            prev["sources"] = list(dict.fromkeys(prev["sources"] + r["sources"]))
             continue
+        if prev:
+            r["id"] = prev["id"]
+            previous_dates = [*prev.get("previous_start_dates", []), *r.get("previous_start_dates", [])]
+            if prev.get("start_date") and prev["start_date"] != r.get("start_date"):
+                previous_dates.append(prev["start_date"])
+            if previous_dates: r["previous_start_dates"] = list(dict.fromkeys(previous_dates))
+            r["sources"] = list(dict.fromkeys(r["sources"] + prev["sources"]))
+            r["tags"] = list(dict.fromkeys(r["tags"] + prev["tags"]))
+            if r.get("country") == "Diğer" and prev.get("country"): r["country"] = prev["country"]
+            if not r["distance"]: r["distance"] = prev["distance"]
+            if not r["notes"]: r["notes"] = prev["notes"]
+            if not r["link"]: r["link"] = prev["link"]
+            result.pop(previous_key, None)
+        r.pop("existing_id", None)
+        result[key] = r
+    rows = sorted(result.values(), key=lambda r: (r.get("start_date") or "9999", norm(r["name"]), norm(r["location"])))
+    ids = set()
+    for r in rows:
+        if str(r["id"]) in ids:
+            r["id"] = "race-" + hashlib.sha256("|".join(identity(r)).encode()).hexdigest()[:20]
+        ids.add(str(r["id"]))
+    return rows
 
-    # JSON dosyasına kaydet
-    with open("races.json", "w", encoding="utf-8") as f:
-        json.dump(races, f, ensure_ascii=False, indent=2)
-    
-    print(f"Toplam {len(races)} yarış başarıyla kaydedildi: races.json")
+class Tables(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.tables = []
+        self.table = self.row = self.cell = None
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "table" and self.table is None:
+            self.table = {"id": attrs.get("id", ""), "rows": []}
+        elif tag == "tr" and self.table is not None:
+            self.row = []
+        elif tag in ("td", "th") and self.row is not None:
+            self.cell = {"text": "", "links": [], "struck": False, "header": tag == "th"}
+        elif self.cell is not None:
+            if tag == "a" and attrs.get("href"):
+                self.cell["links"].append(attrs["href"])
+            if tag in ("del", "s", "strike") or "line-through" in attrs.get("style", ""):
+                self.cell["struck"] = True
+            if tag in ("br", "p", "div"):
+                self.cell["text"] += " "
+    def handle_data(self, data):
+        if self.cell is not None:
+            self.cell["text"] += data
+    def handle_endtag(self, tag):
+        if tag in ("td", "th") and self.cell is not None and self.row is not None:
+            self.cell["text"] = clean(self.cell["text"])
+            self.row.append(self.cell)
+            self.cell = None
+        elif tag == "tr" and self.row is not None and self.table is not None:
+            self.table["rows"].append(self.row)
+            self.row = None
+        elif tag == "table" and self.table is not None:
+            self.tables.append(self.table)
+            self.table = self.row = self.cell = None
+
+def parse_html(html):
+    parser = Tables()
+    parser.feed(html)
+    rows = []
+    for table in parser.tables:
+        sample = table["rows"][:8]
+        headers = " ".join(norm(c["text"]) for row in sample for c in row if c["header"] or row is sample[0])
+        if "yaris adi" not in headers or "tarih" not in headers:
+            if table["id"] != "tablepress-1":
+                continue
+        for row in table["rows"]:
+            if len(row) < 6 or any(c["header"] for c in row[:6]):
+                continue
+            icon, name, raw, location, distance, notes = [c["text"] for c in row[:6]]
+            if not name or not location or not raw or norm(name) == "yaris adi":
+                continue
+            if not parse_dates(raw)[0] and not re.search(r"\b(?:tbc|belli degil|konfirme|planlaniyor)\b", norm(raw)):
+                continue
+            tags = [t for t in ("UTMB", "ITRA", "YENİ") if t in notes]
+            links = [safe_url(urljoin(URL, x)) for x in row[1]["links"] if not x.startswith("#")]
+            rows.append(normalize({"name": name, "date": raw, "location": location, "distance": distance,
+                       "notes": notes, "icon": icon, "type": type_for(icon, name), "link": next((u for u in links if u), ""),
+                       "tags": tags, "status": status_for(raw, notes, any(c["struck"] for c in row[:4])),
+                       "sources": [URL], "source_kind": "teamrunbo"}))
+    if len(rows) < 20:
+        raise ValueError(f"Takvim tablosu bulunamadı veya beklenmedik derecede az satır: {len(rows)}. Dosya değiştirilmiyor.")
+    return rows
+
+def scrape():
+    for attempt in range(3):
+        try:
+            request = Request(URL, headers={"User-Agent": "Mozilla/5.0 (compatible; TeamRunBoCalendar/2.0)", "Accept": "text/html"})
+            with urlopen(request, timeout=40) as response:
+                html = response.read(12_000_000).decode("utf-8", errors="replace")
+            return parse_html(html)
+        except Exception as exc:
+            print(f"Scrape denemesi {attempt+1}/3: {type(exc).__name__}: {exc}", file=sys.stderr)
+            if attempt < 2: time.sleep(2 ** attempt)
+    raise RuntimeError("Team RunBo kaynağı okunamadı; mevcut takvim korunuyor.")
+
+def write(rows, method, details):
+    if not rows or len({str(r["id"]) for r in rows}) != len(rows):
+        raise ValueError("Geçersiz veri; kayıt iptal edildi")
+    for path, data in [(FILE, rows), (META, {"updated_at": datetime.now(timezone.utc).isoformat(), "method": method,
+                                                       "records": len(rows), **details})]:
+        tmp = path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        tmp.replace(path)
+    print(f"{method}: {len(rows)} kayıt. {details}")
+    import os
+    if os.getenv("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write(f"### Yarış takvimi · {method}\n\nToplam: {len(rows)}\n\n" + "\n".join(f"- {k}: {v}" for k, v in details.items()) + "\n")
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--normalize", action="store_true", help="Yalnız eski kayıtları normalize eder; internet kullanmaz")
+    args = parser.parse_args()
+    old = load()
+    new = [] if args.normalize else scrape()
+    rows = merge(old, new)
+    write(rows, "normalization" if args.normalize else "teamrunbo", {"previous": len(old), "source_rows": len(new)})
 
 if __name__ == "__main__":
-    scrape_races()
+    main()
