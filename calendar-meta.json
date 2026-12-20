@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-19T11:56:03.605Z",
-  "method": "direct_chatgpt_web_review",
+  "updated_at": "2026-12-20T04:09:49.216701+00:00",
+  "method": "teamrunbo",
   "records": 1306,
-  "previous": 1300,
-  "live_source_rows": 986,
-  "web_reviewed": 280,
-  "net_new": 6,
-  "note": "Manual ChatGPT research of all existing upcoming entries. 'confirmed' means published date supported by a source, not a guarantee of other fields or unchanging dates. Unconfirmed rows retained; see research-audit.json.",
-  "existing_upcoming_reviewed": 394,
-  "original_unique_links_attempted": 366,
-  "name_searches_attempted": 218,
-  "existing_dates_confirmed": 274,
-  "newly_confirmed_existing": 261,
-  "existing_not_confirmed_this_pass": 120,
-  "new_races": 6,
-  "date_changes": 25,
-  "distance_changes": 11,
-  "registration_field_changes": 13,
-  "upcoming_confirmed": 280,
-  "upcoming": 400
+  "previous": 1306,
+  "source_rows": 986
 }
