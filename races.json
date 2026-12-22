@@ -19792,6 +19792,28 @@
     "id": "race-395bf739ac9f4a1e"
   },
   {
+    "name": "İTÜ Gece – O",
+    "date": "24.12.2026",
+    "location": "İstanbul, İTÜ Ayazağa Kampüsü",
+    "distance": "Skor O",
+    "notes": "🇹🇷 √ Yarış değildir.",
+    "icon": "🧭",
+    "type": "Oryantiring",
+    "link": "https://www.instagram.com/p/DhDjNhtIxCr/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-24",
+    "country": "Türkiye",
+    "id": "race-bac7525b91a94f1b"
+  },
+  {
     "name": "Antalya Ultra",
     "date": "26-27.12.2026",
     "location": "Antalya, Konyaaltı",
@@ -20991,12 +21013,12 @@
   {
     "name": "Forest Run",
     "date": "28.02.2027",
-    "location": "Mersin",
-    "distance": "TBC",
+    "location": "Mersin, Mezitli",
+    "distance": "10K, 20K",
     "notes": "🇹🇷 (YENİ 🎈)",
     "icon": "🌳",
     "type": "Patika",
-    "link": "https://www.zoneproject.co/",
+    "link": "https://apphurra.com/etkinlik/forest-run-mersin",
     "tags": [
       "TR",
       "YENİ"
@@ -21009,7 +21031,14 @@
     "start_date": "2027-02-28",
     "end_date": "2027-02-28",
     "country": "Türkiye",
-    "id": "race-1f9133702554dd71"
+    "id": "race-1f9133702554dd71",
+    "source_identities": [
+      [
+        "forest run",
+        "2027-02-28",
+        "mersin"
+      ]
+    ]
   },
   {
     "id": 115,
@@ -23334,6 +23363,29 @@
     ]
   },
   {
+    "name": "Night Challenge #Kemeraltı",
+    "date": "23.04.2027",
+    "location": "İzmir, Kemeraltı",
+    "distance": "5K",
+    "notes": "🇹🇷 (YENİ 🎈)",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://apphurra.com/etkinlik/night-challenge-kemeralti",
+    "tags": [
+      "TR",
+      "YENİ"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-04-23",
+    "end_date": "2027-04-23",
+    "country": "Türkiye",
+    "id": "race-9b8c61e3f90ad6bf"
+  },
+  {
     "name": "Evia Ultra Trail (EVUT)",
     "date": "24.04.2027",
     "location": "Yunanistan, Kymi Adası",
@@ -24050,6 +24102,26 @@
     "country": "Diğer",
     "id": 183,
     "verified_at": "2026-12-19"
+  },
+  {
+    "name": "Innsbruck Alpine TrailRun Festival",
+    "date": "05-08.05.2027",
+    "location": "Avusturya",
+    "distance": "7KVK, 15K, 25K, 35K, 42K, 65K, 85K, 110K",
+    "notes": "*WTM* ♥ √",
+    "icon": "🌳",
+    "type": "Patika",
+    "link": "https://www.innsbruckalpine.at/",
+    "tags": [],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-05-05",
+    "end_date": "2027-05-08",
+    "country": "Diğer",
+    "id": "race-cf215429a2eec130"
   },
   {
     "id": 184,
@@ -24878,6 +24950,26 @@
     "id": 199
   },
   {
+    "name": "Rhodo Rock",
+    "date": "22-23.05.2027",
+    "location": "Bulgaristan, Momchilgrad",
+    "distance": "9K, 21K, 42K, 60K, 88K",
+    "notes": "",
+    "icon": "🌳",
+    "type": "Patika",
+    "link": "https://www.rhodo-rock.com/en",
+    "tags": [],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-05-22",
+    "end_date": "2027-05-23",
+    "country": "Diğer",
+    "id": "race-ac0dc5607d44e4e4"
+  },
+  {
     "name": "Run Caretta Run",
     "date": "22-23.05.2027",
     "location": "Muğla, Dalyan",
@@ -25686,6 +25778,26 @@
     "verified_at": "2026-12-19"
   },
   {
+    "name": "South Downs Way 100",
+    "date": "12.06.2027",
+    "location": "İngiltere",
+    "distance": "100M",
+    "notes": "*WTM*",
+    "icon": "🌳",
+    "type": "Patika",
+    "link": "https://www.centurionrunning.com/races/south-downs-way-100-2027",
+    "tags": [],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-06-12",
+    "end_date": "2027-06-12",
+    "country": "Diğer",
+    "id": "race-d4b988b2e24f4eeb"
+  },
+  {
     "name": "Ledro Sky",
     "date": "13.06.2027",
     "location": "İtalya",
@@ -26180,6 +26292,26 @@
     "id": "race-8adc4bcca4e942ce"
   },
   {
+    "name": "Quebec Mega Trail",
+    "date": "01-04.07.2027",
+    "location": "Kanada",
+    "distance": "18K, 25K, 32K, 50K, 80K, 135K",
+    "notes": "*WTM*",
+    "icon": "🌳",
+    "type": "Patika",
+    "link": "https://ultratrailcanada.com/en/",
+    "tags": [],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-07-01",
+    "end_date": "2027-07-04",
+    "country": "Diğer",
+    "id": "race-5658eb79be30811f"
+  },
+  {
     "name": "Stubai Ultra Trail by UTMB",
     "date": "02-03.07.2027",
     "location": "Avusturya",
@@ -26408,6 +26540,26 @@
     "end_date": "2027-07-10",
     "country": "Türkiye",
     "id": 226
+  },
+  {
+    "name": "ULTRA-TRAIL CHONGLI",
+    "date": "10-12.07.2027",
+    "location": "Çin",
+    "distance": "10K, 28K, 53K, 73K, 100K, 168K",
+    "notes": "*WTM*",
+    "icon": "🌳",
+    "type": "Patika",
+    "link": "https://chongli168ultratrail.com/",
+    "tags": [],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-07-10",
+    "end_date": "2027-07-12",
+    "country": "Diğer",
+    "id": "race-22b70284f6351e48"
   },
   {
     "id": 229,
@@ -27682,7 +27834,7 @@
     "verified_at": "2026-12-19"
   },
   {
-    "name": "Transalpine Run",
+    "name": "Trans Alpine Run",
     "date": "18-24.09.2027",
     "location": "İsviçre",
     "distance": "7 etaplı 250K (Team, Solo, Run2)",
@@ -27699,7 +27851,18 @@
     "start_date": "2027-09-18",
     "end_date": "2027-09-24",
     "country": "Diğer",
-    "id": "race-f5626e8fb653d36f"
+    "id": "race-f5626e8fb653d36f",
+    "source_identities": [
+      [
+        "transalpine run",
+        "2027-09-18",
+        "isvicre"
+      ]
+    ],
+    "aliases": [
+      "Transalpine Run",
+      "Trans Alpine Run"
+    ]
   },
   {
     "name": "Ayvalık Yarı Maratonu",
@@ -28730,6 +28893,26 @@
     "id": "race-01dd850b447d6b63",
     "verified_at": "2026-12-19",
     "registration_status": "not_open"
+  },
+  {
+    "name": "RMB Ultra Trail Cape Town",
+    "date": "19-21.11.2027",
+    "location": "Güney Afrika",
+    "distance": "16K, 23K, 35K, 55K, 100K, 100M",
+    "notes": "*WTM* ♥",
+    "icon": "🌳",
+    "type": "Patika",
+    "link": "https://www.ultratrailcapetown.com/",
+    "tags": [],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-11-19",
+    "end_date": "2027-11-21",
+    "country": "Diğer",
+    "id": "race-ba7d65fde83013a4"
   },
   {
     "name": "Çatalkaya Ultra Trail",
