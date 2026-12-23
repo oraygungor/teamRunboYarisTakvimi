@@ -21403,6 +21403,26 @@
     ]
   },
   {
+    "name": "Mytilene Half Marathon of Love",
+    "date": "13-14.03.2027",
+    "location": "Yunanistan, Midilli Adası",
+    "distance": "5K, 10K, 21K",
+    "notes": "",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://aegeanevents.gr/",
+    "tags": [],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-03-13",
+    "end_date": "2027-03-14",
+    "country": "Diğer",
+    "id": "race-9c1c834b9fe7c4b7"
+  },
+  {
     "name": "Lidya Kral Yolu Koşusu",
     "date": "14.03.2027",
     "location": "Manisa, Salihli",
@@ -23878,6 +23898,28 @@
     "end_date": "2027-05-02",
     "country": "Türkiye",
     "id": "race-3cfc1d8a0610f309"
+  },
+  {
+    "name": "Konya Yarı Maratonu",
+    "date": "02.05.2027 TBC",
+    "location": "Konya",
+    "distance": "5K, 10K, 21K",
+    "notes": "🇹🇷",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://www.konyayarimaraton.com/",
+    "tags": [
+      "TR"
+    ],
+    "status": "tentative",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-05-02",
+    "end_date": "2027-05-02",
+    "country": "Türkiye",
+    "id": "race-f1749e8f33202545"
   },
   {
     "name": "Kremna Sky Run",
