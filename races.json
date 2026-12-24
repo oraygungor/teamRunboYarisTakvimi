@@ -19889,14 +19889,14 @@
     "date": "27.12.2026",
     "location": "Osmaniye",
     "distance": "3K Halk Koşusu, 10K, 21K, Çocuk, Özel bireyler Koşusu, Baby Run",
-    "notes": "🇹🇷",
+    "notes": "🇹🇷 İPTAL!",
     "icon": "🛣",
     "type": "Yol",
     "link": "https://taf.org.tr/osmaniye-yari-maratonu-21k-10k-3k-halk-kosusu/",
     "tags": [
       "TR"
     ],
-    "status": "cancelled_or_postponed",
+    "status": "cancelled",
     "sources": [
       "https://teamrunbo.com/yaristakvimimiz/"
     ],
@@ -20260,14 +20260,14 @@
     "date": "22-24.01.2027",
     "location": "Muğla, Dalyan, Akyaka",
     "distance": "Middle, Sprint, Sprint Relay",
-    "notes": "🇹🇷 √",
+    "notes": "🇹🇷 İPTAL!",
     "icon": "🧭",
     "type": "Oryantiring",
     "link": "https://www.mco2027.tr/",
     "tags": [
       "TR"
     ],
-    "status": "listed",
+    "status": "cancelled",
     "sources": [
       "https://teamrunbo.com/yaristakvimimiz/"
     ],
@@ -23857,7 +23857,7 @@
   {
     "name": "Fast5 Bebek 10K",
     "date": "02.05.2027",
-    "location": "İstanbul",
+    "location": "İstanbul, Bebek",
     "distance": "5K, 10K",
     "notes": "🇹🇷",
     "icon": "🛣",
@@ -23874,7 +23874,14 @@
     "start_date": "2027-05-02",
     "end_date": "2027-05-02",
     "country": "Türkiye",
-    "id": "race-3feec681386cf2e0"
+    "id": "race-3feec681386cf2e0",
+    "source_identities": [
+      [
+        "fast5 bebek 10k",
+        "2027-05-02",
+        "istanbul"
+      ]
+    ]
   },
   {
     "name": "Fenerbahçe 120. Yıl Koşusu",
@@ -25056,6 +25063,29 @@
     "country": "Diğer",
     "id": "race-b59319faf50d722b",
     "verified_at": "2026-12-19"
+  },
+  {
+    "name": "Fast5 Karşıyaka 10K",
+    "date": "23.05.2027",
+    "location": "İzmir, Karşıyaka",
+    "distance": "5K, 10K",
+    "notes": "🇹🇷 (YENİ 🎈)",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://runawayzone.com/etkinlik-detay/102-fast5-karsiyaka-10k-2027",
+    "tags": [
+      "TR",
+      "YENİ"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-05-23",
+    "end_date": "2027-05-23",
+    "country": "Türkiye",
+    "id": "race-2b421db97424dfda"
   },
   {
     "id": 200,
@@ -27461,6 +27491,38 @@
     ]
   },
   {
+    "name": "Edirne Yarı Maratonu",
+    "date": "29.08.2027",
+    "location": "Edirne",
+    "distance": "5K, 10K, 21K",
+    "notes": "🇹🇷",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://edirnemaratonu.org.tr/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-08-29",
+    "end_date": "2027-08-29",
+    "country": "Türkiye",
+    "id": 251,
+    "source_identities": [
+      [
+        "edirne yari maratonu",
+        "2027-09-05",
+        "edirne"
+      ]
+    ],
+    "previous_start_dates": [
+      "2027-09-05"
+    ]
+  },
+  {
     "name": "Ötztaler Radmarathon",
     "date": "29.08.2027",
     "location": "Avusturya",
@@ -27635,28 +27697,6 @@
     "country": "Türkiye",
     "id": "race-ecefb68de9ccea34",
     "verified_at": "2026-12-19"
-  },
-  {
-    "name": "Edirne Yarı Maratonu",
-    "date": "05.09.2027",
-    "location": "Edirne",
-    "distance": "5K, 10K, 21K",
-    "notes": "🇹🇷",
-    "icon": "🛣",
-    "type": "Yol",
-    "link": "https://edirnemaratonu.org.tr/",
-    "tags": [
-      "TR"
-    ],
-    "status": "listed",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo",
-    "start_date": "2027-09-05",
-    "end_date": "2027-09-05",
-    "country": "Türkiye",
-    "id": 251
   },
   {
     "name": "9 Eylül İzmir Yarı Maratonu",
@@ -29024,6 +29064,26 @@
     "country": "Diğer",
     "id": "race-9d8735153ecf2f98",
     "verified_at": "2026-12-19"
+  },
+  {
+    "name": "Prosecco Running Festival",
+    "date": "04-05.12.2027",
+    "location": "İtalya, Vidor",
+    "distance": "10K, 21K, 42K, 51K",
+    "notes": "",
+    "icon": "🌳",
+    "type": "Patika",
+    "link": "https://www.prosecco.run/en/",
+    "tags": [],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-12-04",
+    "end_date": "2027-12-05",
+    "country": "Diğer",
+    "id": "race-da3ca8d9cf2d10cf"
   },
   {
     "id": 270,
