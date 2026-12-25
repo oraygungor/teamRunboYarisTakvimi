@@ -25826,6 +25826,28 @@
     "verified_at": "2026-12-19"
   },
   {
+    "name": "Gölpazarı Ultra Trail",
+    "date": "12.06.2027",
+    "location": "Bilecik",
+    "distance": "8K, 16K, 30K, 80K",
+    "notes": "🇹🇷",
+    "icon": "🌳",
+    "type": "Patika",
+    "link": "https://www.instagram.com/golpazariultratrail/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-06-12",
+    "end_date": "2027-06-12",
+    "country": "Türkiye",
+    "id": "race-2826d846546bed55"
+  },
+  {
     "name": "Sapanca Ultra Marathon",
     "date": "12-13.06.2027",
     "location": "Sakarya, Sapanca Tepe",
