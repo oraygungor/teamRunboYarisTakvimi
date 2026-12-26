@@ -20313,7 +20313,7 @@
   {
     "name": "TOŞ 3. Kademe Yarışları",
     "date": "23-24.01.2027",
-    "location": "Muğla",
+    "location": "Muğla, Menteşe",
     "distance": "Orta Mesafe, Sürat",
     "notes": "🇹🇷 √",
     "icon": "🧭",
@@ -20330,7 +20330,14 @@
     "start_date": "2027-01-23",
     "end_date": "2027-01-24",
     "country": "Türkiye",
-    "id": "race-04507e5c060c1917"
+    "id": "race-04507e5c060c1917",
+    "source_identities": [
+      [
+        "tos 3 kademe yarislari",
+        "2027-01-23",
+        "mugla"
+      ]
+    ]
   },
   {
     "id": 96,
@@ -20722,6 +20729,29 @@
     ],
     "source_kind": "web",
     "verified_at": "2026-12-19"
+  },
+  {
+    "name": "Avcılar Couple Run",
+    "date": "14.02.2027",
+    "location": "İstanbul, Avcılar",
+    "distance": "8K",
+    "notes": "🇹🇷 (YENİ 🎈)",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://www.couplerun.com.tr/",
+    "tags": [
+      "TR",
+      "YENİ"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-02-14",
+    "end_date": "2027-02-14",
+    "country": "Türkiye",
+    "id": "race-196579b419dbb7ae"
   },
   {
     "id": 106,
@@ -29041,6 +29071,28 @@
     "id": "race-af8261e67aeb060e"
   },
   {
+    "name": "Gazi Yarı Maratonu",
+    "date": "21.11.2027",
+    "location": "Gaziantep",
+    "distance": "10K, 21K",
+    "notes": "🇹🇷",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://gaziyarimaratonu.gaziantep.bel.tr/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-11-21",
+    "end_date": "2027-11-21",
+    "country": "Türkiye",
+    "id": "race-bf4d2957f0a69163"
+  },
+  {
     "id": 269,
     "type": "Patika",
     "icon": "🌳🚵‍♂️🧭🚣",
@@ -29224,6 +29276,29 @@
     "end_date": "2027-12-31",
     "country": "Türkiye",
     "id": 272
+  },
+  {
+    "name": "Samson Dağı Ultra Maratonu",
+    "date": "09.2027 TBC",
+    "location": "Aydın, Söke",
+    "distance": "TBC",
+    "notes": "🇹🇷 (YENİ 🎈)",
+    "icon": "🌳",
+    "type": "Patika",
+    "link": "https://www.instagram.com/bravorun/",
+    "tags": [
+      "TR",
+      "YENİ"
+    ],
+    "status": "tentative",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": null,
+    "end_date": null,
+    "country": "Türkiye",
+    "id": "race-0bc0f0e75f64d17e"
   },
   {
     "name": "Sandıma Ultra Trail",
