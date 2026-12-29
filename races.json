@@ -23460,8 +23460,8 @@
   {
     "name": "Istanbul 5 days -Adalar",
     "date": "24-25.04.2027",
-    "location": "İstanbul",
-    "distance": "Sprint",
+    "location": "İstanbul, Heybeliada, Büyükada",
+    "distance": "Sprint, Sprint",
     "notes": "🇹🇷",
     "icon": "🧭",
     "type": "Oryantiring",
@@ -23477,7 +23477,14 @@
     "start_date": "2027-04-24",
     "end_date": "2027-04-25",
     "country": "Türkiye",
-    "id": 171
+    "id": 171,
+    "source_identities": [
+      [
+        "istanbul 5 days adalar",
+        "2027-04-24",
+        "istanbul"
+      ]
+    ]
   },
   {
     "id": 170,
@@ -23938,7 +23945,7 @@
   },
   {
     "name": "Konya Yarı Maratonu",
-    "date": "02.05.2027 TBC",
+    "date": "02.05.2027",
     "location": "Konya",
     "distance": "5K, 10K, 21K",
     "notes": "🇹🇷",
@@ -23948,7 +23955,7 @@
     "tags": [
       "TR"
     ],
-    "status": "tentative",
+    "status": "listed",
     "sources": [
       "https://teamrunbo.com/yaristakvimimiz/"
     ],
