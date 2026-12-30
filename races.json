@@ -20418,6 +20418,28 @@
     "registration_url": "https://heliz.life/event/kas-ultra-trail-2027"
   },
   {
+    "name": "Bakırköy 10K – Kış Koşusu",
+    "date": "31.01.2027",
+    "location": "İstanbul, Bakırköy, Yeşilköy Marina",
+    "distance": "10K, Çocuk Koşusu",
+    "notes": "🇹🇷",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://www.bakirkoy10k.com/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-01-31",
+    "end_date": "2027-01-31",
+    "country": "Türkiye",
+    "id": "race-feb168fed0d39669"
+  },
+  {
     "id": 98,
     "type": "Patika",
     "icon": "🌳",
@@ -23969,11 +23991,11 @@
     "name": "Kremna Sky Run",
     "date": "02.05.2027",
     "location": "Burdur, Bucak",
-    "distance": "5K, 10K, 20K",
+    "distance": "7K, 14K, 30K",
     "notes": "🇹🇷",
     "icon": "🌋",
     "type": "Patika",
-    "link": "https://www.instagram.com/kremnaskyrun/",
+    "link": "https://kremnaskyrun.com/",
     "tags": [
       "TR"
     ],
@@ -25617,7 +25639,14 @@
     "end_date": "2027-06-05",
     "country": "Türkiye",
     "id": "race-2060f4b2c61f4d21",
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "endurance run",
+        "2027-06-05",
+        "izmir cigli sasali kent ormani"
+      ]
+    ]
   },
   {
     "name": "Gökçeada Ultra Trail",
@@ -25870,7 +25899,7 @@
     "notes": "🇹🇷",
     "icon": "🌳",
     "type": "Patika",
-    "link": "https://www.instagram.com/golpazariultratrail/",
+    "link": "https://golpazariultratrail.com.tr/",
     "tags": [
       "TR"
     ],
@@ -26171,6 +26200,29 @@
     "id": "race-a3b81395adc3d3cc",
     "verified_at": "2026-12-19",
     "registration_deadline": "2027-06-12"
+  },
+  {
+    "name": "Ankara En Uzun Gündüz Koşusu",
+    "date": "20.06.2027",
+    "location": "Ankara, Eymir",
+    "distance": "10K",
+    "notes": "🇹🇷 (YENİ 🎈)",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://www.hermesentry.com/en/r/1-ankara-en-uzun-gunduz-kosusu/",
+    "tags": [
+      "TR",
+      "YENİ"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-06-20",
+    "end_date": "2027-06-20",
+    "country": "Türkiye",
+    "id": "race-847e778e9f024f4b"
   },
   {
     "id": 218,
@@ -29238,6 +29290,28 @@
     "end_date": "2027-12-23",
     "country": "Türkiye",
     "id": "race-5e1a9dbd581ce208"
+  },
+  {
+    "name": "Antalya Ultra",
+    "date": "25-26.12.2027",
+    "location": "Antalya, Konyaaltı",
+    "distance": "5K, 12K, 22K, 33K, 57K, Çocuk Koşusu",
+    "notes": "🇹🇷 RR2025*",
+    "icon": "🌳",
+    "type": "Patika",
+    "link": "http://www.antalyaultra.org/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-12-25",
+    "end_date": "2027-12-26",
+    "country": "Türkiye",
+    "id": "race-1343eba57878753e"
   },
   {
     "name": "Büyük Atatürk Koşusu",
