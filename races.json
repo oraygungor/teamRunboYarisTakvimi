@@ -21594,6 +21594,28 @@
     "verified_at": "2026-12-19"
   },
   {
+    "name": "Duatlon Türkiye Kupası",
+    "date": "19-21.03.2027",
+    "location": "TBC",
+    "distance": "",
+    "notes": "🇹🇷",
+    "icon": "🚵‍♂️🛣",
+    "type": "Yol",
+    "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-03-19",
+    "end_date": "2027-03-21",
+    "country": "Türkiye",
+    "id": "race-b6e0aaaebf3f275a"
+  },
+  {
     "name": "İznik Ultra Maratonu",
     "date": "19-21.03.2027",
     "location": "Bursa, İznik",
@@ -22625,6 +22647,28 @@
     "id": "race-fd7a9185b27212da"
   },
   {
+    "name": "Serik Triatlonu Türkiye Kupası",
+    "date": "09-11.04.2027",
+    "location": "Antalya",
+    "distance": "",
+    "notes": "🇹🇷",
+    "icon": "🏊‍♀️🚵‍♂️🛣",
+    "type": "Triatlon",
+    "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-04-09",
+    "end_date": "2027-04-11",
+    "country": "Türkiye",
+    "id": "race-215d82e97ab19ef9"
+  },
+  {
     "name": "Ibiza Marathon",
     "date": "10.04.2027",
     "location": "İspanya",
@@ -23335,6 +23379,28 @@
     "verified_at": "2026-12-19"
   },
   {
+    "name": "Çaycuma Duatlonu Türkiye Kupası Finali",
+    "date": "23-25.04.2027",
+    "location": "Zonguldak",
+    "distance": "",
+    "notes": "🇹🇷",
+    "icon": "🚵‍♂️🛣",
+    "type": "Yol",
+    "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-04-23",
+    "end_date": "2027-04-25",
+    "country": "Türkiye",
+    "id": "race-3402ff09f324c877"
+  },
+  {
     "id": 168,
     "type": "Patika",
     "icon": "🌳",
@@ -23784,6 +23850,38 @@
     "verified_at": "2026-12-19"
   },
   {
+    "name": "Çeşme Triatlonu",
+    "date": "30.04-02.05.2027",
+    "location": "İzmir",
+    "distance": "",
+    "notes": "🇹🇷",
+    "icon": "🏊‍♀️🚵‍♂️🛣",
+    "type": "Triatlon",
+    "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-04-30",
+    "end_date": "2027-05-02",
+    "country": "Türkiye",
+    "id": "race-cc847605cf227fcc",
+    "source_identities": [
+      [
+        "cesme triatlonu",
+        "2027-05-01",
+        "izmir"
+      ]
+    ],
+    "previous_start_dates": [
+      "2027-05-01"
+    ]
+  },
+  {
     "id": 179,
     "type": "Patika",
     "icon": "🌳",
@@ -23846,28 +23944,6 @@
     "end_date": "2027-05-01",
     "country": "Diğer",
     "id": "race-63ce81c719f9343f"
-  },
-  {
-    "name": "Çeşme Triatlonu",
-    "date": "01-02.05.2027",
-    "location": "İzmir",
-    "distance": "",
-    "notes": "🇹🇷",
-    "icon": "🏊‍♀️🚵‍♂️🛣",
-    "type": "Triatlon",
-    "link": "https://portal.triatlon.org.tr/tr/portal/list/",
-    "tags": [
-      "TR"
-    ],
-    "status": "listed",
-    "sources": [
-      "https://teamrunbo.com/yaristakvimimiz/"
-    ],
-    "source_kind": "teamrunbo",
-    "start_date": "2027-05-01",
-    "end_date": "2027-05-02",
-    "country": "Türkiye",
-    "id": "race-cc847605cf227fcc"
   },
   {
     "name": "SkyRace des Matheysins",
@@ -25282,7 +25358,14 @@
     "end_date": "2027-05-30",
     "country": "Türkiye",
     "id": 203,
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "gelibolu orta mesafe triatlonu ve aquatlon turkiye ve balkan sampiyonasi",
+        "2027-05-28",
+        "canakkale"
+      ]
+    ]
   },
   {
     "name": "Grand Prix Kırıkkale",
@@ -26679,6 +26762,28 @@
     "verified_at": "2026-12-19"
   },
   {
+    "name": "Eğirdir Triatlonu Türkiye Kupası",
+    "date": "09-11.07.2027",
+    "location": "Isparta",
+    "distance": "",
+    "notes": "🇹🇷",
+    "icon": "🏊‍♀️🚵‍♂️🛣",
+    "type": "Triatlon",
+    "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-07-09",
+    "end_date": "2027-07-11",
+    "country": "Türkiye",
+    "id": "race-c237200f97c1696f"
+  },
+  {
     "id": 228,
     "type": "Patika",
     "icon": "🌳",
@@ -27001,6 +27106,28 @@
     "verified_at": "2026-12-19"
   },
   {
+    "name": "Akçakoca Duatlonu Türkiye Finali",
+    "date": "30.07-01.08.2027",
+    "location": "Düzce",
+    "distance": "",
+    "notes": "🇹🇷",
+    "icon": "🚵‍♂️🛣",
+    "type": "Yol",
+    "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-07-30",
+    "end_date": "2027-08-01",
+    "country": "Türkiye",
+    "id": "race-881afe6a78ba4991"
+  },
+  {
     "name": "Beast of Big Creek",
     "date": "30.07-01.08.2027",
     "location": "ABD",
@@ -27192,7 +27319,14 @@
     "end_date": "2027-08-15",
     "country": "Türkiye",
     "id": "race-6e7db6604765d783",
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-19",
+    "source_identities": [
+      [
+        "istanbul bogazici triatlonu ve aquatlonu",
+        "2027-08-13",
+        "istanbul"
+      ]
+    ]
   },
   {
     "name": "Persenk Ultra Marathon",
@@ -27744,6 +27878,28 @@
     "verified_at": "2026-12-19"
   },
   {
+    "name": "2027 World Triathlon Development Regional Cup Adana & Yaş Grupları Türkiye Kupası",
+    "date": "03-05.09.2027",
+    "location": "Adana",
+    "distance": "",
+    "notes": "🇹🇷",
+    "icon": "🏊‍♀️🚵‍♂️🛣",
+    "type": "Triatlon",
+    "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-09-03",
+    "end_date": "2027-09-05",
+    "country": "Türkiye",
+    "id": "race-b41748fb58205f8d"
+  },
+  {
     "name": "Alps Divide bikepacking Ultra",
     "date": "04-12.09.2027",
     "location": "Fransa – İtalya – İsviçre",
@@ -28186,6 +28342,28 @@
     "country": "Diğer",
     "id": "race-e4582b34102e13e1",
     "verified_at": "2026-12-19"
+  },
+  {
+    "name": "Mudanya Triatlonu Türkiye Finali & Karışık Bayrak Türkiye Şampiyonası",
+    "date": "24-26.09.2027",
+    "location": "Bursa",
+    "distance": "",
+    "notes": "🇹🇷",
+    "icon": "🏊‍♀️🚵‍♂️🛣",
+    "type": "Triatlon",
+    "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-09-24",
+    "end_date": "2027-09-26",
+    "country": "Türkiye",
+    "id": "race-6f5e867b1e30ce59"
   },
   {
     "id": 255,
@@ -28711,6 +28889,28 @@
     "end_date": "2027-10-17",
     "country": "Türkiye",
     "id": "race-a1a6164087830446"
+  },
+  {
+    "name": "2027 World Triathlon Para Series & Europe Triathlon Cup & Alanya Triatlonu Yaş Grupları Türkiye Finali",
+    "date": "22-24.10.2027",
+    "location": "Antalya",
+    "distance": "",
+    "notes": "🇹🇷",
+    "icon": "🏊‍♀️🚵‍♂️🛣",
+    "type": "Triatlon",
+    "link": "https://portal.triatlon.org.tr/tr/portal/list/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-10-22",
+    "end_date": "2027-10-24",
+    "country": "Türkiye",
+    "id": "race-28270e3ca02b44d2"
   },
   {
     "name": "Ömer Besim Kros Türkiye Şampiyonası",
