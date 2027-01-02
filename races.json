@@ -20798,6 +20798,29 @@
     "verified_at": "2026-12-19"
   },
   {
+    "name": "Night Challenge #Antalya",
+    "date": "14.02.2027",
+    "location": "Antalya",
+    "distance": "5K, 5K Çiftler",
+    "notes": "🇹🇷 (YENİ 🎈)",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://apphurra.com/etkinlik/night-challenge-antalya",
+    "tags": [
+      "TR",
+      "YENİ"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-02-14",
+    "end_date": "2027-02-14",
+    "country": "Türkiye",
+    "id": "race-b71d37fc8c0fb44e"
+  },
+  {
     "id": 107,
     "type": "Yol",
     "icon": "🛣",
@@ -21767,7 +21790,7 @@
     "name": "One Run İzmir",
     "date": "21.03.2027",
     "location": "İzmir",
-    "distance": "5K, 10K",
+    "distance": "5K, 10K, 21K",
     "notes": "🇹🇷",
     "icon": "🛣",
     "type": "Yol",
@@ -24089,7 +24112,7 @@
     "name": "One Run İstanbul",
     "date": "02.05.2027",
     "location": "İstanbul, Yavuz Sultan Selim Köprüsü",
-    "distance": "5K, 10K",
+    "distance": "5K, 10K, 21K",
     "notes": "🇹🇷",
     "icon": "🛣",
     "type": "Yol",
@@ -26451,6 +26474,28 @@
     "verified_at": "2026-12-19"
   },
   {
+    "name": "Büyükşehir Kocaeli Ultra",
+    "date": "26-27.06.2027",
+    "location": "Kocaeli, Kartepe Kuzuyayla",
+    "distance": "6K, 15K, 30K, 50K",
+    "notes": "🇹🇷",
+    "icon": "🌳",
+    "type": "Patika",
+    "link": "https://www.kocaeliultra.com/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-06-26",
+    "end_date": "2027-06-27",
+    "country": "Türkiye",
+    "id": "race-ba0a5b8b1e5d6e98"
+  },
+  {
     "name": "Olympus Marathon",
     "date": "26-27.06.2027",
     "location": "Yunanistan",
@@ -28614,6 +28659,28 @@
     "id": 260
   },
   {
+    "name": "Çenedağ Ultra Trail",
+    "date": "02.10.2027",
+    "location": "İzmit, Derince",
+    "distance": "5K, 14K, 21K, 48K",
+    "notes": "🇹🇷",
+    "icon": "🌳",
+    "type": "Patika",
+    "link": "https://www.cenedagultratrail.org/",
+    "tags": [
+      "TR"
+    ],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-10-02",
+    "end_date": "2027-10-02",
+    "country": "Türkiye",
+    "id": "race-8f81fdf1c1b86359"
+  },
+  {
     "id": 262,
     "type": "Yol",
     "icon": "🛣",
@@ -29375,6 +29442,26 @@
     ],
     "source_kind": "web",
     "verified_at": "2026-12-19"
+  },
+  {
+    "name": "1/2 Marathon Sevilla",
+    "date": "28.11.2027",
+    "location": "İspanya, Sevilla",
+    "distance": "21K",
+    "notes": "",
+    "icon": "🛣",
+    "type": "Yol",
+    "link": "https://www.mediomaratondesevilla.es/",
+    "tags": [],
+    "status": "listed",
+    "sources": [
+      "https://teamrunbo.com/yaristakvimimiz/"
+    ],
+    "source_kind": "teamrunbo",
+    "start_date": "2027-11-28",
+    "end_date": "2027-11-28",
+    "country": "Diğer",
+    "id": "race-12ac42ca37362902"
   },
   {
     "name": "Firenze Marathon",
